@@ -2,7 +2,7 @@
 
 Read this before changing anything. Items marked **(planned)** are not built
 yet. Where the code and this file disagree, ask before "fixing" either one.
-Owner decisions: 17–18 Oct 2026.
+Owner decisions: 17–18 Oct 2026. Brand and audience: `brand-dna.md`.
 
 ## What this is
 
