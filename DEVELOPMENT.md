@@ -194,3 +194,4 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - Never claim something works until it has been run; say what was tested.
 - Ask before visible design changes, deleting content or touching
   credentials. Report blockers immediately.
+- Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
