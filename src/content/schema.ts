@@ -42,13 +42,15 @@ export const CLOUDINARY_IMAGE = new RegExp(
  */
 export const ALLOW_LEGACY_READDY_IMAGES = true;
 const LEGACY_READDY = /^https:\/\/(?:readdy\.ai\/api\/search-image\?|storage\.readdy-site\.link\/)/;
+/** Licence-free Pexels stock photos stand in until NLEM's own photos are uploaded (listed in PLACEHOLDERS.md). */
+const STOCK_PEXELS = /^https:\/\/images\.pexels\.com\/photos\/\d+\/pexels-photo-\d+\.(?:jpeg|jpg|png)$/;
 
 export const ImageSchema = z.strictObject({
   url: z
     .string()
     .refine(
-      (u) => CLOUDINARY_IMAGE.test(u) || (ALLOW_LEGACY_READDY_IMAGES && LEGACY_READDY.test(u)),
-      `must be an image uploaded to our Cloudinary (res.cloudinary.com/${CLOUD}/…/${FOLDER}/…); pick it with the image button`,
+      (u) => CLOUDINARY_IMAGE.test(u) || STOCK_PEXELS.test(u) || (ALLOW_LEGACY_READDY_IMAGES && LEGACY_READDY.test(u)),
+      `must be an image uploaded to our Cloudinary (res.cloudinary.com/${CLOUD}/…/${FOLDER}/…) or a Pexels stock photo; pick it with the image button`,
     ),
   alt: text(150),
 });
