@@ -1,7 +1,7 @@
 import type { SiteSettings } from '@/content';
 import LocalizedLink from '@/components/ui/LocalizedLink';
 import NewsletterForm from '@/components/ui/NewsletterForm';
-import { cld } from '@/lib/image';
+import BrandMark from '@/components/ui/BrandMark';
 
 export default function Footer({ settings, extraLinks = [] }: { settings: SiteSettings; extraLinks?: { label: string; link: string }[] }) {
   const { footer } = settings;
@@ -27,7 +27,7 @@ export default function Footer({ settings, extraLinks = [] }: { settings: SiteSe
         {/* Brand */}
         <div>
           <LocalizedLink to="/" className="flex items-center no-underline mb-5">
-            <img src={cld(settings.logo.url, { width: 360 })} alt={settings.logo.alt} className="h-12 w-auto object-contain" />
+            <BrandMark logo={settings.logo} size="md" />
           </LocalizedLink>
           <p className="text-cream/55 text-sm leading-relaxed mt-4 max-w-xs">{settings.blurb}</p>
           <div className="flex gap-3 mt-6">

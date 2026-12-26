@@ -46,7 +46,7 @@ All collection items carry `"placeholder": true` until confirmed.
 
 | What | Where | Action |
 | --- | --- | --- |
-| Logo hosted on Readdy | `settings/{en,fr}/site.json` → logo | Moves to Cloudinary in phase (c) |
+| Logo: the Readdy-hosted file no longer loads and no copy exists. The site shows the "NL" monogram + name in the brand fonts instead (src/components/ui/BrandMark.tsx) | `settings/{en,fr}/site.json` → logo | Send the logo file (PNG or SVG); upload it with the image button and it replaces the stand-in automatically |
 | All 40 photos are licence-free Pexels stock photos (26 Dec 2026: the Readdy AI images stopped loading and were replaced; none is used on another studio site). Team cards show photos of the work, not faces, until real staff photos arrive | every `image`, `photo`, `thumbnail`, `reel` field | Replace with NLEM's own photos (upload to Cloudinary with the image button) as they arrive |
 | 8 videos have no YouTube link (cards open the channel) and estimated dates | `src/content/videos/{en,fr}/*.json` | Paste real YouTube links and dates |
 | Featured video uses an old YouTube "uploads" embed that YouTube no longer supports | `pages/{en,fr}/media.json` → Video grid → featuredVideo | Paste one real video link |
