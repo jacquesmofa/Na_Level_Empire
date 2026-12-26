@@ -15,6 +15,13 @@ import { pathToFileURL } from 'node:url';
 const root = resolve(import.meta.dirname, '..');
 const dist = resolve(root, 'dist');
 const ssrEntry = resolve(root, 'dist-ssr/entry-server.js');
+/** Subfolder the site is served from ("" at the domain root, "/Na_Level_Empire" on the GitHub Pages preview). */
+const BASE = (process.env.BASE_PATH || '/').replace(/\/+$/, '');
+/** PREVIEW=1: a test copy, hidden from search engines. */
+const PREVIEW = process.env.PREVIEW === '1';
+const withBase = (p: string) => (BASE ? (p === '/' ? BASE : BASE + p) : p);
+/** The address React Router sees for a page (the home page keeps its slash: /Na_Level_Empire/). */
+const routeOf = (p: string) => (BASE && p === '/' ? BASE + '/' : withBase(p));
 
 /** Public address of the site, used for canonical links, sitemap and social previews. */
 export function siteUrl(env: NodeJS.ProcessEnv = process.env): string {
@@ -93,7 +100,7 @@ async function main() {
   const assets = readdirSync(resolve(dist, 'assets'));
   const fonts = assets
     .filter((f) => /^(bebas-neue-latin-400|syne-latin-(700|800)|dm-sans-latin-400)-normal.*\.woff2$/.test(f))
-    .map((f) => `/assets/${f}`);
+    .map((f) => `${BASE}/assets/${f}`);
 
   /** First image in a page's sections (hero reel, header background, …), sized for link previews. */
   const firstImage = (value: unknown): string | undefined => {
@@ -154,7 +161,7 @@ async function main() {
               ...(sameAs.length ? { sameAs } : {}),
             }
           : undefined;
-      write(localized, doc(locale, headTags(entry, { site, siteName: settings.siteName, fonts, jsonLd }), render(localized), localized));
+      write(localized, doc(locale, headTags(entry, { site, siteName: settings.siteName, fonts, jsonLd, noindex: PREVIEW }), render(routeOf(localized)), withBase(localized)));
       pages.push(entry);
     }
   }
@@ -162,10 +169,10 @@ async function main() {
   // 404 page (English). Vercel serves dist/404.html with a 404 status for unknown paths.
   const nf = getPage('en', 'not-found');
   const nfEntry: PageEntry = { path: '/404', locale: 'en', title: nf.seo.title, description: nf.seo.description, isHome: false, alternates: { en: '/404', fr: '/fr/404' } };
-  writeFileSync(resolve(dist, '404.html'), doc('en', headTags(nfEntry, { site, siteName: getSettings('en').siteName, fonts, noindex: true }), render('/404'), ''));
+  writeFileSync(resolve(dist, '404.html'), doc('en', headTags(nfEntry, { site, siteName: getSettings('en').siteName, fonts, noindex: true }), render(routeOf('/404')), ''));
 
   writeFileSync(resolve(dist, 'sitemap.xml'), sitemap(site, pages));
-  writeFileSync(resolve(dist, 'robots.txt'), robots(site));
+  writeFileSync(resolve(dist, 'robots.txt'), PREVIEW ? 'User-agent: *\nDisallow: /\n' : robots(site));
   console.log(`Prerendered ${pages.length} pages + 404 for ${site}`);
 }
 

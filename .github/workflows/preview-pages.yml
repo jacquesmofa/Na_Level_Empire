@@ -1,0 +1,52 @@
+name: Preview on GitHub Pages
+
+# A private-to-share test copy of the website at https://jacquesmofa.github.io/Na_Level_Empire/
+# Hidden from search engines (noindex + robots Disallow). The staff editor (/admin) and form relays (/api)
+# are left out: they need the Vercel functions. Unpublish when the real site has its own host.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build for /Na_Level_Empire/
+        env:
+          BASE_PATH: /Na_Level_Empire/
+          CMS_SITE_URL: https://jacquesmofa.github.io/Na_Level_Empire
+          PREVIEW: '1'
+        run: npm run build
+      - name: Prepare for GitHub Pages
+        run: |
+          rm -rf dist/admin
+          # GitHub Pages serves /about from about.html, and its 404 page for unknown addresses.
+          touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

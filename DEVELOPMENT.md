@@ -194,3 +194,9 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - Never claim something works until it has been run; say what was tested.
 - Ask before visible design changes, deleting content or touching
   credentials. Report blockers immediately.
+
+## GitHub Pages preview (26 Dec 2026)
+- https://jacquesmofa.github.io/Na_Level_Empire/ is built by `.github/workflows/preview-pages.yml` on every save to main
+  (BASE_PATH=/Na_Level_Empire/, PREVIEW=1: noindex on every page, robots.txt disallows all).
+- scripts/prerender.ts now renders each page at its subfolder address (BASE_PATH), so the preview pages are complete.
+- Left out of the preview: /admin (staff editor) and /api (sign-in and form relays), which run as Vercel functions.
