@@ -1,58 +1,24 @@
 {
-  "siteName": "Na Level Empire Media",
+  "siteName": "Na level Empire",
   "logo": {
     "url": "https://storage.readdy-site.link/project_files/a6f92c14-7869-4e48-89ff-7dde7f897296/626ccacd-57a0-4ea7-ae02-5aed5fa85ca1_Na-Level-logo-01---Copy.png?v=76848457b4d48250ef042e9eee5aabed",
-    "alt": "Na Level Empire Media"
+    "alt": "Na level Empire"
   },
-  "blurb": "Toronto's audiovisual production social enterprise — where cinematic quality meets genuine community impact.",
+  "blurb": "Film, audiovisual and event production in Toronto since 2011, with a paid trainee on every crew.",
   "contact": {
     "location": "Toronto, Ontario, Canada",
-    "email": "levelempiremedia@gmail.com",
-    "phone": "+1 (416) 000-0000",
-    "hours": "Mon – Fri, 9am – 6pm EST"
+    "email": "nalevel001@gmail.com",
+    "phone": "+1 (437) 551-3155"
   },
-  "social": [
-    {
-      "platform": "youtube",
-      "label": "YT",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "instagram",
-      "label": "IG",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "linkedin",
-      "label": "LI",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "facebook",
-      "label": "FB",
-      "url": "#",
-      "placeholder": true
-    }
-  ],
+  "social": [],
   "nav": [
     {
       "label": "Home",
       "link": "/"
     },
     {
-      "label": "Projects",
-      "link": "/projects"
-    },
-    {
-      "label": "Media Hub",
-      "link": "/media"
-    },
-    {
-      "label": "News",
-      "link": "/news"
+      "label": "Services",
+      "link": "/services"
     },
     {
       "label": "Social Impact",
@@ -79,16 +45,8 @@
         "link": "/"
       },
       {
-        "label": "Projects",
-        "link": "/projects"
-      },
-      {
-        "label": "Media Hub",
-        "link": "/media"
-      },
-      {
-        "label": "News",
-        "link": "/news"
+        "label": "Services",
+        "link": "/services"
       },
       {
         "label": "Social Impact",
@@ -109,40 +67,25 @@
     ],
     "servicesTitle": "Services",
     "services": [
-      "Video Production",
+      "Sound & Stage Lighting",
       "Live Streaming",
+      "Event Filming",
+      "Editing & Post-Production",
+      "Promotional & Training Videos",
+      "Documentaries",
       "Event Management",
-      "Sound Engineering",
-      "Lighting Design",
-      "Documentary",
       "Equipment Rental",
-      "Post-Production"
+      "Film & Television"
     ],
-    "legalTitle": "Legal & Org",
-    "legal": [
-      {
-        "label": "Privacy Policy"
-      },
-      {
-        "label": "Terms of Service"
-      },
-      {
-        "label": "B Corp Commitment"
-      },
-      {
-        "label": "Social Impact Report"
-      },
-      {
-        "label": "Annual Report"
-      }
-    ],
-    "copyrightName": "Na Level Empire Media",
-    "copyrightSuffix": ". Incorporated in Ontario, Canada. All rights reserved.",
+    "legalTitle": "Contact",
+    "legal": [],
+    "copyrightName": "Na level Empire",
+    "copyrightSuffix": ". All rights reserved.",
     "closingPrefix": "Built with purpose in",
     "closingHighlight": "Toronto",
     "newsletter": {
-      "title": "Stay in the Loop",
-      "text": "Project updates, community stories and industry news — straight to your inbox.",
+      "title": "Stay in Touch",
+      "text": "Occasional news about our productions and our trainees.",
       "emailPlaceholder": "Your email address",
       "subscribeLabel": "Subscribe",
       "subscribingLabel": "Subscribing...",
@@ -151,7 +94,7 @@
     }
   },
   "seo": {
-    "title": "Na Level Empire Media | Toronto AV Production & Social Enterprise",
-    "description": "Toronto's cinematic audiovisual production social enterprise: AV production, live streaming, event management and community workforce development."
+    "title": "Na level Empire | Film, audiovisual & event production, Toronto",
+    "description": "Toronto production company since 2011: sound, lighting, filming, live streaming, events, films and TV, with a paid trainee on every crew."
   }
 }

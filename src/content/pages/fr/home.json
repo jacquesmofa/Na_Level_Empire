@@ -1,46 +1,45 @@
 {
   "seo": {
-    "title": "Na Level Empire Media | Production audiovisuelle à Toronto",
-    "description": "Na Level Empire Media — entreprise sociale de production audiovisuelle à Toronto : production, diffusion en direct, événements et formation de la main-d’œuvre locale."
+    "title": "Na level Empire | Production audiovisuelle et d’événements, Toronto",
+    "description": "Maison de production torontoise depuis 2011 : son, éclairage, captation, diffusion en direct, événements, films et télé, avec un stagiaire payé dans chaque équipe."
   },
   "sections": [
     {
       "type": "hero",
-      "eyebrow": "L'entreprise sociale AV de Toronto",
+      "eyebrow": "Cinéma · Audiovisuel · Événements — Toronto, depuis 2011",
       "headlineLines": [
-        "LÀ OÙ",
-        "LA VISION",
-        "RENCONTRE"
+        "UN NOUVEAU",
+        "TALENT",
+        "À CHAQUE"
       ],
-      "headlineAccent": "L'IMPACT",
-      "intro": "Production audiovisuelle de qualité cinéma et gestion d'événements — portées par une équipe issue des communautés les plus dynamiques de Toronto.",
+      "headlineAccent": "PROJET",
+      "intro": "Un son clair, une bonne lumière, un enregistrement fiable, une diffusion qui tient et un événement bien mené, en plus du cinéma et de la télé. Dans chaque équipe, un stagiaire payé apprend le métier.",
       "buttons": [
         {
-          "label": "Voir nos réalisations",
-          "link": "/projects"
+          "label": "Nos services",
+          "link": "/services"
         },
         {
-          "label": "Lancer un projet",
+          "label": "Demander une soumission",
           "link": "/contact"
         }
       ],
       "stats": [
         {
-          "value": "100",
-          "suffix": "+",
-          "label": "Événements produits",
+          "value": "2011",
+          "label": "Fondée à Toronto",
           "kind": "result"
         },
         {
           "value": "50",
           "suffix": "+",
-          "label": "Vies touchées",
+          "label": "Projets menés par notre fondateur",
           "kind": "result"
         },
         {
-          "value": "12",
-          "suffix": "K",
-          "label": "Heures de formation",
+          "value": "20",
+          "suffix": "+",
+          "label": "Années d’expérience du fondateur",
           "kind": "result"
         }
       ],
@@ -77,105 +76,130 @@
       "label": "Ce que nous faisons",
       "cards": [
         {
-          "icon": "camera",
-          "title": "Production audiovisuelle",
-          "text": "Production vidéo 4K, ingénierie du son, conception d’éclairage et postproduction complète, pour des projets de toutes tailles.",
+          "icon": "live",
+          "title": "Être entendu et vu",
+          "text": "Microphones, haut-parleurs, mixage du son et éclairage de scène, avec techniciens.",
           "image": {
-            "url": "https://images.pexels.com/photos/38011536/pexels-photo-38011536.jpeg",
-            "alt": "Vidéaste avec sa caméra en tournage"
-          }
+            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
+            "alt": "Femme parlant dans un microphone"
+          },
+          "link": "/services"
         },
         {
-          "icon": "live",
-          "title": "Diffusion en direct",
-          "text": "Diffusion d’événements hybrides, YouTube Live, flux multilingues et diffusion RTMP sur mesure pour un public mondial.",
+          "icon": "play",
+          "title": "Joindre ceux qui ne peuvent pas venir",
+          "text": "Diffusion en direct d’événements et de webinaires, avec un enregistrement par la suite.",
           "image": {
             "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
             "alt": "Mélangeur vidéo et écrans de diffusion en direct"
-          }
+          },
+          "link": "/services"
         },
         {
-          "icon": "team",
-          "title": "Gestion d'événements",
-          "text": "Planification d'événements de A à Z : galas, conférences, événements communautaires et activations d’entreprise dans la RGT.",
+          "icon": "camera",
+          "title": "Garder une trace",
+          "text": "Captation vidéo d’événements, enregistrement audio, montage et postproduction.",
           "image": {
-            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
-            "alt": "Salle de gala et éclairage de scène"
-          }
+            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
+            "alt": "Caméraman dans les coulisses"
+          },
+          "link": "/services"
         },
         {
           "icon": "film",
-          "title": "Histoires communautaires",
-          "text": "Courts documentaires sur mesure, vidéos d’impact et contenus multilingues qui célèbrent la diversité des communautés de Toronto.",
+          "title": "Expliquer ou faire connaître votre travail",
+          "text": "Vidéos promotionnelles, de formation et documentaires.",
           "image": {
             "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
             "alt": "Entrevue documentaire filmée en extérieur"
-          }
+          },
+          "link": "/services"
+        },
+        {
+          "icon": "team",
+          "title": "Organiser tout l’événement",
+          "text": "Planification complète, recherche de salle, budget, gestion des fournisseurs (traiteur, décor, divertissement), inscriptions, logistique sur place et rapport après l’événement.",
+          "image": {
+            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
+            "alt": "Salle de gala sous les projecteurs"
+          },
+          "link": "/services"
+        },
+        {
+          "icon": "stack",
+          "title": "Le faire vous-même",
+          "text": "Location d’équipement audio, vidéo et d’éclairage.",
+          "image": {
+            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "alt": "Table de mixage dans un studio"
+          },
+          "link": "/services"
         }
       ]
     },
     {
-      "type": "statsBand",
-      "style": "band",
-      "stats": [
-        {
-          "value": "$500K",
-          "label": "Revenus visés — année 3",
-          "kind": "target"
-        },
-        {
-          "value": "25%",
-          "label": "Des profits réinvestis",
-          "kind": "target"
-        },
-        {
-          "value": "8+",
-          "label": "Embauches communautaires — année 1",
-          "kind": "target"
-        },
-        {
-          "value": "B Corp",
-          "label": "Parcours de certification",
-          "kind": "target"
-        }
-      ]
-    },
-    {
-      "type": "latestWork",
-      "label": "Réalisations récentes",
-      "items": [
-        {
-          "category": "Documentaire",
-          "title": "Voix de la communauté : Scarborough Rising",
-          "image": {
-            "url": "https://images.pexels.com/photos/2057857/pexels-photo-2057857.jpeg",
-            "alt": "Cinéaste avec une caméra stabilisée en extérieur"
-          },
-          "link": "/projects"
-        },
-        {
-          "category": "AV événementiel",
-          "title": "Gala d’OBNL de Toronto 2025",
-          "image": {
-            "url": "https://images.pexels.com/photos/38954247/pexels-photo-38954247.jpeg",
-            "alt": "Salle de bal de gala éclairée en violet"
-          },
-          "link": "/projects"
-        },
-        {
-          "category": "Film de marque",
-          "title": "Campagne d’impact d’une caisse populaire",
-          "image": {
-            "url": "https://images.pexels.com/photos/8088390/pexels-photo-8088390.jpeg",
-            "alt": "Réalisateur dirigeant le tournage d’une entrevue"
-          },
-          "link": "/projects"
-        }
+      "type": "textImage",
+      "label": "L’idée qui nous distingue",
+      "title": "Chaque projet laisse quelque chose à trois personnes",
+      "paragraphs": [
+        "Notre façon de travailler vient du njangi des Grassfields du Cameroun, la région d’origine de notre fondateur. Dans un njangi, chaque membre contribue à une caisse commune, et chacun la reçoit à son tour. Personne ne fait que donner, et personne ne fait que recevoir.",
+        "Le client reçoit un travail professionnel, à un prix expliqué en langage clair avant de commencer.",
+        "Le stagiaire reçoit une place payée dans l’équipe, un mentor et un crédit pour son travail.",
+        "La communauté garde sa mémoire. Nous remettons des fichiers finis, identifiés par noms, dates et lieux, pour qu’on puisse encore les retrouver et les utiliser des années plus tard."
       ],
+      "image": {
+        "url": "https://images.pexels.com/photos/38886710/pexels-photo-38886710.jpeg",
+        "alt": "Équipe de documentaire filmant des membres de la communauté"
+      },
+      "imageSide": "right",
+      "background": "dark",
       "button": {
-        "label": "Voir tous les projets",
-        "link": "/projects"
+        "label": "À propos",
+        "link": "/about"
       }
+    },
+    {
+      "type": "cardGrid",
+      "style": "values",
+      "label": "Nos objectifs",
+      "cards": [
+        {
+          "title": "Rendre l’essentiel accessible",
+          "text": "Des forfaits simples, au prix clair, de son, vidéo, éclairage et diffusion en direct pour les petits organismes et les familles."
+        },
+        {
+          "title": "Un apprenant dans chaque équipe",
+          "text": "Au moins un stagiaire rémunéré avec un vrai rôle sur chaque production, accompagné d’un mentor nommé."
+        },
+        {
+          "title": "Protéger la mémoire des communautés",
+          "text": "Chaque projet est livré comme une archive organisée et identifiée, qui appartient au client et qu’il peut utiliser."
+        },
+        {
+          "title": "Raconter de l’intérieur",
+          "text": "Des films et des séries où les communautés, dont les diasporas africaine et caribéenne, décident de la façon dont elles sont montrées."
+        },
+        {
+          "title": "Grandir de Toronto au Canada",
+          "text": "Une base solide à Toronto, puis en Ontario, puis du travail avec des équipes locales dans les autres provinces."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Dites-nous ce dont vous avez besoin",
+      "text": "Chaque soumission est écrite et expliquée en langage clair avant de commencer.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
     }
   ]
 }

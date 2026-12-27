@@ -1,28 +1,160 @@
 {
   "seo": {
-    "title": "Projects & Portfolio | Na Level Empire Media",
-    "description": "Documentaries, live event AV, live streaming and brand films produced by Na Level Empire Media for nonprofits, colleges and the City of Toronto."
+    "title": "Services | Na level Empire",
+    "description": "Sound and stage lighting, live streaming, event filming, videos, full event management and equipment rental in Toronto and across Canada."
   },
   "sections": [
     {
       "type": "pageHeader",
-      "eyebrow": "Our Portfolio",
-      "title": "PROJECTS &",
-      "titleAccent": "WORK"
+      "eyebrow": "What We Do",
+      "title": "OUR",
+      "titleAccent": "SERVICES",
+      "text": "Many clients do not need a film studio. They need the speech to be heard, the ceremony to be recorded and the stream to stay online. We treat that work with the same care as our films."
     },
     {
-      "type": "projectsGrid",
-      "showFilters": true,
-      "cardLink": "/contact",
-      "filterLabels": {
-        "all": "All",
-        "current": "Current",
-        "past": "Past",
-        "av": "AV Production",
-        "event": "Events",
-        "stream": "Live Streaming",
-        "doc": "Documentary"
-      }
+      "type": "cardGrid",
+      "style": "services",
+      "label": "When You Need To…",
+      "cards": [
+        {
+          "icon": "live",
+          "title": "Be Heard and Seen",
+          "text": "Microphones, speakers, sound mixing and stage lighting, with operators. Typical clients: Community groups, schools, conferences.",
+          "image": {
+            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
+            "alt": "Woman speaking into a microphone"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "play",
+          "title": "Reach People Who Cannot Attend",
+          "text": "Live streaming of events and webinars, with a recording afterward. Typical clients: Charities, associations, public agencies.",
+          "image": {
+            "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
+            "alt": "Live broadcast switcher and monitors"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "camera",
+          "title": "Keep a Record",
+          "text": "Event filming, audio recording, editing and post-production. Typical clients: Families, cultural groups, institutions.",
+          "image": {
+            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
+            "alt": "Camera operator behind the scenes"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "film",
+          "title": "Explain or Promote Your Work",
+          "text": "Promotional, training and documentary videos. Typical clients: Small businesses, non-profits, educators.",
+          "image": {
+            "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
+            "alt": "Documentary interview being filmed outdoors"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "team",
+          "title": "Run the Whole Event",
+          "text": "Full planning, venue sourcing, budgeting, vendor management (catering, decor, entertainment), registration, on-site logistics and a post-event report. Typical clients: Conferences, galas, weddings, workshops.",
+          "image": {
+            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
+            "alt": "Gala venue with stage lights"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "stack",
+          "title": "Do It Yourself",
+          "text": "Rental of audio, video and lighting equipment. Typical clients: Independent producers, small organizations.",
+          "image": {
+            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "alt": "Sound mixing desk in a studio"
+          },
+          "link": "/contact"
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "Films and Television",
+      "title": "Stories told from the inside",
+      "paragraphs": [
+        "We make films and television. We produce films and series in which communities, including the African and Caribbean diaspora, shape how they are shown.",
+        "Our founder, Elvis Tanwie, directed the television series Bad Angel 312 over five years and has led more than fifty projects."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
+        "alt": "Director’s chair on a red film set"
+      },
+      "imageSide": "left",
+      "background": "dark"
+    },
+    {
+      "type": "textImage",
+      "label": "Where We Work",
+      "title": "Based in Toronto, working across Canada",
+      "paragraphs": [
+        "In Toronto, we plan, crew and deliver projects directly.",
+        "Elsewhere in Canada, we plan and edit from Toronto and work with local crews on site where we can. That keeps travel costs down and puts work into the host community."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Toronto skyline and CN Tower at night"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
+      "type": "cardGrid",
+      "style": "pillars",
+      "label": "How a Project Works",
+      "cards": [
+        {
+          "icon": "chart",
+          "title": "Inquiry and Quote",
+          "text": "We record what you need and send a written quote."
+        },
+        {
+          "icon": "time",
+          "title": "Planning",
+          "text": "The Event Manager or Production Lead confirms the schedule, crew, equipment and venue."
+        },
+        {
+          "icon": "team",
+          "title": "Crew Assignment",
+          "text": "A trainee joins the crew, with a named mentor."
+        },
+        {
+          "icon": "camera",
+          "title": "Production",
+          "text": "The department lead runs the event or shoot and is your single point of contact."
+        },
+        {
+          "icon": "home",
+          "title": "Delivery and Review",
+          "text": "We edit, label and hand over the files, then ask you and the trainee what to improve."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Tell us what you need",
+      "text": "Every quote is written and explained in plain language before we start.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
     }
   ]
 }

@@ -1,58 +1,24 @@
 {
-  "siteName": "Na Level Empire Media",
+  "siteName": "Na level Empire",
   "logo": {
     "url": "https://storage.readdy-site.link/project_files/a6f92c14-7869-4e48-89ff-7dde7f897296/626ccacd-57a0-4ea7-ae02-5aed5fa85ca1_Na-Level-logo-01---Copy.png?v=76848457b4d48250ef042e9eee5aabed",
-    "alt": "Na Level Empire Media"
+    "alt": "Na level Empire"
   },
-  "blurb": "L'entreprise sociale de production audiovisuelle de Toronto — là où la qualité cinématographique rencontre un véritable impact communautaire.",
+  "blurb": "Production cinématographique, audiovisuelle et d’événements à Toronto depuis 2011, avec un stagiaire payé dans chaque équipe.",
   "contact": {
-    "location": "Toronto (Ontario), Canada",
-    "email": "levelempiremedia@gmail.com",
-    "phone": "+1 (416) 000-0000",
-    "hours": "Lun – ven, 9 h – 18 h (HNE)"
+    "location": "Toronto, Ontario, Canada",
+    "email": "nalevel001@gmail.com",
+    "phone": "+1 (437) 551-3155"
   },
-  "social": [
-    {
-      "platform": "youtube",
-      "label": "YT",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "instagram",
-      "label": "IG",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "linkedin",
-      "label": "LI",
-      "url": "#",
-      "placeholder": true
-    },
-    {
-      "platform": "facebook",
-      "label": "FB",
-      "url": "#",
-      "placeholder": true
-    }
-  ],
+  "social": [],
   "nav": [
     {
       "label": "Accueil",
       "link": "/"
     },
     {
-      "label": "Projets",
-      "link": "/projects"
-    },
-    {
-      "label": "Médias",
-      "link": "/media"
-    },
-    {
-      "label": "Nouvelles",
-      "link": "/news"
+      "label": "Services",
+      "link": "/services"
     },
     {
       "label": "Impact social",
@@ -68,7 +34,7 @@
     }
   ],
   "navCta": {
-    "label": "Demander un devis",
+    "label": "Soumission",
     "link": "/contact"
   },
   "footer": {
@@ -79,16 +45,8 @@
         "link": "/"
       },
       {
-        "label": "Projets",
-        "link": "/projects"
-      },
-      {
-        "label": "Médias",
-        "link": "/media"
-      },
-      {
-        "label": "Nouvelles",
-        "link": "/news"
+        "label": "Services",
+        "link": "/services"
       },
       {
         "label": "Impact social",
@@ -103,46 +61,31 @@
         "link": "/about"
       },
       {
-        "label": "Contact",
+        "label": "Nous joindre",
         "link": "/contact"
       }
     ],
     "servicesTitle": "Services",
     "services": [
-      "Production vidéo",
+      "Son et éclairage de scène",
       "Diffusion en direct",
-      "Gestion d'événements",
-      "Ingénierie du son",
-      "Conception d'éclairage",
-      "Documentaire",
-      "Location d'équipement",
-      "Postproduction"
+      "Captation d’événements",
+      "Montage et postproduction",
+      "Vidéos promotionnelles et de formation",
+      "Documentaires",
+      "Gestion d’événements",
+      "Location d’équipement",
+      "Cinéma et télévision"
     ],
-    "legalTitle": "Mentions légales",
-    "legal": [
-      {
-        "label": "Politique de confidentialité"
-      },
-      {
-        "label": "Conditions d'utilisation"
-      },
-      {
-        "label": "Engagement B Corp"
-      },
-      {
-        "label": "Rapport d'impact social"
-      },
-      {
-        "label": "Rapport annuel"
-      }
-    ],
-    "copyrightName": "Na Level Empire Media",
-    "copyrightSuffix": ". Constituée en Ontario, Canada. Tous droits réservés.",
+    "legalTitle": "Nous joindre",
+    "legal": [],
+    "copyrightName": "Na level Empire",
+    "copyrightSuffix": ". Tous droits réservés.",
     "closingPrefix": "Bâti avec raison d’être à",
     "closingHighlight": "Toronto",
     "newsletter": {
-      "title": "Restez informé",
-      "text": "Nouvelles de projets, histoires communautaires et actualités de l’industrie, directement dans votre boîte courriel.",
+      "title": "Restons en contact",
+      "text": "Des nouvelles de temps en temps sur nos productions et nos stagiaires.",
       "emailPlaceholder": "Votre adresse courriel",
       "subscribeLabel": "S'abonner",
       "subscribingLabel": "Inscription...",
@@ -151,7 +94,7 @@
     }
   },
   "seo": {
-    "title": "Na Level Empire Media | Production audiovisuelle à Toronto",
-    "description": "Na Level Empire Media — entreprise sociale de production audiovisuelle à Toronto : production, diffusion en direct, événements et formation de la main-d’œuvre locale."
+    "title": "Na level Empire | Production audiovisuelle et d’événements, Toronto",
+    "description": "Maison de production torontoise depuis 2011 : son, éclairage, captation, diffusion en direct, événements, films et télé, avec un stagiaire payé dans chaque équipe."
   }
 }

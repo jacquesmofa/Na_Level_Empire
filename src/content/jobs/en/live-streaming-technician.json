@@ -5,6 +5,6 @@
   "location": "Toronto, ON (Hybrid)",
   "summary": "Setup and operate streaming rigs for hybrid events across the GTA.",
   "order": 30,
-  "open": true,
+  "open": false,
   "placeholder": true
 }

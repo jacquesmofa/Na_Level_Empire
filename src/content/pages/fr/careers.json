@@ -1,71 +1,90 @@
 {
   "seo": {
-    "title": "Carrières et formation | Na Level Empire Media",
-    "description": "Apprentissages rémunérés et emplois en production audiovisuelle à Toronto, avec mentorat, horaires flexibles et possibilités d’avancement."
+    "title": "Carrières et formation | Na level Empire",
+    "description": "Rejoignez une équipe de Na level Empire à Toronto comme stagiaire payé : événements, caméra, son, éclairage et montage, avec un mentor nommé."
   },
   "sections": [
     {
       "type": "pageHeader",
-      "eyebrow": "Rejoignez l'Empire",
-      "title": "CARRIÈRES &",
+      "eyebrow": "Rejoignez une équipe",
+      "title": "CARRIÈRES ET",
       "titleAccent": "FORMATION"
     },
     {
       "type": "richText",
       "width": "narrow",
       "paragraphs": [
-        "Nous ne faisons pas qu’embaucher des talents — nous les développons. Chaque poste chez Na Level Empire Media s’accompagne de mentorat, de perfectionnement professionnel et de la certitude que votre travail change concrètement les communautés de Toronto.",
-        "Que vous soyez une ou un professionnel AV expérimenté ou que vous fassiez vos premiers pas dans l’industrie, il y a une place pour vous ici."
+        "Sur chaque production, au moins un stagiaire payé a un vrai rôle dans l’équipe, avec un mentor nommé. Vous travaillez aux côtés de caméramans, d’ingénieurs du son, de techniciens d’éclairage et de monteurs, et votre travail est crédité.",
+        "Que vous ayez de l’expérience ou que vous fassiez vos premiers pas dans le métier, parlez-nous de vous avec le formulaire de contact en choisissant « Carrières / formation »."
       ]
-    },
-    {
-      "type": "jobsList",
-      "applyLabel": "Postuler",
-      "application": {
-        "title": "Postuler pour ce poste",
-        "intro": "Parlez-nous un peu de vous. Nous lisons chaque candidature et répondons en quelques jours ouvrables.",
-        "roleLabel": "Poste",
-        "name": "Nom complet",
-        "namePlaceholder": "Jeanne Tremblay",
-        "email": "Courriel",
-        "emailPlaceholder": "vous@courriel.com",
-        "phone": "Téléphone",
-        "phonePlaceholder": "(416) 555-0123",
-        "portfolio": "Lien vers CV ou portfolio",
-        "portfolioPlaceholder": "Lien Google Drive, Dropbox, LinkedIn ou site web",
-        "why": "Pourquoi ce poste?",
-        "whyPlaceholder": "Quelques lignes sur votre expérience et ce qui vous attire dans ce poste.",
-        "submitLabel": "Envoyer ma candidature",
-        "sendingLabel": "Envoi...",
-        "successTitle": "Candidature envoyée!",
-        "successText": "Merci d’avoir postulé. Notre équipe étudiera votre candidature et vous répondra bientôt.",
-        "errorText": "Désolé, votre candidature n’a pas été envoyée. Veuillez réessayer ou nous écrire à",
-        "closeLabel": "Fermer"
-      }
     },
     {
       "type": "cardGrid",
       "style": "perks",
       "cards": [
         {
-          "icon": "stack",
-          "title": "Formation rémunérée",
-          "text": "Formation structurée en milieu de travail avec des mentors expérimentés dès le premier jour."
+          "icon": "chart",
+          "title": "Un emploi payé",
+          "text": "Un travail avec un salaire équitable et des avantages."
         },
         {
-          "icon": "time",
-          "title": "Horaires flexibles",
-          "text": "Nous savons que la vie est compliquée. Nous bâtissons avec vous un horaire qui vous convient."
+          "icon": "camera",
+          "title": "Des compétences pratiques",
+          "text": "Une formation en cours d’emploi en gestion d’événements, caméra, son, éclairage et montage, donnée par des professionnels d’expérience."
         },
         {
           "icon": "team",
-          "title": "Communauté",
-          "text": "Joignez une équipe à l’image de Toronto — diversifiée, créative, motivée et animée par sa mission."
+          "title": "Des compétences en milieu de travail",
+          "text": "De la pratique en communication, en travail d’équipe et en résolution de problèmes."
+        },
+        {
+          "icon": "home",
+          "title": "Du mentorat",
+          "text": "Un mentor nommé et un soutien continu dans un milieu inclusif qui donne confiance."
+        },
+        {
+          "icon": "stack",
+          "title": "Un parcours professionnel",
+          "text": "De l’expérience et du perfectionnement qui mènent à un emploi durable dans le métier."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "style": "pillars",
+      "label": "Comment l’entreprise est organisée",
+      "cards": [
+        {
+          "icon": "team",
+          "title": "Services d’événements",
+          "text": "Les gestionnaires d’événements planifient l’événement, gèrent la salle et les fournisseurs, et dirigent la journée sur place."
+        },
+        {
+          "icon": "camera",
+          "title": "Production audiovisuelle",
+          "text": "Le responsable de la production audiovisuelle dirige les équipes de caméra, de son, d’éclairage, de diffusion en direct et de montage."
+        },
+        {
+          "icon": "stack",
+          "title": "Formation et soutien",
+          "text": "La coordination de la formation et du soutien recrute les stagiaires, les jumelle à des mentors et suit leurs progrès."
         },
         {
           "icon": "chart",
-          "title": "Avancement",
-          "text": "Des parcours clairs, d’apprenti à chef d’équipe — et l’accès à des certifications externes financées par NLEM."
+          "title": "Ventes et administration",
+          "text": "Le gestionnaire des ventes et du marketing et le personnel administratif s’occupent des demandes, des soumissions, des contrats, de l’horaire et de la comptabilité."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Prêt à apprendre le métier?",
+      "text": "Envoyez-nous quelques lignes sur vous et sur ce que vous voulez apprendre.",
+      "buttons": [
+        {
+          "label": "Parlez-nous de vous",
+          "link": "/contact"
         }
       ]
     }

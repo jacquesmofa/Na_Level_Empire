@@ -280,9 +280,7 @@ const OPTION_LABELS: Record<string, string> = {
 
 const PAGE_LABELS: Record<PageId, string> = {
   home: 'Home',
-  projects: 'Projects',
-  media: 'Media Hub',
-  news: 'News',
+  projects: 'Services',
   impact: 'Social Impact',
   careers: 'Careers',
   about: 'About',

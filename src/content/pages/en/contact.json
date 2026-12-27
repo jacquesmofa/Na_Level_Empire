@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Contact & Quotes | Na Level Empire Media",
-    "description": "Request a quote for video production, live streaming, event AV or a documentary. Na Level Empire Media replies within one business day."
+    "title": "Contact & Quotes | Na level Empire",
+    "description": "Ask Na level Empire for a quote: sound and lighting, live streaming, event filming, videos, full event management or equipment rental in Toronto."
   },
   "sections": [
     {
@@ -17,7 +17,7 @@
       "topics": [
         {
           "topic": "production",
-          "label": "Media & Production"
+          "label": "Project or Quote"
         },
         {
           "topic": "partnerships",
@@ -25,7 +25,7 @@
         },
         {
           "topic": "careers",
-          "label": "Careers / Academy"
+          "label": "Careers / Training"
         },
         {
           "topic": "general",
@@ -39,7 +39,7 @@
         "lastName": "Last Name",
         "lastNamePlaceholder": "Smith",
         "organization": "Organization",
-        "organizationPlaceholder": "Your company / nonprofit",
+        "organizationPlaceholder": "Your organization (optional)",
         "email": "Email",
         "emailPlaceholder": "you@organization.com",
         "services": "Services Needed",
@@ -49,14 +49,15 @@
         "messagePlaceholder": "Describe your project, event, or idea — the more detail, the better we can prepare…"
       },
       "serviceOptions": [
-        "Video Production",
-        "Event Management",
+        "Sound & Stage Lighting",
         "Live Streaming",
-        "Sound Engineering",
-        "Lighting Design",
+        "Event Filming & Recording",
+        "Editing & Post-Production",
+        "Promotional or Training Video",
+        "Documentary",
+        "Full Event Management",
         "Equipment Rental",
-        "Documentary / Story",
-        "Post-Production"
+        "Film or TV Project"
       ],
       "budgetOptions": [
         "Under $5,000",
@@ -68,11 +69,11 @@
       "submitLabel": "Send Message →",
       "sendingLabel": "Sending…",
       "successTitle": "Message Sent!",
-      "successText": "Thank you! The Na Level Empire Media team will respond within 1 business day.",
+      "successText": "Thank you! The Na level Empire team will get back to you soon.",
       "errorText": "Sorry, your message didn't send. Please try again, or email us at",
       "panel": {
-        "title": "Let's Build Something Meaningful",
-        "text": "We work with nonprofits, government agencies, educational institutions, and mission-driven businesses across the GTA. Social procurement inquiries are always welcome.",
+        "title": "Let’s Plan It Together",
+        "text": "We work with community groups, schools, charities, families, small businesses and public agencies in Toronto, and with local crews elsewhere in Canada. Every quote is explained in plain language.",
         "locationLabel": "Location",
         "emailLabel": "Email",
         "phoneLabel": "Phone",

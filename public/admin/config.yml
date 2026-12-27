@@ -1274,18 +1274,8 @@ collections:
                     widget: string
                     maxlength: 60
       - name: projects
-        label: Projects
+        label: Services
         file: src/content/pages/{{locale}}/projects.json
-        i18n: true
-        fields: *shared1
-      - name: media
-        label: Media Hub
-        file: src/content/pages/{{locale}}/media.json
-        i18n: true
-        fields: *shared1
-      - name: news
-        label: News
-        file: src/content/pages/{{locale}}/news.json
         i18n: true
         fields: *shared1
       - name: impact
@@ -1827,6 +1817,7 @@ collections:
                 maxlength: 30
               - name: hours
                 label: Business hours
+                required: false
                 i18n: true
                 widget: string
                 maxlength: 60

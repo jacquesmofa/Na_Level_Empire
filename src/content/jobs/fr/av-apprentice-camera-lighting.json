@@ -5,6 +5,6 @@
   "location": "Toronto (Ont.)",
   "summary": "Poste d’entrée avec formation entièrement rémunérée. Aucune expérience requise.",
   "order": 20,
-  "open": true,
+  "open": false,
   "placeholder": true
 }

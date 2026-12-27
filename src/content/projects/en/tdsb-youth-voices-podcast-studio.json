@@ -14,6 +14,6 @@
     "alt": "Podcast studio with microphones"
   },
   "order": 90,
-  "published": true,
+  "published": false,
   "placeholder": true
 }

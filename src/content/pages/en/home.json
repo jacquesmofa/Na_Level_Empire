@@ -1,46 +1,45 @@
 {
   "seo": {
-    "title": "Na Level Empire Media | Toronto AV Production & Social Enterprise",
-    "description": "Toronto's cinematic audiovisual production social enterprise: AV production, live streaming, event management and community workforce development."
+    "title": "Na level Empire | Film, audiovisual & event production, Toronto",
+    "description": "Toronto production company since 2011: sound, lighting, filming, live streaming, events, films and TV, with a paid trainee on every crew."
   },
   "sections": [
     {
       "type": "hero",
-      "eyebrow": "Toronto's AV Social Enterprise",
+      "eyebrow": "Film · Audiovisual · Events — Toronto, since 2011",
       "headlineLines": [
-        "WHERE",
-        "VISION",
-        "MEETS"
+        "A NEW",
+        "STORYTELLER",
+        "ON EVERY"
       ],
-      "headlineAccent": "IMPACT",
-      "intro": "Cinematic-grade audiovisual production and event management — powered by a workforce built from Toronto's most vibrant communities.",
+      "headlineAccent": "JOB",
+      "intro": "Clear sound, good light, a reliable recording, a live stream that works and a well-run event, plus films and television. On every crew, a paid trainee learns the trade.",
       "buttons": [
         {
-          "label": "View Our Work",
-          "link": "/projects"
+          "label": "Our Services",
+          "link": "/services"
         },
         {
-          "label": "Start a Project",
+          "label": "Get a Quote",
           "link": "/contact"
         }
       ],
       "stats": [
         {
-          "value": "100",
-          "suffix": "+",
-          "label": "Events Produced",
+          "value": "2011",
+          "label": "Founded in Toronto",
           "kind": "result"
         },
         {
           "value": "50",
           "suffix": "+",
-          "label": "Lives Impacted",
+          "label": "Projects led by our founder",
           "kind": "result"
         },
         {
-          "value": "12",
-          "suffix": "K",
-          "label": "Training Hours",
+          "value": "20",
+          "suffix": "+",
+          "label": "Years of founder experience",
           "kind": "result"
         }
       ],
@@ -77,105 +76,130 @@
       "label": "What We Do",
       "cards": [
         {
-          "icon": "camera",
-          "title": "AV Production",
-          "text": "4K video production, sound engineering, lighting design, and full post-production for any scale of project.",
+          "icon": "live",
+          "title": "Be Heard and Seen",
+          "text": "Microphones, speakers, sound mixing and stage lighting, with operators.",
           "image": {
-            "url": "https://images.pexels.com/photos/38011536/pexels-photo-38011536.jpeg",
-            "alt": "Videographer with a camera on location"
-          }
+            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
+            "alt": "Woman speaking into a microphone"
+          },
+          "link": "/services"
         },
         {
-          "icon": "live",
-          "title": "Live Streaming",
-          "text": "Hybrid event broadcasting, YouTube Live, multilingual streams, and custom RTMP delivery for global audiences.",
+          "icon": "play",
+          "title": "Reach People Who Cannot Attend",
+          "text": "Live streaming of events and webinars, with a recording afterward.",
           "image": {
             "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
             "alt": "Live broadcast switcher and monitors"
-          }
+          },
+          "link": "/services"
         },
         {
-          "icon": "team",
-          "title": "Event Management",
-          "text": "End-to-end event planning: galas, conferences, community events, and corporate activations across the GTA.",
+          "icon": "camera",
+          "title": "Keep a Record",
+          "text": "Event filming, audio recording, editing and post-production.",
           "image": {
-            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
-            "alt": "Gala venue with stage lights"
-          }
+            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
+            "alt": "Camera operator behind the scenes"
+          },
+          "link": "/services"
         },
         {
           "icon": "film",
-          "title": "Community Stories",
-          "text": "Bespoke documentary shorts, impact reels, and multilingual content celebrating Toronto's diverse communities.",
+          "title": "Explain or Promote Your Work",
+          "text": "Promotional, training and documentary videos.",
           "image": {
             "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
             "alt": "Documentary interview being filmed outdoors"
-          }
+          },
+          "link": "/services"
+        },
+        {
+          "icon": "team",
+          "title": "Run the Whole Event",
+          "text": "Full planning, venue sourcing, budgeting, vendor management (catering, decor, entertainment), registration, on-site logistics and a post-event report.",
+          "image": {
+            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
+            "alt": "Gala venue with stage lights"
+          },
+          "link": "/services"
+        },
+        {
+          "icon": "stack",
+          "title": "Do It Yourself",
+          "text": "Rental of audio, video and lighting equipment.",
+          "image": {
+            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "alt": "Sound mixing desk in a studio"
+          },
+          "link": "/services"
         }
       ]
     },
     {
-      "type": "statsBand",
-      "style": "band",
-      "stats": [
-        {
-          "value": "$500K",
-          "label": "Year 3 Revenue Target",
-          "kind": "target"
-        },
-        {
-          "value": "25%",
-          "label": "Profit Reinvested",
-          "kind": "target"
-        },
-        {
-          "value": "8+",
-          "label": "Community Hires Year 1",
-          "kind": "target"
-        },
-        {
-          "value": "B Corp",
-          "label": "Certification Pathway",
-          "kind": "target"
-        }
-      ]
-    },
-    {
-      "type": "latestWork",
-      "label": "Latest Work",
-      "items": [
-        {
-          "category": "Documentary",
-          "title": "Community Voices: Scarborough Rising",
-          "image": {
-            "url": "https://images.pexels.com/photos/2057857/pexels-photo-2057857.jpeg",
-            "alt": "Filmmaker with a stabilised camera outdoors"
-          },
-          "link": "/projects"
-        },
-        {
-          "category": "Live Event AV",
-          "title": "Toronto Non-Profit Gala 2025",
-          "image": {
-            "url": "https://images.pexels.com/photos/38954247/pexels-photo-38954247.jpeg",
-            "alt": "Gala ballroom lit in purple"
-          },
-          "link": "/projects"
-        },
-        {
-          "category": "Brand Film",
-          "title": "Credit Union Impact Campaign",
-          "image": {
-            "url": "https://images.pexels.com/photos/8088390/pexels-photo-8088390.jpeg",
-            "alt": "Director guiding an interview shoot on set"
-          },
-          "link": "/projects"
-        }
+      "type": "textImage",
+      "label": "The Idea That Sets Us Apart",
+      "title": "Every job leaves something with three people",
+      "paragraphs": [
+        "Our way of working comes from the njangi of the Cameroon Grassfields, our founder’s home region. In a njangi, every member contributes to a shared pot, and each member takes a turn to receive it. Nobody is only a giver, and nobody is only a receiver.",
+        "The client receives professional work, at a price explained in plain language before we start.",
+        "The trainee receives a paid place on the crew, a mentor and a credit for the work.",
+        "The community keeps its record. We hand over finished files labelled with names, dates and places, so people can still find and use them years later."
       ],
+      "image": {
+        "url": "https://images.pexels.com/photos/38886710/pexels-photo-38886710.jpeg",
+        "alt": "Documentary crew filming with community members"
+      },
+      "imageSide": "right",
+      "background": "dark",
       "button": {
-        "label": "View All Projects",
-        "link": "/projects"
+        "label": "About Us",
+        "link": "/about"
       }
+    },
+    {
+      "type": "cardGrid",
+      "style": "values",
+      "label": "Our Goals",
+      "cards": [
+        {
+          "title": "Make the Basics Accessible",
+          "text": "Simple, clearly priced sound, video, lighting and live-stream packages for small organizations and families."
+        },
+        {
+          "title": "A Learner on Every Crew",
+          "text": "At least one paid trainee with a real role on each production, with a named mentor."
+        },
+        {
+          "title": "Protect Community Memory",
+          "text": "Every project delivered as an organized, labelled record that the client owns and can use."
+        },
+        {
+          "title": "Tell Stories From the Inside",
+          "text": "Films and series in which communities, including the African and Caribbean diaspora, shape how they are shown."
+        },
+        {
+          "title": "Grow From Toronto to Canada",
+          "text": "A strong base in Toronto, then Ontario, then work with local crews in other provinces."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Tell us what you need",
+      "text": "Every quote is written and explained in plain language before we start.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
     }
   ]
 }

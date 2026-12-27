@@ -5,6 +5,6 @@
   "location": "Toronto (Ont.)",
   "summary": "Bâtir des relations avec des OBNL, des organismes publics et des entreprises engagées en ESG.",
   "order": 60,
-  "open": true,
+  "open": false,
   "placeholder": true
 }

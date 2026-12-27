@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Impact social | Na Level Empire Media",
-    "description": "Comment Na Level Empire Media forme et embauche dans les communautés sous-représentées de Toronto, réinvestit 25 % de ses profits et vise la certification B Corp."
+    "title": "Impact social | Na level Empire",
+    "description": "Na level Empire intègre à ses équipes des jeunes et des adultes qui font face à des obstacles à l’emploi, les paie équitablement et leur apprend le métier."
   },
   "sections": [
     {
@@ -11,83 +11,68 @@
       "titleAccent": "SOCIAL"
     },
     {
+      "type": "quote",
+      "paragraphs": [
+        "Chaque production est aussi un lieu de formation. Nous intégrons à nos équipes des jeunes et des adultes qui font face à des obstacles à l’emploi, nous les payons équitablement et nous leur apprenons le métier aux côtés de professionnels.",
+        "Nous recrutons des personnes nouvellement arrivées, des jeunes Autochtones, des personnes en situation de handicap et des personnes de milieux à faible revenu. Des organismes communautaires nous aident à les repérer et à les soutenir.",
+        "Une part importante de nos profits sera réinvestie dans la formation et le soutien de nos employés."
+      ],
+      "quote": "« Un Canada où aucune communauté ne perd son histoire faute d’une caméra, d’un micro ou de quelqu’un qui sait s’en servir. »",
+      "source": "Notre vision"
+    },
+    {
       "type": "cardGrid",
-      "style": "pillars",
+      "style": "perks",
+      "label": "Ce que nous offrons aux stagiaires",
       "cards": [
         {
-          "icon": "stack",
-          "title": "Des compétences pour la vie",
-          "text": "Chaque production est une salle de classe. Notre modèle d’apprentissage forme les jeunes à la caméra, au son, à l’éclairage, au montage et à la diffusion en direct — des compétences qui mènent directement à des carrières durables dans l’industrie médiatique torontoise de plus de 2 G$."
+          "icon": "chart",
+          "title": "Un emploi payé",
+          "text": "Un travail avec un salaire équitable et des avantages."
+        },
+        {
+          "icon": "camera",
+          "title": "Des compétences pratiques",
+          "text": "Une formation en cours d’emploi en gestion d’événements, caméra, son, éclairage et montage, donnée par des professionnels d’expérience."
         },
         {
           "icon": "team",
-          "title": "Qui nous embauchons en premier",
-          "text": "Nous recrutons activement dans les communautés sous-représentées de Toronto : personnes nouvellement arrivées et réfugiées, jeunes Autochtones, personnes en situation de handicap et jeunes de milieux à faible revenu. Notre équipe reflète la ville que nous servons."
-        },
-        {
-          "icon": "time",
-          "title": "Réinvestissement de 25 % des profits",
-          "text": "Au moins 25 % des profits nets sont réinvestis dans nos programmes de formation, le soutien en santé mentale, l’accès à l’équipement pour le personnel et les partenariats communautaires — un engagement inscrit dans nos documents de gouvernance."
+          "title": "Des compétences en milieu de travail",
+          "text": "De la pratique en communication, en travail d’équipe et en résolution de problèmes."
         },
         {
           "icon": "home",
-          "title": "Parcours B Corp",
-          "text": "Nous suivons un parcours structuré vers la certification B Corp d’ici l’année 3 — une norme reconnue mondialement pour les entreprises qui respectent les plus hauts standards de performance sociale et environnementale, de transparence et de responsabilité."
+          "title": "Du mentorat",
+          "text": "Un mentor nommé et un soutien continu dans un milieu inclusif qui donne confiance."
+        },
+        {
+          "icon": "stack",
+          "title": "Un parcours professionnel",
+          "text": "De l’expérience et du perfectionnement qui mènent à un emploi durable dans le métier."
         }
       ]
     },
     {
-      "type": "statsBand",
-      "style": "tiles",
-      "stats": [
-        {
-          "value": "8–12",
-          "label": "Embauches communautaires — objectif année 1",
-          "kind": "target"
-        },
-        {
-          "value": "1,200+",
-          "label": "Heures de formation offertes par année",
-          "kind": "target"
-        },
-        {
-          "value": "70%+",
-          "label": "Taux de rétention du personnel visé",
-          "kind": "target"
-        }
+      "type": "richText",
+      "label": "Comment nous mesurons notre impact",
+      "width": "narrow",
+      "paragraphs": [
+        "Le nombre de personnes employées et formées, la rétention, la progression des salaires et l’avancement professionnel, les commentaires des employés et les partenariats avec les organismes communautaires."
       ]
     },
     {
-      "type": "partners",
-      "label": "Partenaires communautaires",
-      "partners": [
+      "type": "callToAction",
+      "style": "dark",
+      "title": "Votre organisme accompagne des personnes qui cherchent un premier pas?",
+      "text": "Nous travaillons avec des organismes communautaires pour repérer et soutenir des stagiaires. Parlons-en.",
+      "buttons": [
         {
-          "name": "George Brown College",
-          "placeholder": true
+          "label": "Nous joindre",
+          "link": "/contact"
         },
         {
-          "name": "Partenaire communautaire 1",
-          "placeholder": true
-        },
-        {
-          "name": "Partenaire communautaire 2",
-          "placeholder": true
-        },
-        {
-          "name": "Partenaire communautaire 3",
-          "placeholder": true
-        },
-        {
-          "name": "Partenaire communautaire 4",
-          "placeholder": true
-        },
-        {
-          "name": "Partenaire communautaire 5",
-          "placeholder": true
-        },
-        {
-          "name": "Partenaire communautaire 6",
-          "placeholder": true
+          "label": "Rejoindre une équipe",
+          "link": "/careers"
         }
       ]
     }

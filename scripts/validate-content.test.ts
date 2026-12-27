@@ -73,7 +73,12 @@ test('two featured stories fail', () => {
 });
 
 test('a news category that is not on the News page fails', () => {
-  const errors = validateWith((d) => edit(d, 'news/en/meet-the-apprentices.json', (n) => (n.category = 'sports')));
+  // The site has no News page for now; the rule applies again as soon as one comes back.
+  const feed = { type: 'newsFeed', categories: [{ key: 'company', label: 'Company News' }] };
+  const errors = validateWith((d) => {
+    writeFileSync(join(d, 'pages', 'en', 'news.json'), JSON.stringify({ sections: [feed] }));
+    edit(d, 'news/en/meet-the-apprentices.json', (n) => (n.category = 'sports'));
+  });
   assert.ok(errors.some((e) => e.includes('"sports" is not a category')), errors.join('\n'));
 });
 
@@ -93,7 +98,7 @@ test('an image in our Cloudinary folder passes', () => {
 
 test('English and French with different sections fail', () => {
   const errors = validateWith((d) => edit(d, 'pages/fr/home.json', (p) => p.sections.pop()));
-  assert.ok(errors.some((e) => e.includes('pages/fr/home.json') && e.includes('English has 4 item(s), this language has 3')), errors.join('\n'));
+  assert.ok(errors.some((e) => e.includes('pages/fr/home.json') && e.includes('English has 5 item(s), this language has 4')), errors.join('\n'));
 });
 
 test('a changed image or link in only one language fails', () => {

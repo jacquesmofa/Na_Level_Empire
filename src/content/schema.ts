@@ -349,7 +349,7 @@ export const PageSchema = z.strictObject({
 export type Page = z.infer<typeof PageSchema>;
 
 /** Paths editors cannot use for new pages (fixed pages and system folders). */
-export const RESERVED_SLUGS = ['projects', 'media', 'news', 'impact', 'careers', 'about', 'contact', 'fr', 'en', 'admin', 'api', 'assets', '__blocks'];
+export const RESERVED_SLUGS = ['services', 'projects', 'media', 'news', 'impact', 'careers', 'about', 'contact', 'fr', 'en', 'admin', 'api', 'assets', '__blocks'];
 
 /** Pages editors create themselves, served at /<slug> and /fr/<slug>. */
 export const CustomPageSchema = z.strictObject({
@@ -385,7 +385,8 @@ export const SettingsSchema = z.strictObject({
     location: text(80),
     email: z.email(),
     phone: text(30),
-    hours: text(60),
+    /** Leave empty to hide the line. */
+    hours: optionalText(60),
   }),
   social: z.array(SocialSchema).max(6),
   nav: z.array(ButtonSchema).min(1).max(9),

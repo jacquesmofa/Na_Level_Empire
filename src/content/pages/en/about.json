@@ -1,57 +1,79 @@
 {
   "seo": {
-    "title": "About NLEM | Na Level Empire Media",
-    "description": "Na Level Empire Media is a Toronto audiovisual production and event management social enterprise building a workforce from underrepresented communities."
+    "title": "About Us | Na level Empire",
+    "description": "Na level Empire is an independent film, audiovisual and event production company in Toronto, founded in 2011 by filmmaker Elvis Tanwie."
   },
   "sections": [
     {
       "type": "pageHeader",
       "eyebrow": "Our Story",
-      "title": "ABOUT",
-      "titleAccent": "NLEM"
+      "title": "WHO WE",
+      "titleAccent": "ARE"
     },
     {
       "type": "quote",
       "paragraphs": [
-        "Na Level Empire Media was founded on a single conviction: that extraordinary audiovisual production and genuine community empowerment are not competing goals — they are the same goal, pursued at the same time.",
-        "We are a Toronto-based audiovisual production and event management social enterprise, incorporated under Ontario law, operating at the intersection of creative excellence and social accountability.",
-        "What makes us different isn't just what we produce — it's who produces it. Our workforce is deliberately drawn from communities that have historically been shut out of Canada's creative industries: newcomers, Indigenous youth, individuals with disabilities, and young people from low-income backgrounds.",
-        "Every client who works with NLEM gets world-class production. And every project we complete advances a workforce that is stronger, more skilled, and more connected to the industry they deserve to lead."
+        "Na level Empire is an independent production company in Toronto, established in 2011. We make films and television, and we provide the everyday audiovisual services that people and organizations need: clear sound, good light, a reliable recording, a live stream that works, and a well-run event.",
+        "Every production is also a training ground. We bring youth and adults who face barriers to employment onto our crews, pay them fairly, and teach them the trade beside working professionals."
       ],
-      "quote": "\"We don't just tell stories. We build the people who tell them.\"",
-      "source": "Na Level Empire Media Founding Charter"
+      "quote": "“To give every community in Toronto and across Canada access to professional sound, picture and live production, and to train a new storyteller on every job we do.”",
+      "source": "Our mission"
     },
     {
-      "type": "teamGrid",
-      "label": "Leadership"
+      "type": "textImage",
+      "label": "Leadership",
+      "title": "Elvis Tanwie, Founder and Chief Executive Officer",
+      "paragraphs": [
+        "Elvis Tanwie is a filmmaker and educator with more than two decades of experience and over fifty projects. He directed the television series Bad Angel 312 over five years, holds the Project Management Professional (PMP) certification, and teaches film studies and visual arts in Toronto.",
+        "He founded Na level Empire in 2011. He sets the company’s direction, approves projects and answers to clients for the result."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
+        "alt": "Camera operator filming with a cinema camera"
+      },
+      "imageSide": "left",
+      "background": "light"
     },
     {
       "type": "cardGrid",
       "style": "values",
+      "label": "Our Values",
       "cards": [
         {
           "title": "Impact",
-          "text": "We measure success in two currencies: client satisfaction and community transformation. Both matter equally."
+          "text": "We judge our work by the jobs, skills and records it leaves behind."
         },
         {
           "title": "Excellence",
-          "text": "Social enterprise doesn't mean second-best. We deliver production quality that competes with any studio in Canada."
+          "text": "Small events receive the same professional standard as large ones."
         },
         {
           "title": "Inclusion",
-          "text": "A team built from Toronto's diversity creates content that is richer, more authentic, and more culturally resonant."
-        },
-        {
-          "title": "Transparency",
-          "text": "We publish our annual Social Impact Report. Stakeholders deserve to see exactly where our profits go."
-        },
-        {
-          "title": "Sustainability",
-          "text": "Financial sustainability and environmental responsibility are both embedded in our Ontario corporate governance."
+          "text": "We create a supportive and equitable place to work."
         },
         {
           "title": "Collaboration",
-          "text": "Our best work happens in partnership — with clients, community organizations, colleges, and the city we love."
+          "text": "We plan with clients, employees and community organizations."
+        },
+        {
+          "title": "Sustainability",
+          "text": "We operate in an environmentally and financially responsible way, and choose reliable, ethical and local suppliers where possible."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Tell us what you need",
+      "text": "Every quote is written and explained in plain language before we start.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
         }
       ]
     }

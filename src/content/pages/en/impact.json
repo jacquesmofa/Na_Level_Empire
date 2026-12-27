@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Social Impact | Na Level Empire Media",
-    "description": "How Na Level Empire Media trains and hires from underrepresented Toronto communities, reinvests 25% of profits and works toward B Corp certification."
+    "title": "Social Impact | Na level Empire",
+    "description": "Na level Empire brings youth and adults facing barriers to employment onto its crews, pays them fairly and teaches them the trade."
   },
   "sections": [
     {
@@ -11,83 +11,68 @@
       "titleAccent": "IMPACT"
     },
     {
+      "type": "quote",
+      "paragraphs": [
+        "Every production is also a training ground. We bring youth and adults who face barriers to employment onto our crews, pay them fairly, and teach them the trade beside working professionals.",
+        "We recruit newcomers, Indigenous youth, people with disabilities and people from low-income backgrounds. Community organizations help us identify and support them.",
+        "A significant portion of our profits will be reinvested in training and support for our employees."
+      ],
+      "quote": "“A Canada where no community’s story is lost for want of a camera, a microphone, or someone who knows how to use them.”",
+      "source": "Our vision"
+    },
+    {
       "type": "cardGrid",
-      "style": "pillars",
+      "style": "perks",
+      "label": "What We Offer Trainees",
       "cards": [
         {
-          "icon": "stack",
-          "title": "Skills That Last a Lifetime",
-          "text": "Every production is a classroom. Our apprentice-based model trains youth in camera operation, sound engineering, lighting, editing, and live streaming — skills that translate directly into sustainable careers in Toronto's $2B+ media industry."
+          "icon": "chart",
+          "title": "Paid Employment",
+          "text": "Work with fair wages and benefits."
+        },
+        {
+          "icon": "camera",
+          "title": "Hands-On Skills",
+          "text": "On-the-job training in event management, camera, sound, lighting and editing, led by experienced professionals."
         },
         {
           "icon": "team",
-          "title": "Who We Hire First",
-          "text": "We actively recruit from Toronto's underrepresented communities: newcomers and refugees, Indigenous youth, individuals with disabilities, and young people from low-income backgrounds. Our workforce reflects the city we serve."
-        },
-        {
-          "icon": "time",
-          "title": "25% Profit Reinvestment",
-          "text": "A minimum of 25% of net profits is reinvested into our training programs, mental health support, equipment access for employees, and community partnerships — a commitment written into our corporate governance documents."
+          "title": "Workplace Skills",
+          "text": "Practice in communication, teamwork and problem-solving."
         },
         {
           "icon": "home",
-          "title": "B Corp Pathway",
-          "text": "We are on a structured path to B Corp Certification by Year 3 — a globally recognized standard for businesses meeting the highest standards of social and environmental performance, transparency, and legal accountability."
+          "title": "Mentorship",
+          "text": "A named mentor and ongoing support in an inclusive workplace that builds confidence."
+        },
+        {
+          "icon": "stack",
+          "title": "A Career Path",
+          "text": "Experience and further professional development that lead to lasting work in the industry."
         }
       ]
     },
     {
-      "type": "statsBand",
-      "style": "tiles",
-      "stats": [
-        {
-          "value": "8–12",
-          "label": "Community Hires — Year 1 Target",
-          "kind": "target"
-        },
-        {
-          "value": "1,200+",
-          "label": "Training Hours Delivered Annually",
-          "kind": "target"
-        },
-        {
-          "value": "70%+",
-          "label": "Employee Retention Rate Target",
-          "kind": "target"
-        }
+      "type": "richText",
+      "label": "How We Measure Our Impact",
+      "width": "narrow",
+      "paragraphs": [
+        "The number of people employed and trained, retention, wage progression and career advancement, employee feedback, and partnerships with community organizations."
       ]
     },
     {
-      "type": "partners",
-      "label": "Community Partners",
-      "partners": [
+      "type": "callToAction",
+      "style": "dark",
+      "title": "Is your organization working with people looking for a start?",
+      "text": "We work with community organizations to identify and support trainees. Let’s talk.",
+      "buttons": [
         {
-          "name": "George Brown College",
-          "placeholder": true
+          "label": "Contact Us",
+          "link": "/contact"
         },
         {
-          "name": "Community Partner 1",
-          "placeholder": true
-        },
-        {
-          "name": "Community Partner 2",
-          "placeholder": true
-        },
-        {
-          "name": "Community Partner 3",
-          "placeholder": true
-        },
-        {
-          "name": "Community Partner 4",
-          "placeholder": true
-        },
-        {
-          "name": "Community Partner 5",
-          "placeholder": true
-        },
-        {
-          "name": "Community Partner 6",
-          "placeholder": true
+          "label": "Join a Crew",
+          "link": "/careers"
         }
       ]
     }

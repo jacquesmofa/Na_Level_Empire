@@ -43,7 +43,7 @@ export const SITE_CONFIG = {
     web3formsAccessKey: '8f5cc8e3-b118-4b73-b01b-80c13f0a3d61',
 
     /** Sender name shown in the inbox. */
-    fromName: 'Na Level Empire Media website',
+    fromName: 'Na level Empire website',
 
     /**
      * Email subject lines. They stay in English on both language versions so

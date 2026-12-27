@@ -1,28 +1,160 @@
 {
   "seo": {
-    "title": "Projets et portfolio | Na Level Empire Media",
-    "description": "Documentaires, AV événementiel, diffusion en direct et films de marque réalisés par Na Level Empire Media pour des OBNL, des collèges et la Ville de Toronto."
+    "title": "Services | Na level Empire",
+    "description": "Son et éclairage de scène, diffusion en direct, captation d’événements, vidéos, gestion complète d’événements et location d’équipement, à Toronto et au Canada."
   },
   "sections": [
     {
       "type": "pageHeader",
-      "eyebrow": "Notre portfolio",
-      "title": "PROJETS &",
-      "titleAccent": "RÉALISATIONS"
+      "eyebrow": "Ce que nous faisons",
+      "title": "NOS",
+      "titleAccent": "SERVICES",
+      "text": "Bien des clients n’ont pas besoin d’un studio de cinéma. Ils ont besoin que le discours soit entendu, que la cérémonie soit enregistrée et que la diffusion tienne. Nous traitons ce travail avec le même soin que nos films."
     },
     {
-      "type": "projectsGrid",
-      "showFilters": true,
-      "cardLink": "/contact",
-      "filterLabels": {
-        "all": "Tous",
-        "current": "En cours",
-        "past": "Terminés",
-        "av": "Production AV",
-        "event": "Événements",
-        "stream": "Diffusion en direct",
-        "doc": "Documentaire"
-      }
+      "type": "cardGrid",
+      "style": "services",
+      "label": "Quand vous voulez…",
+      "cards": [
+        {
+          "icon": "live",
+          "title": "Être entendu et vu",
+          "text": "Microphones, haut-parleurs, mixage du son et éclairage de scène, avec techniciens. Clients types : Groupes communautaires, écoles, congrès.",
+          "image": {
+            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
+            "alt": "Femme parlant dans un microphone"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "play",
+          "title": "Joindre ceux qui ne peuvent pas venir",
+          "text": "Diffusion en direct d’événements et de webinaires, avec un enregistrement par la suite. Clients types : Organismes de bienfaisance, associations, organismes publics.",
+          "image": {
+            "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
+            "alt": "Mélangeur vidéo et écrans de diffusion en direct"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "camera",
+          "title": "Garder une trace",
+          "text": "Captation vidéo d’événements, enregistrement audio, montage et postproduction. Clients types : Familles, groupes culturels, institutions.",
+          "image": {
+            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
+            "alt": "Caméraman dans les coulisses"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "film",
+          "title": "Expliquer ou faire connaître votre travail",
+          "text": "Vidéos promotionnelles, de formation et documentaires. Clients types : Petites entreprises, OBNL, éducateurs.",
+          "image": {
+            "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
+            "alt": "Entrevue documentaire filmée en extérieur"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "team",
+          "title": "Organiser tout l’événement",
+          "text": "Planification complète, recherche de salle, budget, gestion des fournisseurs (traiteur, décor, divertissement), inscriptions, logistique sur place et rapport après l’événement. Clients types : Congrès, galas, mariages, ateliers.",
+          "image": {
+            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
+            "alt": "Salle de gala sous les projecteurs"
+          },
+          "link": "/contact"
+        },
+        {
+          "icon": "stack",
+          "title": "Le faire vous-même",
+          "text": "Location d’équipement audio, vidéo et d’éclairage. Clients types : Producteurs indépendants, petits organismes.",
+          "image": {
+            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "alt": "Table de mixage dans un studio"
+          },
+          "link": "/contact"
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "Cinéma et télévision",
+      "title": "Des histoires racontées de l’intérieur",
+      "paragraphs": [
+        "Nous faisons du cinéma et de la télévision. Nous produisons des films et des séries où les communautés, dont les diasporas africaine et caribéenne, décident de la façon dont elles sont montrées.",
+        "Notre fondateur, Elvis Tanwie, a réalisé la série télévisée Bad Angel 312 pendant cinq ans et a mené plus de cinquante projets."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
+        "alt": "Chaise de réalisateur sur un plateau rouge"
+      },
+      "imageSide": "left",
+      "background": "dark"
+    },
+    {
+      "type": "textImage",
+      "label": "Où nous travaillons",
+      "title": "Établis à Toronto, actifs partout au Canada",
+      "paragraphs": [
+        "À Toronto, nous planifions, formons l’équipe et livrons les projets nous-mêmes.",
+        "Ailleurs au Canada, nous planifions et montons à partir de Toronto et travaillons avec des équipes locales sur place lorsque c’est possible. Cela réduit les frais de déplacement et donne du travail à la communauté d’accueil."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Silhouette de Toronto et la tour CN la nuit"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
+      "type": "cardGrid",
+      "style": "pillars",
+      "label": "Comment se déroule un projet",
+      "cards": [
+        {
+          "icon": "chart",
+          "title": "Demande et soumission",
+          "text": "Nous notons vos besoins et vous envoyons une soumission écrite."
+        },
+        {
+          "icon": "time",
+          "title": "Planification",
+          "text": "Le gestionnaire d’événements ou le responsable de production confirme l’horaire, l’équipe, l’équipement et la salle."
+        },
+        {
+          "icon": "team",
+          "title": "Formation de l’équipe",
+          "text": "Un stagiaire se joint à l’équipe, avec un mentor nommé."
+        },
+        {
+          "icon": "camera",
+          "title": "Production",
+          "text": "Le responsable du service dirige l’événement ou le tournage et reste votre seul interlocuteur."
+        },
+        {
+          "icon": "home",
+          "title": "Livraison et bilan",
+          "text": "Nous montons, identifions et remettons les fichiers, puis nous vous demandons, à vous et au stagiaire, ce qu’il faut améliorer."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Dites-nous ce dont vous avez besoin",
+      "text": "Chaque soumission est écrite et expliquée en langage clair avant de commencer.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
     }
   ]
 }
