@@ -1,0 +1,15 @@
+// Cloudflare (Workers static assets) settings for nalevelempire.ca.
+// The site is plain files in dist/ (built by `npm run build`); no server code runs.
+// No secrets ever go in this file: the repository is public.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nalevelempire",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown addresses get dist/404.html with a 404 status.
+    "not_found_handling": "404-page",
+    // /services serves services.html; /services.html forwards to /services.
+    "html_handling": "drop-trailing-slash"
+  }
+}

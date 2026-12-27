@@ -204,7 +204,7 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 
 ## Launch on nalevelempire.ca (26 Dec 2026)
 
-- Domain **nalevelempire.ca**, bought by the client at **Cloudflare** (client's own account). The site is hosted free on **Cloudflare Pages** in the same account, built from this repo (`main`): build command `npm run build`, output `dist`, Node from `.nvmrc`. No environment variables needed: the site address defaults to https://nalevelempire.ca.
+- Domain **nalevelempire.ca**, bought by the client at **Cloudflare** (client's own account). The site is hosted free on **Cloudflare Workers (static assets)** in the same account, project `nalevelempire`, built from this repo (`main`) by Workers Builds: build command `npm run build`, deploy command `npx wrangler deploy`, settings in `wrangler.jsonc` (serves `dist/`, 404 page, clean addresses). Node from `.nvmrc`. No environment variables needed: the site address defaults to https://nalevelempire.ca.
 - Cloudflare reads `public/_headers` (security + cache headers) and `public/_redirects` (old prototype addresses /projects, /media, /news). `vercel.json` was removed: Vercel's free plan is non-commercial.
 - Content comes from the client's Company Overview (Word, 26 Dec). Unconfirmed prototype content is hidden, see PLACEHOLDERS.md. Pages: Home, Services (/services, page id `projects`), Social Impact, Careers, About, Contact (EN + /fr).
 - Share pictures and icons: `node scripts/share-cards.mjs` (needs Chrome + playwright-core), writes public/social/<lang>/<page>.jpg and the favicons.
