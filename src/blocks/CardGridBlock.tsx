@@ -26,7 +26,7 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <section className="px-6 md:px-20 py-20 border-t border-gold/10 bg-cream">
           {block.label && <SectionLabel onLight>{block.label}</SectionLabel>}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className={`grid grid-cols-1 sm:grid-cols-2 ${block.cards.length % 3 === 0 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'} gap-4`}>
             {block.cards.map((card) => (
               <CardShell
                 key={card.title}
@@ -100,7 +100,7 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <div className="px-6 md:px-20 py-16 bg-deep" style={{ borderTop: '1px solid rgba(200,146,42,0.1)' }}>
           {block.label && <SectionLabel className="mb-10">{block.label}</SectionLabel>}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className={`grid grid-cols-1 sm:grid-cols-2 ${block.cards.length % 4 === 0 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-8`}>
             {block.cards.map((card) => (
               <CardShell key={card.title} card={card} className="flex flex-col gap-3">
                 {card.icon && (

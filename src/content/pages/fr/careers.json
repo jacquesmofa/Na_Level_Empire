@@ -20,37 +20,6 @@
     },
     {
       "type": "cardGrid",
-      "style": "perks",
-      "cards": [
-        {
-          "icon": "chart",
-          "title": "Un emploi payé",
-          "text": "Un travail avec un salaire équitable et des avantages."
-        },
-        {
-          "icon": "camera",
-          "title": "Des compétences pratiques",
-          "text": "Une formation en cours d’emploi en gestion d’événements, caméra, son, éclairage et montage, donnée par des professionnels d’expérience."
-        },
-        {
-          "icon": "team",
-          "title": "Des compétences en milieu de travail",
-          "text": "De la pratique en communication, en travail d’équipe et en résolution de problèmes."
-        },
-        {
-          "icon": "home",
-          "title": "Du mentorat",
-          "text": "Un mentor nommé et un soutien continu dans un milieu inclusif qui donne confiance."
-        },
-        {
-          "icon": "stack",
-          "title": "Un parcours professionnel",
-          "text": "De l’expérience et du perfectionnement qui mènent à un emploi durable dans le métier."
-        }
-      ]
-    },
-    {
-      "type": "cardGrid",
       "style": "pillars",
       "label": "Comment l’entreprise est organisée",
       "cards": [

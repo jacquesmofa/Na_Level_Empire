@@ -20,37 +20,6 @@
     },
     {
       "type": "cardGrid",
-      "style": "perks",
-      "cards": [
-        {
-          "icon": "chart",
-          "title": "Paid Employment",
-          "text": "Work with fair wages and benefits."
-        },
-        {
-          "icon": "camera",
-          "title": "Hands-On Skills",
-          "text": "On-the-job training in event management, camera, sound, lighting and editing, led by experienced professionals."
-        },
-        {
-          "icon": "team",
-          "title": "Workplace Skills",
-          "text": "Practice in communication, teamwork and problem-solving."
-        },
-        {
-          "icon": "home",
-          "title": "Mentorship",
-          "text": "A named mentor and ongoing support in an inclusive workplace that builds confidence."
-        },
-        {
-          "icon": "stack",
-          "title": "A Career Path",
-          "text": "Experience and further professional development that lead to lasting work in the industry."
-        }
-      ]
-    },
-    {
-      "type": "cardGrid",
       "style": "pillars",
       "label": "How the Company Is Organized",
       "cards": [
