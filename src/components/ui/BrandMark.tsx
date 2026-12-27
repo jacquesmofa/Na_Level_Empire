@@ -6,7 +6,7 @@ const LOST_LOGO = /readdy-site\.link|readdy\.ai/;
 type Props = { logo: { url: string; alt: string }; size?: 'sm' | 'md' | 'lg' };
 
 /**
- * NLEM's logo. Until the real logo file is uploaded (PLACEHOLDERS.md), shows the site's "NL" monogram
+ * NLEM's logo (settings → logo). If the logo still points at the lost Readdy file, shows the site's "NL" monogram
  * (same as the tab icon) with the name set in the brand fonts, so no broken picture ever appears.
  */
 export default function BrandMark({ logo, size = 'md' }: Props) {
@@ -16,7 +16,9 @@ export default function BrandMark({ logo, size = 'md' }: Props) {
   const last = words.length > 1 ? words[words.length - 1] : '';
   const name = last ? words.slice(0, -1).join(' ') : logo.alt;
   if (!LOST_LOGO.test(logo.url)) {
-    return <img src={cld(logo.url, { width: 360 })} alt={logo.alt} className={`${h} w-auto object-contain`} style={{ maxWidth: '180px' }} />;
+    // The real logo is wide and detailed (crest above the name), so it is shown a little taller than the stand-in.
+    const imgH = { sm: 'h-14', md: 'h-20', lg: 'h-28' }[size];
+    return <img src={cld(logo.url, { width: 720 })} alt={logo.alt} className={`${imgH} w-auto object-contain`} style={{ maxWidth: '240px' }} />;
   }
   return (
     <span className="flex items-center gap-2.5" role="img" aria-label={logo.alt}>

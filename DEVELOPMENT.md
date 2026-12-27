@@ -109,6 +109,9 @@ docs/template-repo.md      starting another client's site from this one
 
 - Content stores the plain Cloudinary URL plus `alt`. Zod accepts only
   `https://res.cloudinary.com/beavj5sp/image/upload/[v…/]nlem/…`.
+  Also accepted: Pexels stock photos, and files kept in this repository
+  under `public/images/` written as `/images/…` (the logo since 27 Dec 2026:
+  `/images/brand/na-level-empire-logo.png`); `cld()` adds BASE_PATH to them.
 - **Temporary:** `ALLOW_LEGACY_READDY_IMAGES` in schema.ts lets the
   prototype's Readdy images pass until `scripts/migrate-images.ts` runs
   (needs the unsigned Cloudinary preset `nlem_migration`; no API secret).

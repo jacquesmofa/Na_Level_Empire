@@ -45,7 +45,7 @@ export default function Navbar({ settings, nav }: { settings: SiteSettings; nav:
       >
         {/* Logo */}
         <Link to={localizePath('/', locale)} className="flex items-center gap-3 no-underline group flex-shrink-0">
-          <div className="h-11 w-auto flex items-center justify-center">
+          <div className="h-14 w-auto flex items-center justify-center">
             <BrandMark logo={settings.logo} size="sm" />
           </div>
         </Link>

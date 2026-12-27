@@ -214,10 +214,14 @@ async function main() {
 
   for (const locale of LOCALES as ("en" | "fr")[]) {
     const settings = getSettings(locale);
-    // The prototype's Readdy logo file is gone: use the site's own icon until the real logo is uploaded.
+    // The prototype's Readdy logo file is gone: use the site's own icon if the logo still points there.
+    // A logo kept in public/images/ comes back from cld() as a path; structured data needs a full address.
+    const logoSrc = cld(settings.logo.url, { width: 512 });
     const logo = /readdy/.test(settings.logo.url)
       ? `${site}/icon-512.png`
-      : cld(settings.logo.url, { width: 512 });
+      : /^https?:/.test(logoSrc)
+        ? logoSrc
+        : new URL(logoSrc, site + "/").href;
     const sameAs = settings.social
       .map((s: { url: string }) => s.url)
       .filter((u: string) => /^https?:/.test(u));

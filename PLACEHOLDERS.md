@@ -31,7 +31,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 
 | What | Where | Action |
 | --- | --- | --- |
-| Logo: the Readdy-hosted file no longer loads and no copy exists. The site shows the "NL" monogram + name in the brand fonts instead (src/components/ui/BrandMark.tsx) | `settings/{en,fr}/site.json` → logo | Send the logo file (PNG or SVG); upload it with the image button and it replaces the stand-in automatically |
+| Logo: the real file (crest + "NA LEVEL EMPIRE", gold) came by email on 27 Dec 2026; trimmed and resized to 720 px wide, kept at `public/images/brand/na-level-empire-logo.png` | `settings/{en,fr}/site.json` → logo | Done. The tab icons and share pictures still use the "NL" monogram |
 | All photos are licence-free Pexels stock photos (none used on another studio site) | every `image`, `reel` field | Replace with the company's own photos as they arrive |
 
 ## Language

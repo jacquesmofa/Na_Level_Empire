@@ -6,7 +6,9 @@
  *   q_auto  automatic quality
  *   w_N     width in pixels, c_limit never upscales
  * Licence-free stock photos from Pexels (images.pexels.com) are sized the same way with Pexels' own
- * parameters (auto=compress, w=N). Any other URL is returned unchanged.
+ * parameters (auto=compress, w=N). A file kept in public/images/ ("/images/…") gets the
+ * site's subfolder in front (BASE_PATH, e.g. on the GitHub Pages preview). Any other URL is
+ * returned unchanged.
  */
 import { SITE_CONFIG } from '@/site.config';
 
@@ -24,7 +26,14 @@ export function isPexels(url: string): boolean {
   return PEXELS.test(url);
 }
 
+/** "/images/brand/logo.png" → the address it is served at, with the site's subfolder if any. */
+export function sitePath(url: string): string {
+  const base = (typeof __BASE_PATH__ === 'string' ? __BASE_PATH__ : '/').replace(/\/+$/, '');
+  return base + url;
+}
+
 export function cld(url: string, { width }: { width: number }): string {
+  if (url.startsWith('/')) return sitePath(url);
   if (isPexels(url)) return `${url.split('?')[0]}?auto=compress&cs=tinysrgb&w=${Math.round(width)}`;
   if (!isCloudinary(url)) return url;
   return `${UPLOAD_PREFIX}f_auto,q_auto,w_${Math.round(width)},c_limit/${url.slice(UPLOAD_PREFIX.length)}`;

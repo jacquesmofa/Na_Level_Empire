@@ -44,12 +44,14 @@ export const ALLOW_LEGACY_READDY_IMAGES = true;
 const LEGACY_READDY = /^https:\/\/(?:readdy\.ai\/api\/search-image\?|storage\.readdy-site\.link\/)/;
 /** Licence-free Pexels stock photos stand in until NLEM's own photos are uploaded (listed in PLACEHOLDERS.md). */
 const STOCK_PEXELS = /^https:\/\/images\.pexels\.com\/photos\/\d+\/pexels-photo-\d+\.(?:jpeg|jpg|png)$/;
+/** Files kept in this repository under public/images/ (e.g. the logo, sent by the client on 27 Dec 2026). */
+export const SITE_IMAGE = /^\/images\/[\w\-/]+\.(?:png|jpe?g|webp|svg)$/i;
 
 export const ImageSchema = z.strictObject({
   url: z
     .string()
     .refine(
-      (u) => CLOUDINARY_IMAGE.test(u) || STOCK_PEXELS.test(u) || (ALLOW_LEGACY_READDY_IMAGES && LEGACY_READDY.test(u)),
+      (u) => CLOUDINARY_IMAGE.test(u) || STOCK_PEXELS.test(u) || SITE_IMAGE.test(u) || (ALLOW_LEGACY_READDY_IMAGES && LEGACY_READDY.test(u)),
       `must be an image uploaded to our Cloudinary (res.cloudinary.com/${CLOUD}/…/${FOLDER}/…) or a Pexels stock photo; pick it with the image button`,
     ),
   alt: text(150),
