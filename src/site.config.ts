@@ -30,17 +30,17 @@ export const SITE_CONFIG = {
    *  Where do the emails go? To the inbox the key was created with in the
    *  Web3Forms dashboard. Delivery is decided by the KEY, not by this file.
    *
-   *  ⚠️ TEMPORARY (Oct 2026): key created with levelempiremedia@gmail.com.
-   *  TO SWITCH TO THE OFFICIAL COMPANY EMAIL LATER (see docs/forms-and-email.md):
-   *    1. web3forms.com → create a form with the official email → copy its key
-   *    2. paste the new key below in place of the old one
-   *    3. CMS → Site settings → Site → Contact → Email: put the official address
+   *  Key created 26 Dec 2026 with the company email nalevel001@gmail.com.
+   *  TO CHANGE THE RECEIVING EMAIL LATER (see docs/forms-and-email.md):
+   *    1. web3forms.com → create a form with the new email → copy its key
+   *    2. paste the new key below in place of this one
+   *    3. CMS → Site settings → Site → Contact → Email: put the same address
    *       (that is the address visitors see on the site; it is content, not code)
    *  The key is public by design (Web3Forms says it may sit in browser code).
    */
   forms: {
-    // ↓↓↓ CHANGE THIS when the official Web3Forms form exists ↓↓↓
-    web3formsAccessKey: '8f5cc8e3-b118-4b73-b01b-80c13f0a3d61',
+    // ↓↓↓ Web3Forms key of nalevel001@gmail.com ↓↓↓
+    web3formsAccessKey: '6e1da680-7aa2-4641-a193-c04bb7bed67e',
 
     /** Sender name shown in the inbox. */
     fromName: 'Na level Empire website',

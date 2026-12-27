@@ -2,9 +2,9 @@
 
 Every form on the site emails its answers through **Web3Forms** to one inbox.
 
-> **Right now (temporary, Oct 2026):** the Web3Forms key belongs to
-> **levelempiremedia@gmail.com**. It will be replaced by the company's
-> official email. Section 3 says exactly how; it takes about 10 minutes.
+> **Now (since 26 Dec 2026):** the Web3Forms key belongs to the company email
+> **nalevel001@gmail.com**. To use another inbox later, follow section 3
+> (about 10 minutes).
 
 ## 1. The forms
 
@@ -70,11 +70,11 @@ editing for the switch.
    pencil (Edit).
 2. Find the line under `↓↓↓ CHANGE THIS ...` and replace the old key
    between the quotes with the new one.
-3. Update the comment above it ("TEMPORARY … levelempiremedia@gmail.com")
-   to the official address, so the next person knows.
+3. Update the comment above it (which names the receiving address) so the
+   next person knows.
 4. **Commit changes** → choose "Create a new branch and start a pull
    request" → open the pull request. When the checks are green, **Squash and
-   merge**. Vercel rebuilds; the live site uses the new key about 2 minutes
+   merge**. The site rebuilds by itself; the live site uses the new key about 2 minutes
    later. (Or ask your developer: "switch the forms key to `<new key>`".)
 
 **C. Show the official address to visitors** (2 minutes, in the CMS)
@@ -91,8 +91,8 @@ Also try **Apply Now** on `/careers` and the footer newsletter.
 
 **E. Tidy up**
 
-- In the old Web3Forms account (levelempiremedia@gmail.com) you can delete
-  the old key once the new one works.
+- In the old Web3Forms account you can delete the old key once the new one
+  works.
 - Update `PLACEHOLDERS.md` (remove the temporary-email line).
 - Recreate the inbox filters (section 4) in the new mailbox.
 

@@ -22,7 +22,7 @@ sections and new pages — in Sveltia CMS at `/admin`, at zero ongoing cost.
 | CMS | Sveltia CMS 0.248.0 (pinned) at `/admin`, GitHub backend, saves commit to `main` |
 | CMS login | GitHub OAuth relay: Vercel functions `api/auth.ts`, `api/callback.ts` |
 | Images | Cloudinary, cloud `beavj5sp`, root folder `nlem/` |
-| Forms | Web3Forms → levelempiremedia@gmail.com (temporary); key + subjects in `src/site.config.ts`, see `docs/forms-and-email.md` |
+| Forms | Web3Forms → nalevel001@gmail.com (key since 26 Dec 2026); key + subjects in `src/site.config.ts`, see `docs/forms-and-email.md` |
 | Hosting | Vercel (Hobby): preview per pull request, production from `main` |
 | CI | GitHub Actions `ci.yml` on pull requests: `npm ci`, `npm run check`, `npm run build` |
 | Node | 22 LTS (`.nvmrc`) |

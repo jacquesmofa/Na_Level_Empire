@@ -16,7 +16,7 @@ committed: keys and secrets go only into Vercel's environment variables.
 
 ## 2. Forms: Web3Forms access key
 
-Done (Oct 2026, temporary): the key for **levelempiremedia@gmail.com** is in
+Done (26 Dec 2026): the key for **nalevel001@gmail.com** is in
 `src/site.config.ts`. No Vercel variable is needed any more; if
 `VITE_WEB3FORMS_ACCESS_KEY` exists in Vercel you can delete it (the site no
 longer reads it).

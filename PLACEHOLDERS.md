@@ -25,7 +25,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | What | Where | Action |
 | --- | --- | --- |
 | Shown email nalevel001@gmail.com and phone +1 (437) 551-3155 (given by Jacques, 26 Dec) | `settings/{en,fr}/site.json` → contact | Done |
-| **Forms still deliver to levelempiremedia@gmail.com** (Web3Forms key from the prototype) | `src/site.config.ts` → forms.web3formsAccessKey | Create a Web3Forms key with nalevel001@gmail.com and paste it in (`docs/forms-and-email.md`, section 3) |
+| Forms deliver to nalevel001@gmail.com (Web3Forms key created by the client, 26 Dec 2026) | `src/site.config.ts` → forms.web3formsAccessKey | Done |
 
 ## Images and media
 
