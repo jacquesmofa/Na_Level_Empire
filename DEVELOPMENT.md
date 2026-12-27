@@ -209,3 +209,6 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - Content comes from the client's Company Overview (Word, 26 Dec). Unconfirmed prototype content is hidden, see PLACEHOLDERS.md. Pages: Home, Services (/services, page id `projects`), Social Impact, Careers, About, Contact (EN + /fr).
 - Share pictures and icons: `node scripts/share-cards.mjs` (needs Chrome + playwright-core), writes public/social/<lang>/<page>.jpg and the favicons.
 - Editing (/admin): the GitHub sign-in relay in `api/` was a Vercel function and does not run on Cloudflare; until a relay is set up, editors sign in to Sveltia with a GitHub token ("Sign in with token").
+
+- IndexNow (Bing, Yandex, Seznam…): key file public/2dbcab41e3a587cf97101e9777585d85.txt. After big changes, ping https://api.indexnow.org/indexnow with that key and the sitemap addresses.
+- Live since 27 Dec 2026 at https://nalevelempire.ca (checked: 12 pages 200, 0 broken images, old addresses forward, 404 page, security headers).
