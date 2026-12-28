@@ -6,7 +6,7 @@ import catalogue from './catalogue.json';
 export default function BlockCatalogue() {
   const page = catalogue as Page;
   return (
-    <main className="min-h-screen bg-charcoal text-cream pt-[76px]">
+    <main className="min-h-screen bg-paper text-ink pt-[76px]">
       <BlockRenderer sections={page.sections} settings={getSettings('en')} />
     </main>
   );

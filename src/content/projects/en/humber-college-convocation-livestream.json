@@ -4,11 +4,7 @@
   "type": "stream",
   "status": "past",
   "summary": "Multi-camera live stream of Humber College convocation ceremony to 12,000 remote viewers.",
-  "tags": [
-    "Livestream",
-    "Education",
-    "Multi-cam"
-  ],
+  "tags": ["Livestream", "Education", "Multi-cam"],
   "image": {
     "url": "https://images.pexels.com/photos/38846533/pexels-photo-38846533.jpeg",
     "alt": "Graduates at a convocation ceremony"

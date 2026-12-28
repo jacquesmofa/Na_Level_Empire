@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Carrières et formation | Na level Empire",
-    "description": "Rejoignez une équipe de Na level Empire à Toronto comme stagiaire payé : événements, caméra, son, éclairage et montage, avec un mentor nommé."
+    "title": "Carrières et formation | Na Level Empire Media",
+    "description": "Rejoignez une équipe de Na Level Empire à Toronto comme stagiaire payé : événements, caméra, son, éclairage et montage, avec un mentor nommé."
   },
   "sections": [
     {
@@ -53,7 +53,7 @@
       "buttons": [
         {
           "label": "Parlez-nous de vous",
-          "link": "/contact"
+          "link": "/contact?team=careers"
         }
       ]
     }

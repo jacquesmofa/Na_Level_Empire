@@ -4,11 +4,7 @@
   "type": "doc",
   "status": "current",
   "summary": "A feature-length documentary following three youth from Scarborough navigating the creative industry in Toronto.",
-  "tags": [
-    "Documentary",
-    "4K",
-    "Youth"
-  ],
+  "tags": ["Documentary", "4K", "Youth"],
   "image": {
     "url": "https://images.pexels.com/photos/38886710/pexels-photo-38886710.jpeg",
     "alt": "Documentary crew filming with community members"

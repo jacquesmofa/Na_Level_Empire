@@ -82,8 +82,7 @@ export const StatSchema = z.strictObject({
 // Section blocks (each page is an ordered list of these)
 // ---------------------------------------------------------------------------
 
-const block = <T extends string, S extends z.ZodRawShape>(type: T, shape: S) =>
-  z.strictObject({ type: z.literal(type), ...shape });
+const block = <T extends string, S extends z.ZodRawShape>(type: T, shape: S) => z.strictObject({ type: z.literal(type), ...shape });
 
 export const HeroBlock = block('hero', {
   eyebrow: text(60),
@@ -259,7 +258,12 @@ export const LatestWorkBlock = block('latestWork', {
 
 export const NewsFeedBlock = block('newsFeed', {
   categories: z
-    .array(z.strictObject({ key: z.string().regex(/^[a-z0-9-]+$/), label: text(40) }))
+    .array(
+      z.strictObject({
+        key: z.string().regex(/^[a-z0-9-]+$/),
+        label: text(40),
+      }),
+    )
     .min(1)
     .max(12),
   categoriesTitle: text(30),
@@ -320,6 +324,57 @@ export const TeamGridBlock = block('teamGrid', {
   label: text(60),
 });
 
+/** "What are you planning?" picker: each occasion suggests services, which are carried into the quote form. */
+export const CoverageBlock = block('coverage', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  occasions: z
+    .array(
+      z.strictObject({
+        name: text(40),
+        image: ImageSchema,
+        /** Use the same words as the services in the contact form, so they arrive ticked. */
+        services: z.array(text(40)).min(1).max(9),
+      }),
+    )
+    .min(2)
+    .max(12),
+  servicesLabel: text(60),
+  buttonLabel: text(40),
+});
+
+export const FilmographyBlock = block('filmography', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(400),
+  works: z
+    .array(
+      z.strictObject({
+        title: text(60),
+        genre: text(60),
+        year: optionalText(20),
+        note: optionalText(240),
+        role: text(80),
+      }),
+    )
+    .max(16),
+  awardsLabel: optionalText(60),
+  awards: z
+    .array(z.strictObject({ year: text(10), title: text(80), text: text(200) }))
+    .max(12)
+    .optional(),
+});
+
+export const GradeSliderBlock = block('gradeSlider', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  image: ImageSchema,
+  rawLabel: text(30),
+  gradedLabel: text(30),
+});
+
 export const SectionBlock = z.discriminatedUnion('type', [
   HeroBlock,
   PageHeaderBlock,
@@ -339,6 +394,9 @@ export const SectionBlock = z.discriminatedUnion('type', [
   JobsListBlock,
   VideoGridBlock,
   TeamGridBlock,
+  CoverageBlock,
+  FilmographyBlock,
+  GradeSliderBlock,
 ]);
 export type Section = z.infer<typeof SectionBlock>;
 export type SectionType = Section['type'];
@@ -351,7 +409,24 @@ export const PageSchema = z.strictObject({
 export type Page = z.infer<typeof PageSchema>;
 
 /** Paths editors cannot use for new pages (fixed pages and system folders). */
-export const RESERVED_SLUGS = ['services', 'projects', 'media', 'news', 'impact', 'careers', 'about', 'contact', 'fr', 'en', 'admin', 'api', 'assets', '__blocks'];
+export const RESERVED_SLUGS = [
+  'services',
+  'projects',
+  'media',
+  'news',
+  'impact',
+  'careers',
+  'about',
+  'founder',
+  'work',
+  'contact',
+  'fr',
+  'en',
+  'admin',
+  'api',
+  'assets',
+  '__blocks',
+];
 
 /** Pages editors create themselves, served at /<slug> and /fr/<slug>. */
 export const CustomPageSchema = z.strictObject({
@@ -494,7 +569,10 @@ export const JobSchema = z.strictObject({
 export const VideoSchema = z.strictObject({
   title: text(100),
   /** Optional until real links are available; cards link to the channel without it. */
-  youtubeUrl: z.url().regex(/youtube\.com|youtu\.be/, 'must be a YouTube link').optional(),
+  youtubeUrl: z
+    .url()
+    .regex(/youtube\.com|youtu\.be/, 'must be a YouTube link')
+    .optional(),
   thumbnail: ImageSchema,
   duration: z.string().regex(/^\d{1,2}(:\d{2}){1,2}$/, 'must look like 12:34'),
   date: z.iso.date({ message: 'must be a date like 2026-04-15' }),
@@ -553,4 +631,7 @@ export const BLOCK_LABELS: Record<SectionType, string> = {
   jobsList: 'Jobs list',
   videoGrid: 'Video grid',
   teamGrid: 'Team grid',
+  coverage: 'Event planner (occasions and services)',
+  filmography: 'Films and awards',
+  gradeSlider: 'Before / after colour slider',
 };

@@ -4,11 +4,7 @@
   "type": "doc",
   "status": "current",
   "summary": "Série documentaire en 6 épisodes qui présente des leaders communautaires torontois de tous horizons.",
-  "tags": [
-    "Documentaire",
-    "Série",
-    "Communauté"
-  ],
+  "tags": ["Documentaire", "Série", "Communauté"],
   "image": {
     "url": "https://images.pexels.com/photos/14279592/pexels-photo-14279592.jpeg",
     "alt": "Entrevue communautaire filmée en extérieur"

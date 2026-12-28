@@ -4,9 +4,9 @@ import { toYouTubeEmbed } from '@/lib/youtube';
 
 export default function VideoBlock({ block }: { block: SectionOf<'video'> }) {
   return (
-    <section className="px-6 md:px-20 py-16 bg-charcoal">
+    <section className="px-6 md:px-20 py-16 bg-paper">
       {block.label && <SectionLabel className="mb-6">{block.label}</SectionLabel>}
-      <div className="w-full overflow-hidden bg-deep" style={{ aspectRatio: '16/9', boxShadow: '0 8px 40px rgba(0,0,0,0.4)' }}>
+      <div className="w-full overflow-hidden bg-sand" style={{ aspectRatio: '16/9', boxShadow: '0 8px 40px rgba(0,0,0,0.4)' }}>
         <iframe
           src={toYouTubeEmbed(block.youtubeUrl)}
           title={block.title}
@@ -16,7 +16,7 @@ export default function VideoBlock({ block }: { block: SectionOf<'video'> }) {
           loading="lazy"
         />
       </div>
-      {block.caption && <p className="text-cream/50 text-sm mt-4">{block.caption}</p>}
+      {block.caption && <p className="text-ink/75 text-sm mt-4">{block.caption}</p>}
     </section>
   );
 }

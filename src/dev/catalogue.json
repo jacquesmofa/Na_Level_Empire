@@ -33,9 +33,7 @@
       "type": "textImage",
       "label": "Text + image",
       "title": "Light background, image on the left",
-      "paragraphs": [
-        "The same block with the other two options switched."
-      ],
+      "paragraphs": ["The same block with the other two options switched."],
       "image": {
         "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
         "alt": "Camera operator on a film set"
@@ -113,9 +111,7 @@
       "type": "richText",
       "label": "Text",
       "width": "wide",
-      "paragraphs": [
-        "A wide text block for longer passages."
-      ]
+      "paragraphs": ["A wide text block for longer passages."]
     },
     {
       "type": "quote",

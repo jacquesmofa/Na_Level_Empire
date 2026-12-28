@@ -1,0 +1,152 @@
+{
+  "seo": {
+    "title": "Films et prix | Na Level Empire Media",
+    "description": "Les films, la télévision et les prix d’Elvis Tanwie, fondateur de Na Level Empire : Bad Angel, Ride My Wrongs et de nouveaux projets à Toronto."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Cinéma et télévision",
+      "title": "FILMS ET",
+      "titleAccent": "PRIX",
+      "text": "Des histoires sur les gens et les lieux qui nous ont formés, faites avec la rigueur d’un plateau bien mené."
+    },
+    {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Projets de film et de médias",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Épisodes de Bad Angel, à la télévision nationale",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "Prix internationaux",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Cinéastes accompagnés",
+          "kind": "result"
+        }
+      ]
+    },
+    {
+      "type": "filmography",
+      "title": "Les films",
+      "text": "« Mon travail de création revient toujours aux gens et aux lieux qui m’ont formé. » Elvis Tanwie",
+      "works": [
+        {
+          "title": "Bad Angel",
+          "genre": "Série télé, 312 épisodes",
+          "role": "Réalisation : Elvis Tanwie",
+          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Long métrage",
+          "year": "2010",
+          "role": "Scénario, réalisation et production : Elvis Tanwie"
+        },
+        {
+          "title": "The Decision",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie"
+        },
+        {
+          "title": "Chasing Tails",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie"
+        },
+        {
+          "title": "Night in the Grass Field",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie"
+        },
+        {
+          "title": "Two Ways",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie"
+        },
+        {
+          "title": "Between the Mortar and the Camera",
+          "genre": "Documentaire, en cours",
+          "role": "Un film d’Elvis Tanwie",
+          "note": "L’achu, plat traditionnel des Grassfields, et les femmes qui en transmettent le savoir d’une génération à l’autre."
+        },
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Long métrage, en développement",
+          "role": "Un film d’Elvis Tanwie",
+          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir."
+        }
+      ],
+      "awardsLabel": "Prix choisis",
+      "awards": [
+        {
+          "year": "2008",
+          "title": "Prix ACE",
+          "text": "Pour son travail de scripte, en début de carrière."
+        },
+        {
+          "year": "2016",
+          "title": "Red Feather Awards",
+          "text": "Meilleur réalisateur camerounais."
+        },
+        {
+          "year": "2018",
+          "title": "ZAFAA Awards, Londres",
+          "text": "Meilleur réalisateur."
+        },
+        {
+          "year": "2019",
+          "title": "Canal d’Or, Cameroun",
+          "text": "Distinctions pour la série Bad Angel."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "En développement",
+      "title": "Heart Beats in Exile",
+      "paragraphs": [
+        "« On parle si souvent des immigrants comme de chiffres, et un chiffre n’a pas de cœur qui bat. Je veux qu’une personne nouvellement arrivée s’assoie dans une salle obscure et sente, peut-être pour la première fois ici, que quelqu’un l’a vue. »",
+        "« Je veux que ses voisins sortent et regardent autrement la personne qui conduit le taxi, qui nettoie le bureau ou qui attend seule à la clinique. Et je veux que nos enfants sachent ce qu’il a fallu pour les amener jusqu’ici, et combien d’amour il y avait là-dedans. »"
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Silhouette de Toronto et la tour CN la nuit"
+      },
+      "imageSide": "right",
+      "background": "light",
+      "button": {
+        "label": "Participer à un film",
+        "link": "/contact?team=partnerships"
+      }
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Vous avez une histoire à raconter? Racontons-la bien, ensemble",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

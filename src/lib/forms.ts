@@ -28,11 +28,7 @@ export function isBot(form: HTMLFormElement): boolean {
   return new FormData(form).get(HONEYPOT_FIELD) !== null;
 }
 
-export async function submitForm(
-  subject: string,
-  fields: Record<string, string>,
-  { bot = false }: { bot?: boolean } = {},
-): Promise<SubmitResult> {
+export async function submitForm(subject: string, fields: Record<string, string>, { bot = false }: { bot?: boolean } = {}): Promise<SubmitResult> {
   // Spam trap: pretend it worked, send nothing.
   if (bot) return { ok: true };
 
@@ -51,7 +47,10 @@ export async function submitForm(
   try {
     const res = await fetch(ENDPOINT, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
       body: JSON.stringify({
         access_key: accessKey,
         subject,
@@ -63,8 +62,7 @@ export async function submitForm(
       signal: controller.signal,
     });
     const data: unknown = await res.json().catch(() => null);
-    const success =
-      typeof data === 'object' && data !== null && (data as { success?: unknown }).success === true;
+    const success = typeof data === 'object' && data !== null && (data as { success?: unknown }).success === true;
     if (res.ok && success) return { ok: true };
     console.error('Form rejected by Web3Forms:', res.status, data);
     return { ok: false, reason: 'rejected' };

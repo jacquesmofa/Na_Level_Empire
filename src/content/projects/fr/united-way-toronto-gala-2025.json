@@ -4,11 +4,7 @@
   "type": "event",
   "status": "past",
   "summary": "Production AV complète d’un gala de 600 personnes : conception d’éclairage, sonorisation et enregistrement en direct.",
-  "tags": [
-    "AV événementiel",
-    "Éclairage",
-    "Son"
-  ],
+  "tags": ["AV événementiel", "Éclairage", "Son"],
   "image": {
     "url": "https://images.pexels.com/photos/35042461/pexels-photo-35042461.jpeg",
     "alt": "Scène et tables de gala sous les projecteurs"

@@ -22,6 +22,13 @@ export default function Navbar({ settings, nav }: { settings: SiteSettings; nav:
   }, []);
 
   useEffect(() => {
+    document.documentElement.style.overflow = menuOpen ? 'hidden' : '';
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [menuOpen]);
+
+  useEffect(() => {
     setMenuOpen(false);
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
@@ -36,97 +43,86 @@ export default function Navbar({ settings, nav }: { settings: SiteSettings; nav:
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 transition-all duration-500 ${
-          scrolled
-            ? 'bg-charcoal/[0.97] backdrop-blur-2xl border-b border-gold/30 shadow-[0_4px_32px_rgba(0,0,0,0.4)]'
-            : 'bg-transparent backdrop-blur-sm border-b border-white/5'
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+          scrolled || menuOpen
+            ? 'border-b border-linen bg-paper/95 shadow-[0_10px_40px_-24px_rgba(90,56,22,0.5)] backdrop-blur-xl'
+            : 'border-b border-transparent bg-paper/60 backdrop-blur-sm'
         }`}
-        style={{ height: '76px' }}
       >
-        {/* Logo */}
-        <Link to={localizePath('/', locale)} className="flex items-center gap-3 no-underline group flex-shrink-0">
-          <div className="h-14 w-auto flex items-center justify-center">
-            <BrandMark logo={settings.logo} size="sm" />
+        <div className="wrap flex h-[84px] items-center justify-between gap-6">
+          <Link to={localizePath('/', locale)} className="shrink-0 no-underline">
+            <BrandMark logo={settings.logo} />
+          </Link>
+
+          <ul className="m-0 hidden list-none items-center gap-1 p-0 lg:flex">
+            {nav.map((link) => (
+              <li key={link.link}>
+                <LocalizedLink
+                  to={link.link}
+                  aria-current={isActive(link.link) ? 'page' : undefined}
+                  className={`group/n relative block px-3.5 py-3 text-[0.95rem] font-semibold no-underline transition-colors ${isActive(link.link) ? 'text-ink' : 'text-ink/75 hover:text-ink'}`}
+                >
+                  {link.label}
+                  <span
+                    aria-hidden="true"
+                    className={`metal absolute inset-x-3.5 bottom-1.5 h-[3px] origin-left rounded-full transition-transform duration-300 ${isActive(link.link) ? 'scale-x-100' : 'scale-x-0 group-hover/n:scale-x-100'}`}
+                  />
+                </LocalizedLink>
+              </li>
+            ))}
+          </ul>
+
+          <div className="hidden items-center gap-4 lg:flex">
+            {switchLink('rounded-full border border-linen px-3.5 py-2 text-[0.85rem] font-bold text-ink no-underline transition-colors hover:border-gold')}
+            <LocalizedLink to={settings.navCta.link} className="btn-gold !px-6 !py-3.5">
+              {settings.navCta.label}
+            </LocalizedLink>
           </div>
-        </Link>
 
-        {/* Desktop Nav */}
-        <ul className="hidden lg:flex items-center gap-7 list-none m-0 p-0">
-          {nav.map((link) => (
-            <li key={link.link}>
-              <LocalizedLink
-                to={link.link}
-                className={`relative text-[11px] font-bold tracking-[2px] uppercase no-underline transition-colors duration-200 pb-1 font-heading ${
-                  isActive(link.link) ? 'text-gold' : 'text-cream/70 hover:text-cream'
-                }`}
-              >
-                {link.label}
-                <span
-                  className={`absolute bottom-0 left-0 right-0 h-px bg-gold transition-transform duration-300 origin-left ${
-                    isActive(link.link) ? 'scale-x-100' : 'scale-x-0'
-                  }`}
-                />
-              </LocalizedLink>
-            </li>
-          ))}
-        </ul>
-
-        {/* Language switch + CTA */}
-        <div className="hidden lg:flex items-center gap-6">
-          {switchLink(
-            'text-[11px] font-bold tracking-[2px] uppercase no-underline transition-colors duration-200 font-heading text-cream/70 hover:text-gold',
-          )}
-          <LocalizedLink
-            to={settings.navCta.link}
-            className="block text-[11px] font-bold tracking-[2px] uppercase bg-gold text-charcoal px-6 py-3 no-underline transition-all duration-300 hover:bg-cream hover:text-charcoal hover:-translate-y-0.5 whitespace-nowrap shadow-[0_0_20px_rgba(200,146,42,0.3)] font-heading"
+          <button
+            type="button"
+            className="grid h-12 w-12 cursor-pointer place-items-center rounded-full border border-linen bg-white lg:hidden"
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label={settings.ui.menuToggleAria}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
           >
-            {settings.navCta.label}
-          </LocalizedLink>
+            <span className="flex flex-col gap-[5px]" aria-hidden="true">
+              <span className={`block h-0.5 w-5 bg-ink transition-transform duration-300 ${menuOpen ? 'translate-y-[7px] rotate-45' : ''}`} />
+              <span className={`block h-0.5 w-5 bg-ink transition-opacity duration-300 ${menuOpen ? 'opacity-0' : ''}`} />
+              <span className={`block h-0.5 w-5 bg-ink transition-transform duration-300 ${menuOpen ? '-translate-y-[7px] -rotate-45' : ''}`} />
+            </span>
+          </button>
         </div>
-
-        {/* Hamburger */}
-        <button
-          className="lg:hidden flex flex-col gap-1.5 cursor-pointer bg-transparent border-none p-1"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label={settings.ui.menuToggleAria}
-          aria-expanded={menuOpen}
-          aria-controls="mobile-menu"
-        >
-          <span className={`block w-6 h-0.5 bg-cream transition-all duration-300 ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-          <span className={`block w-6 h-0.5 bg-cream transition-all duration-300 ${menuOpen ? 'opacity-0' : ''}`} />
-          <span className={`block w-6 h-0.5 bg-cream transition-all duration-300 ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
-        </button>
       </nav>
 
-      {/* Mobile Menu: inert while closed, so its links can't be reached by keyboard or screen readers */}
+      {/* Phone menu: inert while closed, so its links can't be reached by keyboard or screen readers */}
       <div
         id="mobile-menu"
         inert={!menuOpen}
-        className={`fixed inset-0 bg-charcoal z-40 flex flex-col items-center justify-center gap-6 transition-all duration-[400ms] ${
-          menuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
-        }`}
+        className={`fixed inset-x-0 bottom-0 top-[84px] z-40 overflow-y-auto bg-paper transition-all duration-300 lg:hidden ${menuOpen ? 'opacity-100' : 'pointer-events-none -translate-y-3 opacity-0'}`}
       >
-        <div className="mb-6">
-          <BrandMark logo={settings.logo} size="lg" />
+        <div className="wrap flex min-h-full flex-col justify-between gap-8 py-8">
+          <ul className="m-0 list-none p-0">
+            {nav.map((link) => (
+              <li key={link.link} className="border-b border-linen">
+                <LocalizedLink
+                  to={link.link}
+                  aria-current={isActive(link.link) ? 'page' : undefined}
+                  className={`block py-3 font-display text-[2.7rem] leading-none no-underline ${isActive(link.link) ? 'text-gold-ink' : 'text-ink'}`}
+                >
+                  {link.label}
+                </LocalizedLink>
+              </li>
+            ))}
+          </ul>
+          <div className="flex items-center gap-3">
+            <LocalizedLink to={settings.navCta.link} className="btn-gold flex-1">
+              {settings.navCta.label}
+            </LocalizedLink>
+            {switchLink('rounded-full border border-linen bg-white px-5 py-3.5 font-bold text-ink no-underline')}
+          </div>
         </div>
-        {nav.map((link) => (
-          <LocalizedLink
-            key={link.link}
-            to={link.link}
-            className={`text-5xl tracking-[3px] no-underline transition-colors duration-200 font-display ${
-              isActive(link.link) ? 'text-gold' : 'text-cream/60 hover:text-cream'
-            }`}
-          >
-            {link.label}
-          </LocalizedLink>
-        ))}
-        <LocalizedLink
-          to={settings.navCta.link}
-          className="mt-4 text-2xl tracking-[3px] no-underline bg-gold text-charcoal px-8 py-3 font-bold font-display"
-        >
-          {settings.navCta.label}
-        </LocalizedLink>
-        {switchLink('text-xl tracking-[3px] no-underline text-cream/60 hover:text-gold font-display')}
       </div>
     </>
   );

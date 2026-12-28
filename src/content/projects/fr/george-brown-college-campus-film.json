@@ -4,10 +4,7 @@
   "type": "av",
   "status": "past",
   "summary": "Série de films promotionnels pour la campagne de recrutement du collège, produite en 3 langues.",
-  "tags": [
-    "Film de marque",
-    "Multilingue"
-  ],
+  "tags": ["Film de marque", "Multilingue"],
   "image": {
     "url": "https://images.pexels.com/photos/4987584/pexels-photo-4987584.jpeg",
     "alt": "Vidéaste filmant devant un bâtiment"

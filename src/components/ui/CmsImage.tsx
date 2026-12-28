@@ -20,7 +20,9 @@ export default function CmsImage({ image, width, height, sizes = '100vw', widths
   const srcSet = cldSrcSet(image.url, widths);
   return (
     <img
-      src={cld(image.url, { width: Math.min(width * 2, widths.at(-1) ?? width) })}
+      src={cld(image.url, {
+        width: Math.min(width * 2, widths.at(-1) ?? width),
+      })}
       srcSet={srcSet}
       sizes={srcSet ? sizes : undefined}
       width={width}

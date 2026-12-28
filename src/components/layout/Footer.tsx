@@ -1,68 +1,40 @@
-import type { SiteSettings } from "@/content";
-import LocalizedLink from "@/components/ui/LocalizedLink";
-import NewsletterForm from "@/components/ui/NewsletterForm";
-import BrandMark from "@/components/ui/BrandMark";
+import type { SiteSettings } from '@/content';
+import LocalizedLink from '@/components/ui/LocalizedLink';
+import NewsletterForm from '@/components/ui/NewsletterForm';
+import BrandMark from '@/components/ui/BrandMark';
 
-export default function Footer({
-  settings,
-  extraLinks = [],
-}: {
-  settings: SiteSettings;
-  extraLinks?: { label: string; link: string }[];
-}) {
+const LINK = 'text-cream/80 no-underline transition-colors duration-200 hover:text-gold-light';
+
+export default function Footer({ settings, extraLinks = [] }: { settings: SiteSettings; extraLinks?: { label: string; link: string }[] }) {
   const { footer } = settings;
-  const columnTitle =
-    "text-gold text-[11px] font-bold tracking-[3px] uppercase mb-5 font-heading";
+  const title = 'mb-5 text-[1.05rem] font-bold text-gold-light font-heading';
 
   return (
-    <footer
-      style={{
-        background: "linear-gradient(180deg, #2C2C2E 0%, #1a1a1c 100%)",
-      }}
-      className="border-t border-gold/20"
-    >
-      {/* Gold accent line */}
-      <div
-        className="h-0.5 w-full"
-        style={{
-          background:
-            "linear-gradient(90deg, transparent, #C8922A, transparent)",
-        }}
-      />
-
-      {/* Newsletter strip (every page); sign-ups go to the forms inbox */}
-      <div className="px-6 md:px-20 pt-14 pb-12 grid grid-cols-1 lg:grid-cols-[1fr_minmax(0,520px)] gap-8 items-center border-b border-gold/10">
+    <footer className="mt-12 bg-bark text-cream">
+      <div aria-hidden="true" className="metal h-1.5 w-full" />
+      {/* Newsletter (every page); sign-ups go to the forms inbox */}
+      <div className="wrap grid items-center gap-8 border-b border-cream/15 py-14 lg:grid-cols-[1fr_minmax(0,540px)]">
         <div>
-          <h2
-            className="font-display text-cream leading-none mb-3"
-            style={{ fontSize: "36px", letterSpacing: "1px" }}
-          >
-            {footer.newsletter.title}
-          </h2>
-          <p className="text-cream/55 text-sm leading-relaxed max-w-md">
-            {footer.newsletter.text}
-          </p>
+          <h2 className="m-0 font-display text-[2.6rem] leading-none">{footer.newsletter.title}</h2>
+          <p className="mb-0 mt-3 max-w-md text-cream/80">{footer.newsletter.text}</p>
         </div>
         <NewsletterForm texts={footer.newsletter} layout="inline" />
       </div>
 
-      <div className="px-6 md:px-20 pt-16 pb-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
-        {/* Brand */}
+      <div className="wrap grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.7fr_1fr_1fr]">
         <div>
-          <LocalizedLink to="/" className="flex items-center no-underline mb-5">
-            <BrandMark logo={settings.logo} size="md" />
+          <LocalizedLink to="/" className="inline-block no-underline">
+            <BrandMark logo={settings.logo} full />
           </LocalizedLink>
-          <p className="text-cream/55 text-sm leading-relaxed mt-4 max-w-xs">
-            {settings.blurb}
-          </p>
+          <p className="mb-0 mt-6 max-w-xs leading-relaxed text-cream/80">{settings.blurb}</p>
           {settings.social.length > 0 && (
-            <div className="flex gap-3 mt-6">
+            <div className="mt-6 flex gap-3">
               {settings.social.map((s) => (
                 <LocalizedLink
                   key={s.platform}
                   to={s.url}
                   aria-label={settings.ui.socialNames[s.platform]}
-                  className="w-10 h-10 border border-gold/30 flex items-center justify-center text-gold text-xs font-bold no-underline transition-all duration-200 hover:border-gold hover:bg-gold/10 cursor-pointer font-heading"
+                  className="grid h-11 w-11 place-items-center rounded-full border border-cream/30 text-sm font-bold text-cream no-underline transition-colors hover:border-gold-light hover:text-gold-light"
                 >
                   {s.label}
                 </LocalizedLink>
@@ -71,16 +43,12 @@ export default function Footer({
           )}
         </div>
 
-        {/* Pages */}
         <div>
-          <div className={columnTitle}>{footer.pagesTitle}</div>
-          <ul className="list-none p-0 m-0 flex flex-col gap-2.5">
+          <h3 className={title}>{footer.pagesTitle}</h3>
+          <ul className="m-0 flex list-none flex-col gap-3 p-0">
             {[...footer.links, ...extraLinks].map((p) => (
               <li key={p.link}>
-                <LocalizedLink
-                  to={p.link}
-                  className="text-cream/55 text-sm no-underline transition-colors duration-200 hover:text-gold cursor-pointer"
-                >
+                <LocalizedLink to={p.link} className={LINK}>
                   {p.label}
                 </LocalizedLink>
               </li>
@@ -88,86 +56,60 @@ export default function Footer({
           </ul>
         </div>
 
-        {/* Services */}
         <div>
-          <div className={columnTitle}>{footer.servicesTitle}</div>
-          <ul className="list-none p-0 m-0 flex flex-col gap-2.5">
+          <h3 className={title}>{footer.servicesTitle}</h3>
+          <ul className="m-0 flex list-none flex-col gap-3 p-0 text-cream/80">
             {footer.services.map((s) => (
-              <li
-                key={s}
-                className="text-cream/55 text-sm hover:text-cream transition-colors duration-200 cursor-pointer"
-              >
-                {s}
-              </li>
+              <li key={s}>{s}</li>
             ))}
           </ul>
         </div>
 
-        {/* Legal */}
         <div>
-          <div className={columnTitle}>{footer.legalTitle}</div>
-          {footer.legal.length === 0 ? (
-            // No legal pages yet: this column shows how to reach the company.
-            <ul className="list-none p-0 m-0 flex flex-col gap-2.5 text-sm">
-              <li className="text-cream/55">{settings.contact.location}</li>
-              <li>
-                <a
-                  href={`mailto:${settings.contact.email}`}
-                  className="text-cream/75 no-underline hover:text-gold transition-colors duration-200 break-all"
-                >
-                  {settings.contact.email}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`tel:${settings.contact.phone.replace(/[^\d+]/g, "")}`}
-                  className="text-cream/75 no-underline hover:text-gold transition-colors duration-200"
-                >
-                  {settings.contact.phone}
-                </a>
-              </li>
-            </ul>
-          ) : (
-            <ul className="list-none p-0 m-0 flex flex-col gap-2.5">
-              {footer.legal.map((l) => (
-                <li
-                  key={l.label}
-                  className="text-cream/55 text-sm cursor-pointer hover:text-gold transition-colors duration-200"
-                >
+          <h3 className={title}>{footer.legalTitle}</h3>
+          <ul className="m-0 flex list-none flex-col gap-3 p-0">
+            {footer.legal.length === 0 ? (
+              // No legal pages yet: this column shows how to reach the company.
+              <>
+                <li className="text-cream/80">{settings.contact.location}</li>
+                <li>
+                  <a href={`mailto:${settings.contact.email}`} className={`${LINK} break-all`}>
+                    {settings.contact.email}
+                  </a>
+                </li>
+                <li>
+                  <a href={`tel:${settings.contact.phone.replace(/[^\d+]/g, '')}`} className={LINK}>
+                    {settings.contact.phone}
+                  </a>
+                </li>
+              </>
+            ) : (
+              footer.legal.map((l) => (
+                <li key={l.label} className="text-cream/80">
                   {l.link ? (
-                    <LocalizedLink
-                      to={l.link}
-                      className="no-underline text-inherit"
-                    >
+                    <LocalizedLink to={l.link} className={LINK}>
                       {l.label}
                     </LocalizedLink>
                   ) : (
                     l.label
                   )}
                 </li>
-              ))}
-            </ul>
-          )}
+              ))
+            )}
+          </ul>
         </div>
       </div>
 
-      {/* Bottom bar */}
-      <div className="border-t border-gold/10 px-6 md:px-20 py-5 flex flex-col sm:flex-row justify-between items-center gap-2">
-        <p className="text-cream/55 text-xs">
-          <span suppressHydrationWarning>
-            &copy; {new Date().getFullYear()}
-          </span>{" "}
-          <span className="text-gold font-semibold">
-            {footer.copyrightName}
-          </span>
-          {footer.copyrightSuffix}
-        </p>
-        <p className="text-cream/55 text-xs">
-          {footer.closingPrefix}{" "}
-          <span className="text-gold font-semibold">
-            {footer.closingHighlight}
-          </span>
-        </p>
+      <div className="border-t border-cream/15">
+        <div className="wrap flex flex-col justify-between gap-2 py-6 text-[0.92rem] text-cream/75 sm:flex-row">
+          <p className="m-0">
+            <span suppressHydrationWarning>&copy; {new Date().getFullYear()}</span> {footer.copyrightName}
+            {footer.copyrightSuffix}
+          </p>
+          <p className="m-0">
+            {footer.closingPrefix} <span className="font-semibold text-gold-light">{footer.closingHighlight}</span>
+          </p>
+        </div>
       </div>
     </footer>
   );

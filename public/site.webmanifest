@@ -1,12 +1,12 @@
 {
-  "name": "Na level Empire",
-  "short_name": "Na level Empire",
+  "name": "Na Level Empire Media",
+  "short_name": "Na Level Empire",
   "description": "Film, audiovisual and event production in Toronto since 2011.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#2C2C2E",
-  "theme_color": "#2C2C2E",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
   "lang": "en-CA",
   "icons": [
     {

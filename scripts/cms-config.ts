@@ -37,7 +37,10 @@ export const CONFIG_PATH = join(ROOT, 'public', 'admin', 'config.yml');
 export const SITE_URL_PLACEHOLDER = 'https://SITE_URL';
 
 const REPO = SITE_CONFIG.repo;
-const CLOUDINARY = { cloud_name: SITE_CONFIG.cloudinary.cloud, api_key: SITE_CONFIG.cloudinary.apiKey };
+const CLOUDINARY = {
+  cloud_name: SITE_CONFIG.cloudinary.cloud,
+  api_key: SITE_CONFIG.cloudinary.apiKey,
+};
 
 // ---------------------------------------------------------------------------
 // Labels and hints (the only hand-written part)
@@ -97,7 +100,10 @@ const LABELS: Record<string, Label> = {
   // form block
   form: L('Which form'),
   formTitle: L('Form title'),
-  topics: L('Which team should this reach? (choices)', 'Each choice tags the email subject, e.g. [PARTNERSHIPS]. Rename, reorder or remove choices; new teams are added in src/site.config.ts'),
+  topics: L(
+    'Which team should this reach? (choices)',
+    'Each choice tags the email subject, e.g. [PARTNERSHIPS]. Rename, reorder or remove choices; new teams are added in src/site.config.ts',
+  ),
   topic: L('Team', 'Sets the tag at the start of the email subject'),
   fields: L('Field labels'),
   firstName: L('First name label'),
@@ -205,6 +211,17 @@ const LABELS: Record<string, Label> = {
   linkedin: L('LinkedIn'),
   facebook: L('Facebook'),
   x: L('X (Twitter)'),
+  // event planner, films, colour slider
+  occasions: L('Occasions', 'Weddings, conferences… each with a photo and the services it usually needs'),
+  servicesLabel: L('Text above the services'),
+  works: L('Films and series'),
+  genre: L('Kind of film', 'e.g. Feature film, TV series'),
+  year: L('Year'),
+  note: L('Short description'),
+  awardsLabel: L('Title above the awards'),
+  awards: L('Awards'),
+  rawLabel: L('Label on the left (before)'),
+  gradedLabel: L('Label on the right (after)'),
   // collections
   status: L('Status'),
   summary: L('Summary'),
@@ -247,6 +264,8 @@ const CONTEXT_LABELS: Record<string, Label> = {
   'seo.title': L('Browser tab title', 'Up to 70 characters'),
   'cards.text': L('Card text'),
   'items.link': L('Tile link'),
+  'occasions.services': L('Suggested services', 'Same words as the services in the contact form'),
+  'works.role': L('Credit', 'e.g. Director'),
 };
 
 const OPTION_LABELS: Record<string, string> = {
@@ -254,18 +273,18 @@ const OPTION_LABELS: Record<string, string> = {
   target: 'Target (goal)',
   page: 'Standard page header',
   full: 'Full screen (404 style)',
-  services: 'Light cards with images',
-  pillars: 'Large numbered dark cards',
-  perks: 'Icons on a dark band',
-  values: 'Gold-ruled text on a dark band',
+  services: 'Cards with images',
+  pillars: 'Numbered steps',
+  perks: 'Icon cards',
+  values: 'Ruled list',
   band: 'Large gold numbers in a row',
   tiles: 'Three coloured tiles',
   narrow: 'Narrow',
   wide: 'Wide',
   left: 'Left',
   right: 'Right',
-  dark: 'Dark',
-  light: 'Light',
+  dark: 'Band',
+  light: 'Plain page',
   gold: 'Gold',
   quote: 'Quote request',
   av: 'AV Production',
@@ -281,9 +300,11 @@ const OPTION_LABELS: Record<string, string> = {
 const PAGE_LABELS: Record<PageId, string> = {
   home: 'Home',
   projects: 'Services',
+  work: 'Films and awards',
   impact: 'Social Impact',
   careers: 'Careers',
   about: 'About',
+  founder: 'Founder',
   contact: 'Contact',
   'not-found': '404 (page not found)',
 };
@@ -295,7 +316,22 @@ const PAGE_LABELS: Record<PageId, string> = {
 type Json = Record<string, any>;
 type Field = Record<string, unknown>;
 
-const LONG_TEXT = new Set(['paragraphs', 'intro', 'text', 'summary', 'excerpt', 'description', 'newsletterText', 'successText', 'errorText', 'blurb', 'quote', 'messagePlaceholder', 'caption', 'details']);
+const LONG_TEXT = new Set([
+  'paragraphs',
+  'intro',
+  'text',
+  'summary',
+  'excerpt',
+  'description',
+  'newsletterText',
+  'successText',
+  'errorText',
+  'blurb',
+  'quote',
+  'messagePlaceholder',
+  'caption',
+  'details',
+]);
 
 function labelFor(key: string, parent: string): Label {
   const l = CONTEXT_LABELS[`${parent}.${key}`] ?? LABELS[key];
@@ -312,7 +348,8 @@ function convert(key: string, schema: Json, parent: string, required: boolean, c
   if (hint) f.hint = hint;
   if (!required) f.required = false;
   // Translatable text gets its own value per language; everything else is copied.
-  f.i18n = isSharedField(key, parent, collection) || schema.type === 'boolean' || schema.type === 'integer' || schema.type === 'number' || schema.enum ? 'duplicate' : true;
+  f.i18n =
+    isSharedField(key, parent, collection) || schema.type === 'boolean' || schema.type === 'integer' || schema.type === 'number' || schema.enum ? 'duplicate' : true;
 
   if (isImage(schema)) {
     return {
@@ -320,8 +357,20 @@ function convert(key: string, schema: Json, parent: string, required: boolean, c
       widget: 'object',
       i18n: true,
       fields: [
-        { name: 'url', label: 'Image file', widget: 'image', i18n: 'duplicate', hint: `Choose or upload in Cloudinary (folder ${SITE_CONFIG.cloudinary.folder})` },
-        { name: 'alt', ...labelFor('alt', key), widget: 'string', i18n: true, maxlength: schema.properties.alt.maxLength },
+        {
+          name: 'url',
+          label: 'Image file',
+          widget: 'image',
+          i18n: 'duplicate',
+          hint: `Choose or upload in Cloudinary (folder ${SITE_CONFIG.cloudinary.folder})`,
+        },
+        {
+          name: 'alt',
+          ...labelFor('alt', key),
+          widget: 'string',
+          i18n: true,
+          maxlength: schema.properties.alt.maxLength,
+        },
       ],
     };
   }
@@ -336,7 +385,12 @@ function convert(key: string, schema: Json, parent: string, required: boolean, c
       list.typeKey = 'type';
       list.types = (item.oneOf ?? item.anyOf).map((alt: Json) => {
         const t = alt.properties.type.const as SectionType;
-        return { name: t, label: BLOCK_LABELS[t], widget: 'object', fields: objectFields(alt, t, collection, ['type']) };
+        return {
+          name: t,
+          label: BLOCK_LABELS[t],
+          widget: 'object',
+          fields: objectFields(alt, t, collection, ['type']),
+        };
       });
       return list;
     }
@@ -345,27 +399,58 @@ function convert(key: string, schema: Json, parent: string, required: boolean, c
       if (key === 'reel' || key === 'images') list.summary = '{{fields.alt}}';
       return list;
     }
-    const sub: Field = { name: 'item', label, widget: (item.maxLength ?? 0) > 120 || LONG_TEXT.has(key) ? 'text' : 'string' };
+    const sub: Field = {
+      name: 'item',
+      label,
+      widget: (item.maxLength ?? 0) > 120 || LONG_TEXT.has(key) ? 'text' : 'string',
+    };
     if (item.maxLength) sub.maxlength = item.maxLength;
     list.field = sub;
     return list;
   }
-  if (schema.type === 'object') return { ...f, widget: 'object', i18n: true, fields: objectFields(schema, key, collection) };
+  if (schema.type === 'object')
+    return {
+      ...f,
+      widget: 'object',
+      i18n: true,
+      fields: objectFields(schema, key, collection),
+    };
   if (schema.enum) {
-    return { ...f, widget: 'select', options: schema.enum.map((v: string) => ({ label: OPTION_LABELS[v] ?? v, value: v })) };
+    return {
+      ...f,
+      widget: 'select',
+      options: schema.enum.map((v: string) => ({
+        label: OPTION_LABELS[v] ?? v,
+        value: v,
+      })),
+    };
   }
   if (schema.type === 'boolean') return { ...f, widget: 'boolean', default: false };
   if (schema.type === 'integer' || schema.type === 'number') {
-    const n: Field = { ...f, widget: 'number', value_type: schema.type === 'integer' ? 'int' : 'float' };
+    const n: Field = {
+      ...f,
+      widget: 'number',
+      value_type: schema.type === 'integer' ? 'int' : 'float',
+    };
     if (schema.minimum !== undefined) n.min = schema.minimum;
     if (schema.maximum !== undefined) n.max = schema.maximum;
     return n;
   }
   if (schema.format === 'date') {
-    return { ...f, widget: 'datetime', format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, picker_utc: true };
+    return {
+      ...f,
+      widget: 'datetime',
+      format: 'YYYY-MM-DD',
+      date_format: 'YYYY-MM-DD',
+      time_format: false,
+      picker_utc: true,
+    };
   }
   if (key === 'body') return { ...f, widget: 'markdown' };
-  const s: Field = { ...f, widget: (schema.maxLength ?? 0) > 200 || LONG_TEXT.has(key) ? 'text' : 'string' };
+  const s: Field = {
+    ...f,
+    widget: (schema.maxLength ?? 0) > 200 || LONG_TEXT.has(key) ? 'text' : 'string',
+  };
   if (schema.minLength && schema.minLength > 1) s.minlength = schema.minLength;
   if (schema.maxLength) s.maxlength = schema.maxLength;
   if (schema.pattern) s.pattern = [schema.pattern, hintForPattern(key)];
@@ -441,8 +526,17 @@ export function buildCmsConfig(siteUrl = SITE_URL_PLACEHOLDER): Json {
     display_url: siteUrl,
     media_folder: 'public/uploads',
     public_folder: '/uploads',
-    media_library: { name: 'cloudinary', config: CLOUDINARY, output_filename_only: false, use_transformations: false },
-    i18n: { structure: 'multiple_folders', locales: ['en', 'fr'], default_locale: 'en' },
+    media_library: {
+      name: 'cloudinary',
+      config: CLOUDINARY,
+      output_filename_only: false,
+      use_transformations: false,
+    },
+    i18n: {
+      structure: 'multiple_folders',
+      locales: ['en', 'fr'],
+      default_locale: 'en',
+    },
     collections: [
       {
         name: 'pages',
@@ -450,7 +544,13 @@ export function buildCmsConfig(siteUrl = SITE_URL_PLACEHOLDER): Json {
         description: 'The main pages of the site. They cannot be deleted; change their sections freely.',
         format: 'json',
         i18n: true,
-        files: PAGE_IDS.map((id) => ({ name: id, label: PAGE_LABELS[id], file: `src/content/pages/{{locale}}/${id}.json`, i18n: true, fields: pageFields })),
+        files: PAGE_IDS.map((id) => ({
+          name: id,
+          label: PAGE_LABELS[id],
+          file: `src/content/pages/{{locale}}/${id}.json`,
+          i18n: true,
+          fields: pageFields,
+        })),
       },
       folderCollection('custom-pages', CustomPageSchema, ['Extra pages', 'Page', 'title'], {
         description: 'Pages you create. Each one is served at /web-address and /fr/web-address.',
@@ -466,8 +566,20 @@ export function buildCmsConfig(siteUrl = SITE_URL_PLACEHOLDER): Json {
         format: 'json',
         i18n: true,
         files: [
-          { name: 'site', label: 'Site settings', file: 'src/content/settings/{{locale}}/site.json', i18n: true, fields: fieldsOf(SettingsSchema, 'settings') },
-          { name: 'ui', label: 'Interface text', file: 'src/content/ui/{{locale}}/strings.json', i18n: true, fields: fieldsOf(UiStringsSchema, 'ui') },
+          {
+            name: 'site',
+            label: 'Site settings',
+            file: 'src/content/settings/{{locale}}/site.json',
+            i18n: true,
+            fields: fieldsOf(SettingsSchema, 'settings'),
+          },
+          {
+            name: 'ui',
+            label: 'Interface text',
+            file: 'src/content/ui/{{locale}}/strings.json',
+            i18n: true,
+            fields: fieldsOf(UiStringsSchema, 'ui'),
+          },
         ],
       },
     ],
@@ -504,7 +616,9 @@ function yaml(v: unknown, indent: number, anchors: Map<object, { id: string; wri
         if (item && typeof item === 'object') {
           const { alias, anchor } = head(item);
           if (alias) return `\n${pad}-${alias}`;
-          const body = yaml(item, indent + 2, anchors).replace(/^\n/, '').replace(new RegExp(`^${' '.repeat(indent + 2)}`), '');
+          const body = yaml(item, indent + 2, anchors)
+            .replace(/^\n/, '')
+            .replace(new RegExp(`^${' '.repeat(indent + 2)}`), '');
           return anchor ? `\n${pad}-${anchor}\n${' '.repeat(indent + 2)}${body}` : `\n${pad}- ${body}`;
         }
         return `\n${pad}- ${scalar(item)}`;

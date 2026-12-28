@@ -3,8 +3,11 @@ import { getJobs, getNews, getProjects, getTeam, getVideos, type Section, type S
 import { useLocale } from '@/lib/locale';
 import CallToActionBlock from './CallToActionBlock';
 import CardGridBlock from './CardGridBlock';
+import CoverageBlock from './CoverageBlock';
+import FilmographyBlock from './FilmographyBlock';
 import FormBlock from './FormBlock';
 import GalleryBlock from './GalleryBlock';
+import GradeSliderBlock from './GradeSliderBlock';
 import HeroBlock from './HeroBlock';
 import JobsListBlock from './JobsListBlock';
 import LatestWorkBlock from './LatestWorkBlock';
@@ -28,8 +31,7 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
   // The projects filter bar belongs inside the page header right before the grid (as in the original design).
   const gridIndex = sections.findIndex((s) => s.type === 'projectsGrid');
   const grid = gridIndex >= 0 ? sections[gridIndex] : undefined;
-  const filterHostIndex =
-    grid?.type === 'projectsGrid' && grid.showFilters !== false && sections[gridIndex - 1]?.type === 'pageHeader' ? gridIndex - 1 : -1;
+  const filterHostIndex = grid?.type === 'projectsGrid' && grid.showFilters !== false && sections[gridIndex - 1]?.type === 'pageHeader' ? gridIndex - 1 : -1;
 
   const render = (s: Section, i: number): ReactNode => {
     switch (s.type) {
@@ -69,6 +71,12 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
         return <VideoGridBlock block={s} videos={getVideos(locale)} />;
       case 'teamGrid':
         return <TeamGridBlock block={s} team={getTeam(locale)} />;
+      case 'coverage':
+        return <CoverageBlock block={s} />;
+      case 'filmography':
+        return <FilmographyBlock block={s} />;
+      case 'gradeSlider':
+        return <GradeSliderBlock block={s} />;
     }
   };
 

@@ -1,74 +1,175 @@
 {
   "seo": {
-    "title": "Na level Empire | Production audiovisuelle et d’événements, Toronto",
-    "description": "Maison de production torontoise depuis 2011 : son, éclairage, captation, diffusion en direct, événements, films et télé, avec un stagiaire payé dans chaque équipe."
+    "title": "Na Level Empire Media | Production et événements, Toronto",
+    "description": "Production de films, de télé, d’audiovisuel et d’événements à Toronto : captation, son, éclairage, diffusion en direct, mariages, congrès et galas."
   },
   "sections": [
     {
       "type": "hero",
-      "eyebrow": "Cinéma · Audiovisuel · Événements — Toronto, depuis 2011",
+      "eyebrow": "Cinéma, audiovisuel et événements à Toronto",
       "headlineLines": [
-        "UN NOUVEAU",
-        "TALENT",
-        "À CHAQUE"
+        "NOUS",
+        "PORTONS VOTRE"
       ],
-      "headlineAccent": "PROJET",
-      "intro": "Un son clair, une bonne lumière, un enregistrement fiable, une diffusion qui tient et un événement bien mené, en plus du cinéma et de la télé. Dans chaque équipe, un stagiaire payé apprend le métier.",
+      "headlineAccent": "HISTOIRE",
+      "intro": "Films et télévision. Mariages, congrès et galas. Un son clair, une belle lumière, une diffusion qui tient. L’équipe d’un réalisateur primé, et un stagiaire payé dans chaque équipe.",
       "buttons": [
-        {
-          "label": "Nos services",
-          "link": "/services"
-        },
         {
           "label": "Demander une soumission",
           "link": "/contact"
+        },
+        {
+          "label": "Voir les films",
+          "link": "/work"
         }
       ],
       "stats": [
         {
-          "value": "2011",
-          "label": "Fondée à Toronto",
-          "kind": "result"
-        },
-        {
           "value": "50",
           "suffix": "+",
-          "label": "Projets menés par notre fondateur",
+          "label": "Projets de film et de médias",
           "kind": "result"
         },
         {
-          "value": "20",
+          "value": "312",
+          "label": "Épisodes de Bad Angel, à la télévision nationale",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "Prix internationaux",
+          "kind": "result"
+        },
+        {
+          "value": "160",
           "suffix": "+",
-          "label": "Années d’expérience du fondateur",
+          "label": "Cinéastes accompagnés",
           "kind": "result"
         }
       ],
       "reel": [
         {
-          "url": "https://images.pexels.com/photos/8089651/pexels-photo-8089651.jpeg",
-          "alt": "Équipe de tournage filmant une scène"
+          "url": "https://images.pexels.com/photos/2461691/pexels-photo-2461691.jpeg",
+          "alt": "Vidéaste filmant avec une caméra stabilisée"
         },
         {
-          "url": "https://images.pexels.com/photos/39332198/pexels-photo-39332198.jpeg",
-          "alt": "Console de mixage audio éclairée lors d’un événement"
+          "url": "https://images.pexels.com/photos/33250988/pexels-photo-33250988.jpeg",
+          "alt": "Première danse des mariés parmi les étincelles et les invités"
         },
         {
-          "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-          "alt": "Silhouette de Toronto et la tour CN la nuit"
+          "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+          "alt": "Caméra filmant des conférenciers"
         },
         {
-          "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
-          "alt": "Caméraman filmant avec une caméra de cinéma"
+          "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+          "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
         },
         {
-          "url": "https://images.pexels.com/photos/37975405/pexels-photo-37975405.jpeg",
-          "alt": "Scène d’événement sous un éclairage spectaculaire"
-        },
-        {
-          "url": "https://images.pexels.com/photos/9433169/pexels-photo-9433169.jpeg",
-          "alt": "Équipe créative au travail"
+          "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
+          "alt": "Réalisateur dans son fauteuil sur un plateau éclairé en rouge"
         }
       ]
+    },
+    {
+      "type": "coverage",
+      "label": "Couverture d’événements",
+      "title": "Que préparez-vous?",
+      "text": "À l’intérieur ou à l’extérieur, petit ou grand. Choisissez votre occasion, ajustez vos besoins, et le formulaire de soumission s’ouvre déjà rempli.",
+      "occasions": [
+        {
+          "name": "Mariages",
+          "image": {
+            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
+            "alt": "Mariés souriants pendant leur cérémonie"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Montage et postproduction",
+            "Son et éclairage de scène",
+            "Diffusion en direct"
+          ]
+        },
+        {
+          "name": "Anniversaires",
+          "image": {
+            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "alt": "Femme qui rit avec un gâteau d’anniversaire et des bougies"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Son et éclairage de scène",
+            "Montage et postproduction",
+            "Gestion complète d’événement"
+          ]
+        },
+        {
+          "name": "Congrès et sommets",
+          "image": {
+            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
+            "alt": "Femme parlant au micro lors d’un congrès"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Diffusion en direct",
+            "Captation et enregistrement",
+            "Gestion complète d’événement"
+          ]
+        },
+        {
+          "name": "Colloques et ateliers",
+          "image": {
+            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+            "alt": "Caméra filmant des conférenciers"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Diffusion en direct",
+            "Captation et enregistrement",
+            "Montage et postproduction"
+          ]
+        },
+        {
+          "name": "Galas et remises de prix",
+          "image": {
+            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
+            "alt": "Salle de gala, tables aux chandelles et lumières de scène"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Gestion complète d’événement",
+            "Captation et enregistrement",
+            "Diffusion en direct"
+          ]
+        },
+        {
+          "name": "Festivals et événements culturels",
+          "image": {
+            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+            "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Documentaire"
+          ]
+        },
+        {
+          "name": "Programmes communautaires",
+          "image": {
+            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
+            "alt": "Danseurs lors d’une fête communautaire en plein air"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Gestion complète d’événement"
+          ]
+        }
+      ],
+      "servicesLabel": "Ce dont vous pourriez avoir besoin",
+      "buttonLabel": "Demander une soumission"
     },
     {
       "type": "cardGrid",
@@ -138,6 +239,38 @@
       ]
     },
     {
+      "type": "filmography",
+      "label": "Cinéma et télévision",
+      "title": "Vingt ans derrière la caméra",
+      "text": "D’une série nationale de 312 épisodes à un nouveau long métrage sur un nouveau départ à Toronto.",
+      "works": [
+        {
+          "title": "Bad Angel",
+          "genre": "Série télé, 312 épisodes",
+          "role": "Réalisation : Elvis Tanwie",
+          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Long métrage",
+          "year": "2010",
+          "role": "Scénario, réalisation et production : Elvis Tanwie"
+        },
+        {
+          "title": "Between the Mortar and the Camera",
+          "genre": "Documentaire, en cours",
+          "role": "Un film d’Elvis Tanwie",
+          "note": "L’achu, plat traditionnel des Grassfields, et les femmes qui en transmettent le savoir d’une génération à l’autre."
+        },
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Long métrage, en développement",
+          "role": "Un film d’Elvis Tanwie",
+          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir."
+        }
+      ]
+    },
+    {
       "type": "textImage",
       "label": "L’idée qui nous distingue",
       "title": "Chaque projet laisse quelque chose à trois personnes",
@@ -159,37 +292,41 @@
       }
     },
     {
-      "type": "cardGrid",
-      "style": "values",
-      "label": "Nos objectifs",
-      "cards": [
-        {
-          "title": "Rendre l’essentiel accessible",
-          "text": "Des forfaits simples, au prix clair, de son, vidéo, éclairage et diffusion en direct pour les petits organismes et les familles."
-        },
-        {
-          "title": "Un apprenant dans chaque équipe",
-          "text": "Au moins un stagiaire rémunéré avec un vrai rôle sur chaque production, accompagné d’un mentor nommé."
-        },
-        {
-          "title": "Protéger la mémoire des communautés",
-          "text": "Chaque projet est livré comme une archive organisée et identifiée, qui appartient au client et qu’il peut utiliser."
-        },
-        {
-          "title": "Raconter de l’intérieur",
-          "text": "Des films et des séries où les communautés, dont les diasporas africaine et caribéenne, décident de la façon dont elles sont montrées."
-        },
-        {
-          "title": "Grandir de Toronto au Canada",
-          "text": "Une base solide à Toronto, puis en Ontario, puis du travail avec des équipes locales dans les autres provinces."
-        }
-      ]
+      "type": "textImage",
+      "label": "Le fondateur",
+      "title": "On m’appelait « Script Boy »",
+      "paragraphs": [
+        "« Sur mes premiers plateaux, c’est moi qui surveillais chaque détail, qui gardais chaque scène cohérente et qui veillais à ce que l’histoire se tienne d’un plan à l’autre. Vingt ans plus tard, je fais toujours tenir des histoires. »",
+        "Elvis Tanwie est un réalisateur primé, un gestionnaire de projet certifié (PMP) et un enseignant. Il a fondé Na Level Empire au Cameroun en 2011 et la dirige aujourd’hui à partir de Toronto."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
+        "alt": "Caméraman filmant avec une caméra de cinéma"
+      },
+      "imageSide": "left",
+      "background": "light",
+      "button": {
+        "label": "Lire son histoire",
+        "link": "/founder"
+      }
+    },
+    {
+      "type": "gradeSlider",
+      "label": "Montage et couleur",
+      "title": "Voyez ce que change la finition",
+      "text": "Faites glisser la poignée. À gauche, l’image neutre que la caméra enregistre. À droite, la même image après l’étalonnage des couleurs.",
+      "image": {
+        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
+        "alt": "Caméraman avec un casque vérifiant son plan"
+      },
+      "rawLabel": "Sortie de caméra",
+      "gradedLabel": "Finie"
     },
     {
       "type": "callToAction",
       "style": "gold",
-      "title": "Dites-nous ce dont vous avez besoin",
-      "text": "Chaque soumission est écrite et expliquée en langage clair avant de commencer.",
+      "title": "Vous avez une histoire à raconter? Racontons-la bien, ensemble",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
       "buttons": [
         {
           "label": "Demander une soumission",

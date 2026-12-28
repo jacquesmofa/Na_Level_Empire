@@ -1,40 +1,31 @@
 import type { SectionOf } from '@/content';
 import LocalizedLink from '@/components/ui/LocalizedLink';
+import Waveform from '@/components/ui/Waveform';
 
 export default function CallToActionBlock({ block }: { block: SectionOf<'callToAction'> }) {
   const gold = block.style !== 'dark';
   return (
-    <div className="px-6 md:px-20 py-12">
-      <div
-        className="p-10 md:p-14 rounded-sm relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-8"
-        style={{ background: gold ? 'linear-gradient(135deg, #C8922A 0%, #a87520 100%)' : '#1e1e20', border: '1px solid rgba(200,146,42,0.15)' }}
-      >
-        <div className="relative z-10 max-w-2xl">
-          <div className={`leading-none mb-4 font-display ${gold ? 'text-charcoal' : 'text-cream'}`} style={{ fontSize: '40px' }}>
-            {block.title}
+    <section className="py-12 md:py-16">
+      <div className="wrap">
+        <div
+          className={`rise relative isolate overflow-hidden rounded-[28px] px-7 py-14 md:px-16 md:py-20 ${gold ? 'bg-[linear-gradient(110deg,#E2AE50,#F0CE86_48%,#DFA746)]' : 'bg-bark text-cream'}`}
+        >
+          <Waveform className="absolute inset-x-0 bottom-0 -z-10 h-full opacity-30" color={gold ? '#FFF4D8' : '#8A6A48'} soft={gold ? '#EBC477' : '#4B3929'} />
+          <div className="flex flex-col justify-between gap-9 lg:flex-row lg:items-end">
+            <div className="max-w-3xl">
+              <h2 className="h-lg">{block.title}</h2>
+              {block.text && <p className={`mt-5 max-w-xl text-[1.1rem] leading-[1.65] ${gold ? 'text-ink/85' : 'text-cream/80'}`}>{block.text}</p>}
+            </div>
+            <div className="flex flex-wrap gap-3">
+              {block.buttons.map((b, i) => (
+                <LocalizedLink key={b.link + i} to={b.link} className={gold ? (i === 0 ? 'btn-ink' : 'btn-line') : i === 0 ? 'btn-gold' : 'btn-cream'}>
+                  {b.label}
+                </LocalizedLink>
+              ))}
+            </div>
           </div>
-          {block.text && <p className={`text-sm leading-[1.8] ${gold ? 'text-night' : 'text-cream/60'}`}>{block.text}</p>}
-        </div>
-        <div className="flex gap-4 flex-wrap relative z-10">
-          {block.buttons.map((b, i) => (
-            <LocalizedLink
-              key={b.link + i}
-              to={b.link}
-              className={`text-[12px] font-bold tracking-[2px] uppercase px-8 py-4 no-underline transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap font-heading ${
-                i === 0
-                  ? gold
-                    ? 'bg-charcoal text-cream hover:bg-deep'
-                    : 'bg-gold text-charcoal hover:bg-cream'
-                  : gold
-                    ? 'border border-charcoal/40 text-charcoal hover:border-charcoal'
-                    : 'border border-gold/40 text-cream hover:border-gold hover:text-gold'
-              }`}
-            >
-              {b.label}
-            </LocalizedLink>
-          ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

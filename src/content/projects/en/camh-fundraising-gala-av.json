@@ -4,11 +4,7 @@
   "type": "event",
   "status": "past",
   "summary": "Technical production for CAMH annual fundraising dinner — lighting, AV, and post-event highlight reel.",
-  "tags": [
-    "Event",
-    "Health",
-    "Nonprofit"
-  ],
+  "tags": ["Event", "Health", "Nonprofit"],
   "image": {
     "url": "https://images.pexels.com/photos/35042459/pexels-photo-35042459.jpeg",
     "alt": "Fundraising gala room with stage screens"

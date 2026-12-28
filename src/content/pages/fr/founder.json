@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "title": "Elvis Tanwie, fondateur | Na Level Empire",
+    "description": "De « Script Boy » à réalisateur primé : l’histoire d’Elvis Tanwie, fondateur et PDG de Na Level Empire Media à Toronto."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Fondateur et président-directeur général",
+      "title": "ELVIS",
+      "titleAccent": "TANWIE",
+      "text": "Réalisateur primé, gestionnaire de projet certifié et enseignant."
+    },
+    {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Projets de film et de médias",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Épisodes de Bad Angel, à la télévision nationale",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "Prix internationaux",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Cinéastes accompagnés",
+          "kind": "result"
+        }
+      ]
+    },
+    {
+      "type": "richText",
+      "label": "Dans ses mots",
+      "width": "narrow",
+      "paragraphs": [
+        "Sur mes premiers plateaux, on m’appelait « Script Boy ». C’est moi qui surveillais chaque détail, qui gardais chaque scène cohérente et qui veillais à ce que l’histoire se tienne d’un plan à l’autre.",
+        "Vingt ans plus tard, je fais toujours tenir des histoires, maintenant à la tête de ma propre entreprise."
+      ]
+    },
+    {
+      "type": "textImage",
+      "title": "Vingt ans derrière la caméra",
+      "paragraphs": [
+        "Mes racines sont à Nkwen, dans les Grassfields du Nord-Ouest du Cameroun. Je suis entré dans le cinéma comme assistant de production, puis je suis devenu scripte, et j’ai reçu un prix ACE pour ce travail en 2008. En chemin, je me suis formé à la scénarisation, à la direction photo, à l’éclairage, au son et à la conception visuelle, en apprenant le plateau un service à la fois.",
+        "Ces bases m’ont mené au fauteuil de réalisateur. Pendant cinq ans, j’ai réalisé Bad Angel, une série de 312 épisodes diffusée à la CRTV, la télévision nationale du Cameroun. Il fallait porter une même histoire, sur des centaines d’épisodes, sans perdre ni le public ni l’équipe."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
+        "alt": "Réalisateur dans son fauteuil sur un plateau éclairé en rouge"
+      },
+      "imageSide": "right",
+      "background": "dark",
+      "button": {
+        "label": "Films et prix",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "textImage",
+      "title": "De réalisateur à fondateur",
+      "paragraphs": [
+        "J’ai fondé Na Level Empire au Cameroun en 2011, pendant que je terminais un diplôme avancé en planification et gestion de projet. J’apprenais à mener des projets tout en bâtissant une entreprise pour les mener.",
+        "En plus de la réalisation, j’avais géré des remises de prix et des événements en direct, et j’ai ensuite dirigé le concours Miss West Africa Cameroon en 2012. J’ai aussi organisé des ateliers de cinéma pour des artistes de la relève.",
+        "Quand vous nous confiez un film, un projet de télévision ou un événement, vous travaillez avec quelqu’un qui a exercé les métiers qu’il supervise aujourd’hui."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/33419097/pexels-photo-33419097.jpeg",
+        "alt": "Caméraman filmant un événement extérieur au crépuscule"
+      },
+      "imageSide": "left",
+      "background": "light"
+    },
+    {
+      "type": "richText",
+      "label": "Apprendre encore, et enseigner",
+      "width": "narrow",
+      "paragraphs": [
+        "Je détiens la certification Project Management Professional (PMP), qui apporte à chaque production des normes reconnues de planification, de budget et de gestion des risques.",
+        "Je termine aussi un baccalauréat en arts créatifs à l’Université Yorkville, et à la Town Centre Private School j’enseigne le cinéma, les arts visuels et les technologies de la communication en 12e année. La classe me garde proche de la prochaine génération de conteurs."
+      ]
+    },
+    {
+      "type": "quote",
+      "paragraphs": [
+        "Je suis immigrant, moi aussi. Quand on quitte son pays, on emporte ses vêtements et ses diplômes. Personne ne vous dit quoi faire de tout ce qui n’entre pas dans une valise : votre langue maternelle, la concession de votre père, les gens qui connaissaient votre nom avant que vous ayez à l’épeler.",
+        "Beaucoup d’entre nous portent cela en silence. Nous travaillons, nous sourions, nous sommes reconnaissants, et c’est vrai. Mais la gratitude et le deuil peuvent vivre dans une même poitrine."
+      ],
+      "quote": "« Le métier d’un réalisateur, la rigueur d’un gestionnaire de projet et la patience d’un enseignant. »",
+      "source": "Elvis Tanwie"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Vous avez une histoire à raconter? Racontons-la bien, ensemble",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

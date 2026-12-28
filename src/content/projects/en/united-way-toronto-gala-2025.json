@@ -4,11 +4,7 @@
   "type": "event",
   "status": "past",
   "summary": "Full AV production for 600-person gala including lighting design, PA system, and live recording.",
-  "tags": [
-    "Event AV",
-    "Lighting",
-    "Sound"
-  ],
+  "tags": ["Event AV", "Lighting", "Sound"],
   "image": {
     "url": "https://images.pexels.com/photos/35042461/pexels-photo-35042461.jpeg",
     "alt": "Gala stage and tables under lights"

@@ -15,8 +15,7 @@ export type NewsletterTexts = {
 };
 
 const inputClass =
-  'border border-gold/20 focus:border-gold text-cream px-4 py-3 text-sm outline-none transition-colors placeholder:text-cream/50 font-body';
-const inputStyle = { background: 'rgba(253,252,240,0.05)' };
+  'rounded-full border border-cream/30 bg-cream/10 px-6 py-3.5 text-cream outline-none transition-colors placeholder:text-cream/70 focus:border-gold-light';
 
 /**
  * Newsletter sign-up, sent to the forms inbox (src/site.config.ts).
@@ -49,19 +48,14 @@ export default function NewsletterForm({ texts, layout = 'stacked' }: { texts: N
 
   if (status === 'done') {
     return (
-      <div className="text-gold text-sm font-semibold py-3" role="status">
+      <div className="py-3 font-semibold text-gold-light" role="status">
         {texts.subscribedText}
       </div>
     );
   }
 
   const button = (
-    <button
-      type="submit"
-      disabled={status === 'sending'}
-      className="text-charcoal text-[12px] font-bold tracking-[2px] uppercase px-7 py-3 cursor-pointer transition-all duration-300 border-none disabled:opacity-60 hover:-translate-y-0.5 bg-gold font-heading whitespace-nowrap"
-      style={{ boxShadow: '0 4px 16px rgba(200,146,42,0.3)' }}
-    >
+    <button type="submit" disabled={status === 'sending'} className="btn-gold disabled:opacity-60">
       {status === 'sending' ? texts.subscribingLabel : texts.subscribeLabel}
     </button>
   );
@@ -70,7 +64,7 @@ export default function NewsletterForm({ texts, layout = 'stacked' }: { texts: N
     <form onSubmit={handleSubmit} className="relative flex flex-col gap-3">
       <Honeypot />
       {withName && (
-        <input name="name" type="text" aria-label={texts.namePlaceholder} placeholder={texts.namePlaceholder} required autoComplete="name" className={inputClass} style={inputStyle} />
+        <input name="name" type="text" aria-label={texts.namePlaceholder} placeholder={texts.namePlaceholder} required autoComplete="name" className={inputClass} />
       )}
       <div className={layout === 'inline' ? 'flex flex-col sm:flex-row gap-3' : 'flex flex-col gap-3'}>
         <input
@@ -82,12 +76,11 @@ export default function NewsletterForm({ texts, layout = 'stacked' }: { texts: N
           required
           autoComplete="email"
           className={`${inputClass} ${layout === 'inline' ? 'flex-1 min-w-0' : ''}`}
-          style={inputStyle}
         />
         {button}
       </div>
       {status === 'error' && (
-        <p role="alert" className="text-gold text-sm">
+        <p role="alert" className="m-0 text-gold-light">
           {texts.errorText}
         </p>
       )}

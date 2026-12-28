@@ -1,7 +1,7 @@
 # Placeholders to replace before launch
 
 Since 26 Dec 2026 every visible word comes from the client's own
-"Na level Empire – Company Overview" (Word file sent by Jacques), plus the
+"Na level Empire – Company Overview" and "Elvis Tanwie CEO Profile" (Word files sent by Jacques), plus the
 phone and email he gave. Everything the overview does not confirm is HIDDEN
 from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 
@@ -18,7 +18,9 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | Business hours | `settings/{en,fr}/site.json` → contact.hours (empty = hidden) | Hours, if the client wants them shown |
 | Social media links | `settings/{en,fr}/site.json` → social (empty = hidden) | Profile links when the accounts exist (none yet, 26 Dec) |
 | Legal pages (privacy, terms) | footer column shows contact details instead | Privacy policy when one is written |
-| Founder photo | About → Leadership uses a camera-operator stock photo | Photo of Elvis Tanwie |
+| **Founder photo** and the company's own event photos (weddings, conferences, festival, sets) | Home, Films & Awards, About, Founder and the event planner use stock photos | The client says he has many: once received, add an album with the `gallery` section (event name as its label, no caption per photo) and replace the stock |
+| Film posters or stills (Bad Angel, Ride My Wrongs, The Decision, Chasing Tails, Night in the Grass Field, Two Ways) | Films are shown as title cards without pictures | Stills, plus release years for the four films without one |
+| Which 13 international awards | Films & Awards lists the 4 named in the CEO profile | Full list if the client wants it |
 
 ## Contact and forms
 
@@ -31,7 +33,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 
 | What | Where | Action |
 | --- | --- | --- |
-| Logo: the real file (crest + "NA LEVEL EMPIRE", gold) came by email on 27 Dec 2026; trimmed and resized to 720 px wide, kept at `public/images/brand/na-level-empire-logo.png` | `settings/{en,fr}/site.json` → logo | Done. The tab icons and share pictures still use the "NL" monogram |
+| Logo: real file received 27 Dec 2026 | `public/images/brand/` (nle-logo-full, nle-crest cut from it) | Done |
 | All photos are licence-free Pexels stock photos (none used on another studio site) | every `image`, `reel` field | Replace with the company's own photos as they arrive |
 
 ## Language
@@ -39,4 +41,5 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | What | Where | Action |
 | --- | --- | --- |
 | French text is a careful translation of the overview, not reviewed by a fluent speaker | every `.../fr/...` file | Review by a francophone |
-| Brand written "Na level Empire", as in the client's overview (the prototype said "Na Level Empire Media") | settings → siteName, logo alt | Confirm with the client |
+| Company name "Na Level Empire Media" (short: Na Level Empire), as in the CEO profile of 27 Dec 2026. The older overview wrote "Na level Empire" | settings → siteName, logo alt | Done; confirm if in doubt |
+| Founding: "founded in Cameroon in 2011, based in Toronto today" (CEO profile). The overview said "in Toronto, established in 2011" | Home, About, Founder | Confirm |

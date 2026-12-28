@@ -16,12 +16,23 @@ const routes: RouteObject[] = LOCALES.map((locale) => ({
   element: <Layout locale={locale} />,
   children: [
     ...pages.map(([id, path]) =>
-      path === '/' ? { index: true, element: <PageView key={`${locale}-${id}`} id={id} /> } : { path: path.slice(1), element: <PageView key={`${locale}-${id}`} id={id} /> },
+      path === '/'
+        ? { index: true, element: <PageView key={`${locale}-${id}`} id={id} /> }
+        : {
+            path: path.slice(1),
+            element: <PageView key={`${locale}-${id}`} id={id} />,
+          },
     ),
     // Pages editors created in the CMS
-    ...getCustomPages(locale).map((p) => ({ path: p.slug, element: <PageView key={`${locale}-custom-${p.slug}`} customSlug={p.slug} /> })),
+    ...getCustomPages(locale).map((p) => ({
+      path: p.slug,
+      element: <PageView key={`${locale}-custom-${p.slug}`} customSlug={p.slug} />,
+    })),
     ...(BlockCatalogue && locale === 'en' ? [{ path: '__blocks', element: <BlockCatalogue /> }] : []),
-    { path: '*', element: <PageView key={`${locale}-not-found`} id="not-found" /> },
+    {
+      path: '*',
+      element: <PageView key={`${locale}-not-found`} id="not-found" />,
+    },
   ],
 }));
 

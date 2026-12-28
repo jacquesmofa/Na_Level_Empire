@@ -81,7 +81,12 @@ if (process.argv[2] === 'plan') {
   let changed = 0;
   for (const f of all()) {
     const before = readFileSync(f, 'utf8');
-    const after = JSON.stringify(walk(JSON.parse(before), [], (url) => map.get(url)), null, 2) + '\n';
+    const after =
+      JSON.stringify(
+        walk(JSON.parse(before), [], (url) => map.get(url)),
+        null,
+        2,
+      ) + '\n';
     if (after !== before) {
       writeFileSync(f, after);
       changed++;

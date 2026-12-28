@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Services | Na level Empire",
-    "description": "Sound and stage lighting, live streaming, event filming, videos, full event management and equipment rental in Toronto and across Canada."
+    "title": "Services | Na Level Empire Media",
+    "description": "Weddings, conferences, galas and festivals: sound, lighting, live streaming, filming, editing, full event management and equipment rental in Toronto."
   },
   "sections": [
     {
@@ -10,6 +10,107 @@
       "title": "OUR",
       "titleAccent": "SERVICES",
       "text": "Many clients do not need a film studio. They need the speech to be heard, the ceremony to be recorded and the stream to stay online. We treat that work with the same care as our films."
+    },
+    {
+      "type": "coverage",
+      "label": "Event Coverage",
+      "title": "What are you planning?",
+      "text": "Indoors or outdoors, large or small. Pick your occasion, adjust what you need, and the quote form opens with everything filled in.",
+      "occasions": [
+        {
+          "name": "Weddings",
+          "image": {
+            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
+            "alt": "Smiling bride and groom during their wedding ceremony"
+          },
+          "services": [
+            "Event Filming & Recording",
+            "Editing & Post-Production",
+            "Sound & Stage Lighting",
+            "Live Streaming"
+          ]
+        },
+        {
+          "name": "Birthdays & Anniversaries",
+          "image": {
+            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "alt": "Woman laughing with a birthday cake and candles"
+          },
+          "services": [
+            "Event Filming & Recording",
+            "Sound & Stage Lighting",
+            "Editing & Post-Production",
+            "Full Event Management"
+          ]
+        },
+        {
+          "name": "Conferences & Summits",
+          "image": {
+            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
+            "alt": "Woman speaking into a microphone at a conference"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Live Streaming",
+            "Event Filming & Recording",
+            "Full Event Management"
+          ]
+        },
+        {
+          "name": "Symposiums & Workshops",
+          "image": {
+            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+            "alt": "Camera filming speakers at a conference"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Live Streaming",
+            "Event Filming & Recording",
+            "Editing & Post-Production"
+          ]
+        },
+        {
+          "name": "Galas & Award Ceremonies",
+          "image": {
+            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
+            "alt": "Gala hall with candlelit tables and stage lights"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Full Event Management",
+            "Event Filming & Recording",
+            "Live Streaming"
+          ]
+        },
+        {
+          "name": "Festivals & Cultural Events",
+          "image": {
+            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+            "alt": "Woman dancing in traditional dress at a cultural festival"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Event Filming & Recording",
+            "Live Streaming",
+            "Documentary"
+          ]
+        },
+        {
+          "name": "Community Programs",
+          "image": {
+            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
+            "alt": "Dancers at an outdoor community celebration"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Event Filming & Recording",
+            "Live Streaming",
+            "Full Event Management"
+          ]
+        }
+      ],
+      "servicesLabel": "What you may need",
+      "buttonLabel": "Get a Quote for This"
     },
     {
       "type": "cardGrid",
@@ -79,34 +180,16 @@
       ]
     },
     {
-      "type": "textImage",
-      "label": "Films and Television",
-      "title": "Stories told from the inside",
-      "paragraphs": [
-        "We make films and television. We produce films and series in which communities, including the African and Caribbean diaspora, shape how they are shown.",
-        "Our founder, Elvis Tanwie, directed the television series Bad Angel 312 over five years and has led more than fifty projects."
-      ],
+      "type": "gradeSlider",
+      "label": "Editing and Colour",
+      "title": "See what finishing does",
+      "text": "Drag the handle. On the left, the flat picture a camera records. On the right, the same picture after colour grading.",
       "image": {
-        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
-        "alt": "Director’s chair on a red film set"
+        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
+        "alt": "Camera operator with headphones checking his shot"
       },
-      "imageSide": "left",
-      "background": "dark"
-    },
-    {
-      "type": "textImage",
-      "label": "Where We Work",
-      "title": "Based in Toronto, working across Canada",
-      "paragraphs": [
-        "In Toronto, we plan, crew and deliver projects directly.",
-        "Elsewhere in Canada, we plan and edit from Toronto and work with local crews on site where we can. That keeps travel costs down and puts work into the host community."
-      ],
-      "image": {
-        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-        "alt": "Toronto skyline and CN Tower at night"
-      },
-      "imageSide": "right",
-      "background": "light"
+      "rawLabel": "From the camera",
+      "gradedLabel": "Finished"
     },
     {
       "type": "cardGrid",
@@ -141,10 +224,44 @@
       ]
     },
     {
+      "type": "textImage",
+      "label": "Films and Television",
+      "title": "Stories told from the inside",
+      "paragraphs": [
+        "We make films and television. We produce films and series in which communities, including the African and Caribbean diaspora, shape how they are shown.",
+        "Our founder, Elvis Tanwie, directed Bad Angel, a 312-episode television drama, over five years and has led more than fifty projects."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
+        "alt": "Director’s chair on a red film set"
+      },
+      "imageSide": "left",
+      "background": "dark",
+      "button": {
+        "label": "Films and Awards",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "textImage",
+      "label": "Where We Work",
+      "title": "Based in Toronto, working across Canada",
+      "paragraphs": [
+        "In Toronto, we plan, crew and deliver projects directly.",
+        "Elsewhere in Canada, we plan and edit from Toronto and work with local crews on site where we can. That keeps travel costs down and puts work into the host community."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Toronto skyline and CN Tower at night"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
       "type": "callToAction",
       "style": "gold",
-      "title": "Tell us what you need",
-      "text": "Every quote is written and explained in plain language before we start.",
+      "title": "If you have a story to tell, we can help you tell it well",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
       "buttons": [
         {
           "label": "Get a Quote",

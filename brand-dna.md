@@ -1,29 +1,29 @@
-# Brand DNA: Na Level Empire Media (NLEM)
+# Brand DNA: Na Level Empire Media
 
-**Status: DRAFT, extracted from the current site on 10 Nov 2026. Not yet approved by the client.**
-Everything marked ❓ must come from the client or Jacques. Method: the studio's brand-dna.md (PRO Website Builder project).
+**Design "Golden Hour", 27 Dec 2026** (replaces the dark prototype; Jacques asked for lighter colours and a stronger audiovisual feel).
 
-## 1. DNA brief
-1. **Who they are:** Toronto audiovisual production and event management social enterprise; also the studio's reference engine.
-   **Who they serve:** ❓ confirm (current site suggests the audience above).
-   **What visitors must do:** hire for production/events, watch the work, apply for jobs, contact.
-2. **Personality:** ❓ 3 adjectives they ARE: ___, ___, ___ / 2 they are NOT: ___, ___.
-3. **Cultural and visual roots:** Film, music, events; Toronto. ❓ Founders' culture and story.
-4. **References:** ❓ 3 sites they love (and exactly what about each) + 1 they dislike.
-5. **Real assets:** ❓ logo files (vector), brand colours/fonts already in use (print, signage, social), real photos and video. Current site: 88 Readdy placeholder image URLs.
+## Who they are
+Toronto film, television, audiovisual and event production company, founded in Cameroon in 2011 by director Elvis Tanwie. Visitors must: ask for a quote, see the films, join a crew.
+**Are:** cinematic, warm, precise. **Are not:** corporate grey, nightclub black.
 
-## 2. Design system (current, as built; to be approved or replaced)
-| Colour | Role today |
-|---|---|
-| `#2C2C2E` | charcoal (page background) |
-| `#C8922A` | brand gold |
-| `#FDFCF0` | cream |
+## Colours (from the logo's own metal)
+| Token | Hex | Use |
+|---|---|---|
+| paper | #FBF7EF | page |
+| sand | #F4ECDD | light bands |
+| linen | #E7DAC2 | hairlines |
+| ink | #2B211A | text |
+| bark / umber | #3B2C20 / #4B3929 | film band and footer only |
+| gold, light, bronze, ink | #C8922A, #E9BD68, #9A6630, #80551C | accents, gold on dark, gradient ends, gold text on light (AA) |
+| rec | #CF3B2A | the recording light only |
 
-- **Type:** Bebas Neue (display), Syne (headings, labels, buttons), DM Sans (body)
-- **Layout rhythm / shape language / imagery / motion:** ❓ not defined yet (Readdy defaults).
-- **Signature moment:** ❓ none yet. Must be one element only this brand has.
-- **Overlap with other clients:** Gold on charcoal: keep NLEM's gold (#C8922A, coppery) distinct from the #D4AF37 golds of other clients.
+## Type
+Bebas Neue (film-title headlines), Syne (labels, card titles), DM Sans (text).
 
-## 3. Before launch
-- Could this site be mistaken for any other client's site? If yes, push the signature moment, type and imagery further.
-- All placeholders replaced or listed in `PLACEHOLDERS.md`.
+## Signature
+The **live sound wave** in the logo's gold (Waveform.tsx), and the **camera language**: studio monitor with running timecode, focus brackets that lock on what you point at, clapper-striped film cards, the before/after colour slider.
+
+## Rules
+- Photos carry no caption; the section or event title speaks for them.
+- One dark band per page at most (films), plus the footer.
+- In the menu: crest + name (the full logo's lettering is too fine at that size); full logo in the footer.

@@ -3,36 +3,24 @@ import type { SectionOf } from '@/content';
 export default function QuoteBlock({ block }: { block: SectionOf<'quote'> }) {
   const paragraphs = block.paragraphs ?? [];
   return (
-    <div className={`px-6 md:px-20 py-12 grid grid-cols-1 gap-4 mb-4 ${paragraphs.length ? 'md:grid-cols-2' : ''}`}>
-      {paragraphs.length > 0 && (
-        <div className="p-14 rounded-sm bg-deep" style={{ border: '1px solid rgba(200,146,42,0.1)' }}>
-          {paragraphs.map((p, i) => (
-            <p key={i} className="text-[15px] leading-[1.85] mb-5 last:mb-0" style={{ color: 'rgba(253,252,240,0.6)' }}>
-              {p}
-            </p>
-          ))}
-        </div>
-      )}
-      <figure
-        className="m-0 p-14 flex flex-col justify-end relative overflow-hidden min-h-[360px] rounded-sm"
-        style={{ background: 'linear-gradient(135deg, #C8922A 0%, #a87520 100%)' }}
-      >
-        <div
-          className="absolute inset-0 opacity-5"
-          style={{
-            backgroundImage: 'linear-gradient(rgba(44,44,46,0.8) 1px, transparent 1px), linear-gradient(90deg, rgba(44,44,46,0.8) 1px, transparent 1px)',
-            backgroundSize: '32px 32px',
-          }}
-        />
-        <blockquote className="m-0 relative z-10 leading-[1.1] font-display text-charcoal" style={{ fontSize: '36px' }}>
-          {block.quote}
-        </blockquote>
-        {block.source && (
-          <figcaption className="relative z-10 text-sm mt-4 tracking-[2px] uppercase text-night">
-            — {block.source}
-          </figcaption>
+    <section className="py-20 md:py-24">
+      <div className={`wrap grid gap-12 lg:gap-20 ${paragraphs.length ? 'lg:grid-cols-[0.95fr_1.05fr]' : ''}`}>
+        {paragraphs.length > 0 && (
+          <div className="rise space-y-4 text-[1.08rem] leading-[1.75] text-ink/75">
+            {paragraphs.map((p, i) => (
+              <p key={i} className={i === 0 ? 'm-0 text-[1.3rem] leading-[1.6] text-ink' : 'm-0'}>
+                {p}
+              </p>
+            ))}
+          </div>
         )}
-      </figure>
-    </div>
+        <figure className="rise m-0 border-l-[3px] border-gold pl-8 md:pl-12">
+          <blockquote className="m-0 font-display text-balance text-ink" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.5rem)', lineHeight: 1.02 }}>
+            {block.quote}
+          </blockquote>
+          {block.source && <figcaption className="mt-6 font-bold text-gold-ink font-heading">{block.source}</figcaption>}
+        </figure>
+      </div>
+    </section>
   );
 }

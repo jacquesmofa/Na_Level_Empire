@@ -1,10 +1,10 @@
 {
-  "siteName": "Na level Empire",
+  "siteName": "Na Level Empire Media",
   "logo": {
-    "url": "/images/brand/na-level-empire-logo.png",
-    "alt": "Na level Empire"
+    "url": "/images/brand/nle-logo-full.webp",
+    "alt": "Na Level Empire Media"
   },
-  "blurb": "Film, audiovisual and event production in Toronto since 2011, with a paid trainee on every crew.",
+  "blurb": "Film, television, audiovisual and event production in Toronto, with a paid trainee on every crew.",
   "contact": {
     "location": "Toronto, Ontario, Canada",
     "email": "nalevel001@gmail.com",
@@ -13,12 +13,12 @@
   "social": [],
   "nav": [
     {
-      "label": "Home",
-      "link": "/"
-    },
-    {
       "label": "Services",
       "link": "/services"
+    },
+    {
+      "label": "Films & Awards",
+      "link": "/work"
     },
     {
       "label": "Social Impact",
@@ -49,6 +49,10 @@
         "link": "/services"
       },
       {
+        "label": "Films & Awards",
+        "link": "/work"
+      },
+      {
         "label": "Social Impact",
         "link": "/impact"
       },
@@ -59,6 +63,10 @@
       {
         "label": "About",
         "link": "/about"
+      },
+      {
+        "label": "Founder",
+        "link": "/founder"
       },
       {
         "label": "Contact",
@@ -79,7 +87,7 @@
     ],
     "legalTitle": "Contact",
     "legal": [],
-    "copyrightName": "Na level Empire",
+    "copyrightName": "Na Level Empire Media",
     "copyrightSuffix": ". All rights reserved.",
     "closingPrefix": "Built with purpose in",
     "closingHighlight": "Toronto",
@@ -94,7 +102,7 @@
     }
   },
   "seo": {
-    "title": "Na level Empire | Film, audiovisual & event production, Toronto",
-    "description": "Toronto production company since 2011: sound, lighting, filming, live streaming, events, films and TV, with a paid trainee on every crew."
+    "title": "Na Level Empire Media | Film, AV & event production, Toronto",
+    "description": "Toronto film, television, audiovisual and event production: filming, sound, lighting, live streaming, weddings, conferences and galas. Award-winning director."
   }
 }

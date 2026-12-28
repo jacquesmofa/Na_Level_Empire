@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Careers & Training | Na level Empire",
-    "description": "Join a Na level Empire crew in Toronto as a paid trainee: event management, camera, sound, lighting and editing, with a named mentor."
+    "title": "Careers & Training | Na Level Empire Media",
+    "description": "Join a Na Level Empire crew in Toronto as a paid trainee: event management, camera, sound, lighting and editing, with a named mentor."
   },
   "sections": [
     {
@@ -53,7 +53,7 @@
       "buttons": [
         {
           "label": "Tell Us About You",
-          "link": "/contact"
+          "link": "/contact?team=careers"
         }
       ]
     }

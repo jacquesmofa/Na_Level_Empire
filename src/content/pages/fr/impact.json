@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Impact social | Na level Empire",
-    "description": "Na level Empire intègre à ses équipes des jeunes et des adultes qui font face à des obstacles à l’emploi, les paie équitablement et leur apprend le métier."
+    "title": "Impact social | Na Level Empire Media",
+    "description": "Na Level Empire intègre à ses équipes des jeunes et des adultes qui font face à des obstacles à l’emploi, les paie équitablement et leur apprend le métier."
   },
   "sections": [
     {
@@ -68,7 +68,7 @@
       "buttons": [
         {
           "label": "Nous joindre",
-          "link": "/contact"
+          "link": "/contact?team=partnerships"
         },
         {
           "label": "Rejoindre une équipe",

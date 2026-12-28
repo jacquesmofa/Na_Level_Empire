@@ -4,11 +4,7 @@
   "type": "doc",
   "status": "current",
   "summary": "Ongoing 6-part documentary series profiling Toronto community leaders across diverse backgrounds.",
-  "tags": [
-    "Documentary",
-    "Series",
-    "Community"
-  ],
+  "tags": ["Documentary", "Series", "Community"],
   "image": {
     "url": "https://images.pexels.com/photos/14279592/pexels-photo-14279592.jpeg",
     "alt": "Community interview filmed outdoors"

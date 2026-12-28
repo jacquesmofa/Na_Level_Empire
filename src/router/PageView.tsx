@@ -6,11 +6,8 @@ import { useLocale } from '@/lib/locale';
 /** One page: its sections, plus the browser tab title and description. */
 export default function PageView({ id, customSlug }: { id?: PageId; customSlug?: string }) {
   const locale = useLocale();
-  const page: Page = customSlug
-    ? (getCustomPages(locale).find((p) => p.slug === customSlug) ?? getPage(locale, 'not-found'))
-    : getPage(locale, id ?? 'not-found');
+  const page: Page = customSlug ? (getCustomPages(locale).find((p) => p.slug === customSlug) ?? getPage(locale, 'not-found')) : getPage(locale, id ?? 'not-found');
   const settings = getSettings(locale);
-  const startsWithHero = page.sections[0]?.type === 'hero';
   const fullHeader = page.sections.some((s) => s.type === 'pageHeader' && s.size === 'full');
 
   useEffect(() => {
@@ -19,7 +16,7 @@ export default function PageView({ id, customSlug }: { id?: PageId; customSlug?:
   }, [page]);
 
   return (
-    <main id="main" tabIndex={-1} className={`outline-none min-h-screen bg-charcoal text-cream ${startsWithHero ? '' : 'pt-[76px]'} ${fullHeader ? 'flex flex-col' : ''}`}>
+    <main id="main" tabIndex={-1} className={`outline-none min-h-screen bg-paper pt-[84px] text-ink ${fullHeader ? 'flex flex-col' : ''}`}>
       <BlockRenderer sections={page.sections} settings={settings} />
     </main>
   );

@@ -1,10 +1,10 @@
 {
-  "siteName": "Na level Empire",
+  "siteName": "Na Level Empire Media",
   "logo": {
-    "url": "/images/brand/na-level-empire-logo.png",
-    "alt": "Na level Empire"
+    "url": "/images/brand/nle-logo-full.webp",
+    "alt": "Na Level Empire Media"
   },
-  "blurb": "Production cinématographique, audiovisuelle et d’événements à Toronto depuis 2011, avec un stagiaire payé dans chaque équipe.",
+  "blurb": "Production de films, de télévision, d’audiovisuel et d’événements à Toronto, avec un stagiaire payé dans chaque équipe.",
   "contact": {
     "location": "Toronto, Ontario, Canada",
     "email": "nalevel001@gmail.com",
@@ -13,12 +13,12 @@
   "social": [],
   "nav": [
     {
-      "label": "Accueil",
-      "link": "/"
-    },
-    {
       "label": "Services",
       "link": "/services"
+    },
+    {
+      "label": "Films et prix",
+      "link": "/work"
     },
     {
       "label": "Impact social",
@@ -49,6 +49,10 @@
         "link": "/services"
       },
       {
+        "label": "Films et prix",
+        "link": "/work"
+      },
+      {
         "label": "Impact social",
         "link": "/impact"
       },
@@ -59,6 +63,10 @@
       {
         "label": "À propos",
         "link": "/about"
+      },
+      {
+        "label": "Le fondateur",
+        "link": "/founder"
       },
       {
         "label": "Nous joindre",
@@ -79,7 +87,7 @@
     ],
     "legalTitle": "Nous joindre",
     "legal": [],
-    "copyrightName": "Na level Empire",
+    "copyrightName": "Na Level Empire Media",
     "copyrightSuffix": ". Tous droits réservés.",
     "closingPrefix": "Bâti avec raison d’être à",
     "closingHighlight": "Toronto",
@@ -94,7 +102,7 @@
     }
   },
   "seo": {
-    "title": "Na level Empire | Production audiovisuelle et d’événements, Toronto",
-    "description": "Maison de production torontoise depuis 2011 : son, éclairage, captation, diffusion en direct, événements, films et télé, avec un stagiaire payé dans chaque équipe."
+    "title": "Na Level Empire Media | Production et événements, Toronto",
+    "description": "Production de films, de télé, d’audiovisuel et d’événements à Toronto : captation, son, éclairage, diffusion en direct, mariages, congrès et galas."
   }
 }

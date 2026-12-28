@@ -4,11 +4,7 @@
   "type": "av",
   "status": "current",
   "summary": "Studio setup, training, and production support for TDSB student podcast program.",
-  "tags": [
-    "Podcast",
-    "Education",
-    "Training"
-  ],
+  "tags": ["Podcast", "Education", "Training"],
   "image": {
     "url": "https://images.pexels.com/photos/7383469/pexels-photo-7383469.jpeg",
     "alt": "Podcast studio with microphones"

@@ -1,14 +1,14 @@
 {
   "seo": {
-    "title": "Contact et soumissions | Na level Empire",
-    "description": "Demandez une soumission à Na level Empire : son et éclairage, diffusion en direct, captation, vidéos, gestion d’événements ou location d’équipement à Toronto."
+    "title": "Contact et soumissions | Na Level Empire Media",
+    "description": "Demandez une soumission à Na Level Empire : son et éclairage, diffusion en direct, captation, vidéos, gestion d’événements ou location d’équipement à Toronto."
   },
   "sections": [
     {
       "type": "pageHeader",
       "eyebrow": "Travaillons ensemble",
-      "title": "ÉCRIVEZ-",
-      "titleAccent": "NOUS"
+      "title": "NOUS",
+      "titleAccent": "JOINDRE"
     },
     {
       "type": "form",
@@ -69,7 +69,7 @@
       "submitLabel": "Envoyer →",
       "sendingLabel": "Envoi…",
       "successTitle": "Message envoyé!",
-      "successText": "Merci! L’équipe de Na level Empire vous répondra bientôt.",
+      "successText": "Merci! L’équipe de Na Level Empire vous répondra bientôt.",
       "errorText": "Désolé, votre message n’a pas été envoyé. Veuillez réessayer ou nous écrire à",
       "panel": {
         "title": "Planifions-le ensemble",

@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Contact & Quotes | Na level Empire",
-    "description": "Ask Na level Empire for a quote: sound and lighting, live streaming, event filming, videos, full event management or equipment rental in Toronto."
+    "title": "Contact & Quotes | Na Level Empire Media",
+    "description": "Ask Na Level Empire for a quote: sound and lighting, live streaming, event filming, videos, full event management or equipment rental in Toronto."
   },
   "sections": [
     {
@@ -69,7 +69,7 @@
       "submitLabel": "Send Message →",
       "sendingLabel": "Sending…",
       "successTitle": "Message Sent!",
-      "successText": "Thank you! The Na level Empire team will get back to you soon.",
+      "successText": "Thank you! The Na Level Empire team will get back to you soon.",
       "errorText": "Sorry, your message didn't send. Please try again, or email us at",
       "panel": {
         "title": "Let’s Plan It Together",

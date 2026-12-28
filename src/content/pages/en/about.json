@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "About Us | Na level Empire",
-    "description": "Na level Empire is an independent film, audiovisual and event production company in Toronto, founded in 2011 by filmmaker Elvis Tanwie."
+    "title": "About Us | Na Level Empire Media",
+    "description": "Na Level Empire Media is a Toronto film, television, audiovisual and event production company founded in 2011 by award-winning director Elvis Tanwie."
   },
   "sections": [
     {
@@ -13,26 +13,58 @@
     {
       "type": "quote",
       "paragraphs": [
-        "Na level Empire is an independent production company in Toronto, established in 2011. We make films and television, and we provide the everyday audiovisual services that people and organizations need: clear sound, good light, a reliable recording, a live stream that works, and a well-run event.",
+        "Na Level Empire Media is a Toronto-based film, television, audiovisual and event production company. It was founded in Cameroon in 2011. We make films and television, and we provide what people and organizations need every day: clear sound, good light, a reliable recording, a live stream that works, and a well-run event.",
         "Every production is also a training ground. We bring youth and adults who face barriers to employment onto our crews, pay them fairly, and teach them the trade beside working professionals."
       ],
       "quote": "“To give every community in Toronto and across Canada access to professional sound, picture and live production, and to train a new storyteller on every job we do.”",
       "source": "Our mission"
     },
     {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Film and media projects",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Episodes of Bad Angel, on national television",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "International awards",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Filmmakers mentored",
+          "kind": "result"
+        }
+      ]
+    },
+    {
       "type": "textImage",
-      "label": "Leadership",
-      "title": "Elvis Tanwie, Founder and Chief Executive Officer",
+      "label": "Meet the Founder",
+      "title": "They called me “Script Boy”",
       "paragraphs": [
-        "Elvis Tanwie is a filmmaker and educator with more than two decades of experience and over fifty projects. He directed the television series Bad Angel 312 over five years, holds the Project Management Professional (PMP) certification, and teaches film studies and visual arts in Toronto.",
-        "He founded Na level Empire in 2011. He sets the company’s direction, approves projects and answers to clients for the result."
+        "“On my first film sets, I was the one who watched every detail, kept every scene consistent and made sure the story held together from one shot to the next. Two decades later, I am still holding stories together.”",
+        "Elvis Tanwie is an award-winning director, a certified project manager (PMP) and a teacher. He founded Na Level Empire in Cameroon in 2011 and leads it today from Toronto."
       ],
       "image": {
         "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
         "alt": "Camera operator filming with a cinema camera"
       },
       "imageSide": "left",
-      "background": "light"
+      "background": "light",
+      "button": {
+        "label": "Read His Story",
+        "link": "/founder"
+      }
     },
     {
       "type": "cardGrid",
@@ -64,8 +96,8 @@
     {
       "type": "callToAction",
       "style": "gold",
-      "title": "Tell us what you need",
-      "text": "Every quote is written and explained in plain language before we start.",
+      "title": "If you have a story to tell, we can help you tell it well",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
       "buttons": [
         {
           "label": "Get a Quote",

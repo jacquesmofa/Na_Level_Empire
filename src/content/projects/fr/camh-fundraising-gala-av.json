@@ -4,11 +4,7 @@
   "type": "event",
   "status": "past",
   "summary": "Production technique du souper-bénéfice annuel de CAMH — éclairage, AV et vidéo des faits saillants.",
-  "tags": [
-    "Événement",
-    "Santé",
-    "OBNL"
-  ],
+  "tags": ["Événement", "Santé", "OBNL"],
   "image": {
     "url": "https://images.pexels.com/photos/35042459/pexels-photo-35042459.jpeg",
     "alt": "Salle de gala de financement avec écrans de scène"

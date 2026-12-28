@@ -4,11 +4,7 @@
   "type": "stream",
   "status": "current",
   "summary": "Gestion d’événement hybride et diffusion en direct des assemblées publiques trimestrielles de la Ville de Toronto.",
-  "tags": [
-    "Diffusion",
-    "Hybride",
-    "Gouvernement"
-  ],
+  "tags": ["Diffusion", "Hybride", "Gouvernement"],
   "image": {
     "url": "https://images.pexels.com/photos/39579117/pexels-photo-39579117.jpeg",
     "alt": "Technicien gérant une diffusion en direct"

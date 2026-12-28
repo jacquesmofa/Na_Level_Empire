@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Social Impact | Na level Empire",
-    "description": "Na level Empire brings youth and adults facing barriers to employment onto its crews, pays them fairly and teaches them the trade."
+    "title": "Social Impact | Na Level Empire Media",
+    "description": "Na Level Empire brings youth and adults facing barriers to employment onto its crews, pays them fairly and teaches them the trade."
   },
   "sections": [
     {
@@ -68,7 +68,7 @@
       "buttons": [
         {
           "label": "Contact Us",
-          "link": "/contact"
+          "link": "/contact?team=partnerships"
         },
         {
           "label": "Join a Crew",

@@ -215,3 +215,10 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 
 - IndexNow (Bing, Yandex, Seznam…): key file public/2dbcab41e3a587cf97101e9777585d85.txt. After big changes, ping https://api.indexnow.org/indexnow with that key and the sitemap addresses.
 - Live since 27 Dec 2026 at https://nalevelempire.ca (checked: 12 pages 200, 0 broken images, old addresses forward, 404 page, security headers).
+
+## Redesign "Golden Hour" (27 Dec 2026)
+
+- New pages: /work (Films & Awards, id `work`) and /founder (id `founder`), EN + FR.
+- New section types: `coverage` (event planner; its choices travel to /contact as `?occasion=…&need=…`), `filmography`, `gradeSlider`. `gallery` now opens a full-screen viewer.
+- Colours and shared classes: `tailwind.config.ts`, `src/index.css` (.btn-gold, .btn-line, .metal, .focus-lock, .rise). See brand-dna.md.
+- Cloudflare publishes every push to main by itself (confirmed 27 Dec).

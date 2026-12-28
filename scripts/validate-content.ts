@@ -13,17 +13,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { basename, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { z } from 'zod';
-import {
-  BLOCK_LABELS,
-  COLLECTIONS,
-  CustomPageSchema,
-  LOCALES,
-  PAGE_IDS,
-  PageSchema,
-  SettingsSchema,
-  UiStringsSchema,
-  type SectionType,
-} from '../src/content/schema.ts';
+import { BLOCK_LABELS, COLLECTIONS, CustomPageSchema, LOCALES, PAGE_IDS, PageSchema, SettingsSchema, UiStringsSchema, type SectionType } from '../src/content/schema.ts';
 import { isSharedField } from '../src/content/sharedFields.ts';
 
 type Issue = z.core.$ZodIssue;
@@ -77,7 +67,12 @@ function check(schema: z.ZodType, path: string, errors: string[], root: string):
   return data;
 }
 
-const jsonFiles = (dir: string) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).sort() : []);
+const jsonFiles = (dir: string) =>
+  existsSync(dir)
+    ? readdirSync(dir)
+        .filter((f) => f.endsWith('.json'))
+        .sort()
+    : [];
 
 /** Returns a list of problems; empty means the content is valid. */
 export function validateContent(contentDir: string): string[] {
@@ -153,9 +148,7 @@ export function validateContent(contentDir: string): string[] {
     if (featured.length > 1) {
       errors.push(`src/content/news/${locale}: only one story can be featured; featured now: ${featured.map((s) => s.f).join(', ')}`);
     }
-    const newsPage = readJsonQuiet(join(contentDir, 'pages', locale, 'news.json')) as
-      | { sections?: { type: string; categories?: { key: string }[] }[] }
-      | undefined;
+    const newsPage = readJsonQuiet(join(contentDir, 'pages', locale, 'news.json')) as { sections?: { type: string; categories?: { key: string }[] }[] } | undefined;
     const feed = newsPage?.sections?.find((s) => s.type === 'newsFeed');
     if (feed?.categories) {
       const keys = new Set(feed.categories.map((c) => c.key));

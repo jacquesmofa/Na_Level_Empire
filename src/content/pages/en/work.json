@@ -1,0 +1,152 @@
+{
+  "seo": {
+    "title": "Films & Awards | Na Level Empire Media",
+    "description": "The films, television and awards of Na Level Empire’s founder Elvis Tanwie: Bad Angel, Ride My Wrongs, and new projects made in Toronto."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Films and Television",
+      "title": "FILMS &",
+      "titleAccent": "AWARDS",
+      "text": "Stories about the people and places that formed us, made with the discipline of a well-run set."
+    },
+    {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Film and media projects",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Episodes of Bad Angel, on national television",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "International awards",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Filmmakers mentored",
+          "kind": "result"
+        }
+      ]
+    },
+    {
+      "type": "filmography",
+      "title": "The films",
+      "text": "“My creative work keeps returning to the people and places that formed me.” Elvis Tanwie",
+      "works": [
+        {
+          "title": "Bad Angel",
+          "genre": "TV drama, 312 episodes",
+          "role": "Directed by Elvis Tanwie",
+          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Feature film",
+          "year": "2010",
+          "role": "Written, directed and produced by Elvis Tanwie"
+        },
+        {
+          "title": "The Decision",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie"
+        },
+        {
+          "title": "Chasing Tails",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie"
+        },
+        {
+          "title": "Night in the Grass Field",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie"
+        },
+        {
+          "title": "Two Ways",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie"
+        },
+        {
+          "title": "Between the Mortar and the Camera",
+          "genre": "Documentary, in progress",
+          "role": "A film by Elvis Tanwie",
+          "note": "The traditional Grassfields dish Achu, and the women who carry its knowledge from one generation to the next."
+        },
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Feature film, in development",
+          "role": "A film by Elvis Tanwie",
+          "note": "Nanje, a former teacher from Cameroon, comes to Toronto as a refugee. As he rebuilds his life, his own heart begins to fail him."
+        }
+      ],
+      "awardsLabel": "Selected awards",
+      "awards": [
+        {
+          "year": "2008",
+          "title": "ACE Award",
+          "text": "For continuity work, early in his career."
+        },
+        {
+          "year": "2016",
+          "title": "Red Feather Awards",
+          "text": "Best Cameroonian film director."
+        },
+        {
+          "year": "2018",
+          "title": "ZAFAA Awards, London",
+          "text": "Best director."
+        },
+        {
+          "year": "2019",
+          "title": "Canal d’Or, Cameroon",
+          "text": "Honours for the series Bad Angel."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "In Development",
+      "title": "Heart Beats in Exile",
+      "paragraphs": [
+        "“Immigrants are so often spoken of as numbers, and a number has no heartbeat. I want a newcomer to sit in a dark cinema and feel, perhaps for the first time here, that someone has seen them.”",
+        "“I want their neighbours to walk out and look again at the person driving the taxi, cleaning the office or waiting alone at the clinic. And I want our children to know what it cost to bring them this far, and how much love was in it.”"
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Toronto skyline and CN Tower at night"
+      },
+      "imageSide": "right",
+      "background": "light",
+      "button": {
+        "label": "Partner on a Film",
+        "link": "/contact?team=partnerships"
+      }
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "If you have a story to tell, we can help you tell it well",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

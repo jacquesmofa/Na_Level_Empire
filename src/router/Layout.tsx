@@ -22,7 +22,7 @@ export default function Layout({ locale }: { locale: Locale }) {
     <LocaleProvider value={locale}>
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[10000] focus:bg-gold focus:text-charcoal focus:px-4 focus:py-2 focus:text-sm focus:font-bold font-heading"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[10000] focus:bg-gold focus:text-ink focus:px-4 focus:py-2 focus:text-sm focus:font-bold font-heading"
       >
         {settings.ui.skipToContent}
       </a>

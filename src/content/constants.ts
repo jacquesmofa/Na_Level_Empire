@@ -7,15 +7,17 @@ export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 
 /** Every page of the site. Editors change a page's sections, not the list of pages. */
-export const PAGE_IDS = ['home', 'projects', 'impact', 'careers', 'about', 'contact', 'not-found'] as const;
+export const PAGE_IDS = ['home', 'projects', 'work', 'impact', 'careers', 'about', 'founder', 'contact', 'not-found'] as const;
 export type PageId = (typeof PAGE_IDS)[number];
 
 /** URL path of each page (without the /fr prefix). */
 export const PAGE_PATHS: Record<Exclude<PageId, 'not-found'>, string> = {
   home: '/',
   projects: '/services',
+  work: '/work',
   impact: '/impact',
   careers: '/careers',
   about: '/about',
+  founder: '/founder',
   contact: '/contact',
 };

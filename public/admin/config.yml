@@ -308,13 +308,13 @@ collections:
                     i18n: duplicate
                     widget: select
                     options:
-                      - label: Light cards with images
+                      - label: Cards with images
                         value: services
-                      - label: Large numbered dark cards
+                      - label: Numbered steps
                         value: pillars
-                      - label: Icons on a dark band
+                      - label: Icon cards
                         value: perks
-                      - label: Gold-ruled text on a dark band
+                      - label: Ruled list
                         value: values
                   - name: cards
                     label: Cards
@@ -490,9 +490,9 @@ collections:
                     i18n: duplicate
                     widget: select
                     options:
-                      - label: Dark
+                      - label: Band
                         value: dark
-                      - label: Light
+                      - label: Plain page
                         value: light
                   - name: button
                     label: Button
@@ -548,9 +548,9 @@ collections:
                     i18n: duplicate
                     widget: select
                     options:
-                      - label: Dark
+                      - label: Band
                         value: dark
-                      - label: Light
+                      - label: Plain page
                         value: light
               - name: video
                 label: Video
@@ -677,7 +677,7 @@ collections:
                     options:
                       - label: Gold
                         value: gold
-                      - label: Dark
+                      - label: Band
                         value: dark
               - name: form
                 label: Form
@@ -1273,9 +1273,217 @@ collections:
                     i18n: true
                     widget: string
                     maxlength: 60
+              - name: coverage
+                label: "Event planner (occasions and services)"
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: occasions
+                    label: Occasions
+                    hint: "Weddings, conferences… each with a photo and the services it usually needs"
+                    i18n: true
+                    widget: list
+                    min: 2
+                    max: 12
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: image
+                        label: Image
+                        i18n: true
+                        widget: object
+                        fields:
+                          - name: url
+                            label: Image file
+                            widget: image
+                            i18n: duplicate
+                            hint: "Choose or upload in Cloudinary (folder nlem)"
+                          - name: alt
+                            label: Image description
+                            hint: "What the image shows, for people using screen readers (required)"
+                            widget: string
+                            i18n: true
+                            maxlength: 150
+                      - name: services
+                        label: Suggested services
+                        hint: Same words as the services in the contact form
+                        i18n: true
+                        widget: list
+                        min: 1
+                        max: 9
+                        field:
+                          name: item
+                          label: Suggested services
+                          widget: string
+                          maxlength: 40
+                  - name: servicesLabel
+                    label: Text above the services
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: buttonLabel
+                    label: Button text
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+              - name: filmography
+                label: Films and awards
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 400
+                  - name: works
+                    label: Films and series
+                    i18n: true
+                    widget: list
+                    max: 16
+                    fields:
+                      - name: title
+                        label: Title
+                        i18n: true
+                        widget: string
+                        maxlength: 60
+                      - name: genre
+                        label: Kind of film
+                        hint: "e.g. Feature film, TV series"
+                        i18n: true
+                        widget: string
+                        maxlength: 60
+                      - name: year
+                        label: Year
+                        required: false
+                        i18n: true
+                        widget: string
+                        maxlength: 20
+                      - name: note
+                        label: Short description
+                        required: false
+                        i18n: true
+                        widget: text
+                        maxlength: 240
+                      - name: role
+                        label: Credit
+                        hint: e.g. Director
+                        i18n: true
+                        widget: string
+                        maxlength: 80
+                  - name: awardsLabel
+                    label: Title above the awards
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: awards
+                    label: Awards
+                    required: false
+                    i18n: true
+                    widget: list
+                    max: 12
+                    fields:
+                      - name: year
+                        label: Year
+                        i18n: true
+                        widget: string
+                        maxlength: 10
+                      - name: title
+                        label: Title
+                        i18n: true
+                        widget: string
+                        maxlength: 80
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 200
+              - name: gradeSlider
+                label: Before / after colour slider
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: image
+                    label: Image
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: rawLabel
+                    label: "Label on the left (before)"
+                    i18n: true
+                    widget: string
+                    maxlength: 30
+                  - name: gradedLabel
+                    label: "Label on the right (after)"
+                    i18n: true
+                    widget: string
+                    maxlength: 30
       - name: projects
         label: Services
         file: src/content/pages/{{locale}}/projects.json
+        i18n: true
+        fields: *shared1
+      - name: work
+        label: Films and awards
+        file: src/content/pages/{{locale}}/work.json
         i18n: true
         fields: *shared1
       - name: impact
@@ -1291,6 +1499,11 @@ collections:
       - name: about
         label: About
         file: src/content/pages/{{locale}}/about.json
+        i18n: true
+        fields: *shared1
+      - name: founder
+        label: Founder
+        file: src/content/pages/{{locale}}/founder.json
         i18n: true
         fields: *shared1
       - name: contact

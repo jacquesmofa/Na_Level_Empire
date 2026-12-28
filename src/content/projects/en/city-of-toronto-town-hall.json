@@ -4,11 +4,7 @@
   "type": "stream",
   "status": "current",
   "summary": "Hybrid event management and live streaming for City of Toronto quarterly community town hall series.",
-  "tags": [
-    "Streaming",
-    "Hybrid",
-    "Government"
-  ],
+  "tags": ["Streaming", "Hybrid", "Government"],
   "image": {
     "url": "https://images.pexels.com/photos/39579117/pexels-photo-39579117.jpeg",
     "alt": "Technician running a live stream"

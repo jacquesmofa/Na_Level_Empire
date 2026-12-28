@@ -2,12 +2,187 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Charcoal behind everything, so gaps and overscroll never flash white. */
-body {
-  background-color: #2c2c2e;
+@layer base {
+  html {
+    scroll-padding-top: 92px;
+  }
+  body {
+    background-color: #fbf7ef;
+    color: #2b211a;
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: #e9bd68;
+    color: #2b211a;
+  }
+  :focus-visible {
+    outline: 3px solid #9a6630;
+    outline-offset: 3px;
+  }
 }
 
-/* Visitors who ask their device for less motion: no reel scrolling, no fades, no smooth scrolling. */
+@layer components {
+  /* The logo's own metal: bronze, gold, bronze. */
+  .metal {
+    background-image: linear-gradient(
+      100deg,
+      #8a5a28 0%,
+      #c8922a 32%,
+      #dca544 52%,
+      #b27a2b 78%,
+      #8a5a28 100%
+    );
+    background-size: 220% 100%;
+  }
+  .metal-text {
+    @apply metal;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: sheen 9s ease-in-out infinite alternate;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-[12px] font-bold uppercase tracking-[0.14em] no-underline transition-all duration-300 font-heading cursor-pointer;
+  }
+  .btn-gold {
+    @apply btn text-ink;
+    background-image: linear-gradient(100deg, #d9a13c, #efc877 50%, #d9a13c);
+    background-size: 200% 100%;
+    box-shadow: 0 10px 26px -10px rgba(154, 102, 48, 0.65);
+  }
+  .btn-gold:hover {
+    background-position: 100% 0;
+    transform: translateY(-2px);
+  }
+  .btn-line {
+    @apply btn border border-ink/25 text-ink hover:border-ink hover:bg-ink hover:text-cream;
+  }
+  .btn-cream {
+    @apply btn border border-cream/35 text-cream hover:border-cream hover:bg-cream hover:text-ink;
+  }
+  .btn-ink {
+    @apply btn bg-ink text-cream hover:-translate-y-0.5 hover:bg-bark;
+  }
+  .h-xl {
+    @apply font-display leading-[0.9] text-ink;
+    font-size: clamp(3.6rem, 8.4vw, 8.4rem);
+    letter-spacing: 0.005em;
+  }
+  .h-lg {
+    @apply font-display leading-[0.94] text-balance;
+    font-size: clamp(2.6rem, 5vw, 4.6rem);
+  }
+  .wrap {
+    @apply mx-auto w-full max-w-[1360px] px-6 md:px-12;
+  }
+
+  /* Camera focus brackets: they close in on what you point at. */
+  .focus-lock {
+    position: relative;
+  }
+  .focus-lock::after {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    z-index: 3;
+    pointer-events: none;
+    opacity: 0;
+    transform: scale(1.08);
+    transition:
+      opacity 0.35s,
+      transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+    --c: #fdfcf0;
+    background:
+      linear-gradient(var(--c) 0 0) 0 0 / 22px 2px,
+      linear-gradient(var(--c) 0 0) 0 0 / 2px 22px,
+      linear-gradient(var(--c) 0 0) 100% 0 / 22px 2px,
+      linear-gradient(var(--c) 0 0) 100% 0 / 2px 22px,
+      linear-gradient(var(--c) 0 0) 0 100% / 22px 2px,
+      linear-gradient(var(--c) 0 0) 0 100% / 2px 22px,
+      linear-gradient(var(--c) 0 0) 100% 100% / 22px 2px,
+      linear-gradient(var(--c) 0 0) 100% 100% / 2px 22px;
+    background-repeat: no-repeat;
+  }
+  .group:hover .focus-lock::after,
+  .group:focus-visible .focus-lock::after,
+  .focus-on::after {
+    opacity: 0.95;
+    transform: none;
+  }
+
+  /* Warm light spilling into the frame. */
+  .leak {
+    background:
+      radial-gradient(
+        60% 70% at 88% 4%,
+        rgba(239, 200, 119, 0.55),
+        transparent 70%
+      ),
+      radial-gradient(
+        40% 50% at 4% 96%,
+        rgba(233, 160, 104, 0.22),
+        transparent 70%
+      );
+  }
+  .perf {
+    background: repeating-linear-gradient(
+      90deg,
+      transparent 0 14px,
+      rgba(253, 252, 240, 0.2) 14px 32px,
+      transparent 32px 46px
+    );
+    height: 12px;
+    border-radius: 2px;
+  }
+  .rec-dot {
+    @apply inline-block h-2.5 w-2.5 rounded-full bg-rec;
+    animation: rec 1.6s steps(2, jump-none) infinite;
+  }
+}
+
+/* Sections rise gently into place as they enter the screen. Browsers without scroll-driven animation just show them. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(46px);
+  }
+}
+@keyframes sheen {
+  to {
+    background-position: 100% 0;
+  }
+}
+@keyframes rec {
+  to {
+    opacity: 0.25;
+  }
+}
+@keyframes kenburns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+
+/* Visitors who ask their device for less motion: no slides, no fades, no smooth scrolling. */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

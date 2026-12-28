@@ -4,11 +4,7 @@
   "type": "av",
   "status": "current",
   "summary": "Installation du studio, formation et soutien à la production pour le programme de balados étudiants du TDSB.",
-  "tags": [
-    "Balado",
-    "Éducation",
-    "Formation"
-  ],
+  "tags": ["Balado", "Éducation", "Formation"],
   "image": {
     "url": "https://images.pexels.com/photos/7383469/pexels-photo-7383469.jpeg",
     "alt": "Studio de balado avec microphones"

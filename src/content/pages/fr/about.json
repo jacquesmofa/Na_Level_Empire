@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "À propos | Na level Empire",
-    "description": "Na level Empire est une maison indépendante de production cinématographique, audiovisuelle et d’événements à Toronto, fondée en 2011 par le cinéaste Elvis Tanwie."
+    "title": "À propos | Na Level Empire Media",
+    "description": "Na Level Empire Media est une maison de production de films, de télé, d’audiovisuel et d’événements à Toronto, fondée en 2011 par le réalisateur primé Elvis Tanwie."
   },
   "sections": [
     {
@@ -13,26 +13,58 @@
     {
       "type": "quote",
       "paragraphs": [
-        "Na level Empire est une maison de production indépendante établie à Toronto depuis 2011. Nous faisons du cinéma et de la télévision, et nous offrons les services audiovisuels dont les gens et les organismes ont besoin au quotidien : un son clair, une bonne lumière, un enregistrement fiable, une diffusion en direct qui tient et un événement bien mené.",
+        "Na Level Empire Media est une maison de production de films, de télévision, d’audiovisuel et d’événements établie à Toronto. Elle a été fondée au Cameroun en 2011. Nous faisons du cinéma et de la télévision, et nous offrons ce dont les gens et les organismes ont besoin au quotidien : un son clair, une bonne lumière, un enregistrement fiable, une diffusion en direct qui tient et un événement bien mené.",
         "Chaque production est aussi un lieu de formation. Nous intégrons à nos équipes des jeunes et des adultes qui font face à des obstacles à l’emploi, nous les payons équitablement et nous leur apprenons le métier aux côtés de professionnels."
       ],
       "quote": "« Donner à chaque communauté de Toronto et du Canada accès à un son, une image et une production en direct professionnels, et former un nouveau talent à chaque projet. »",
       "source": "Notre mission"
     },
     {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Projets de film et de médias",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Épisodes de Bad Angel, à la télévision nationale",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "Prix internationaux",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Cinéastes accompagnés",
+          "kind": "result"
+        }
+      ]
+    },
+    {
       "type": "textImage",
-      "label": "Direction",
-      "title": "Elvis Tanwie, fondateur et président-directeur général",
+      "label": "Le fondateur",
+      "title": "On m’appelait « Script Boy »",
       "paragraphs": [
-        "Elvis Tanwie est cinéaste et éducateur, avec plus de vingt ans d’expérience et plus de cinquante projets. Il a réalisé la série télévisée Bad Angel 312 pendant cinq ans, détient la certification Project Management Professional (PMP) et enseigne le cinéma et les arts visuels à Toronto.",
-        "Il a fondé Na level Empire en 2011. Il fixe l’orientation de l’entreprise, approuve les projets et répond du résultat auprès des clients."
+        "« Sur mes premiers plateaux, c’est moi qui surveillais chaque détail, qui gardais chaque scène cohérente et qui veillais à ce que l’histoire se tienne d’un plan à l’autre. Vingt ans plus tard, je fais toujours tenir des histoires. »",
+        "Elvis Tanwie est un réalisateur primé, un gestionnaire de projet certifié (PMP) et un enseignant. Il a fondé Na Level Empire au Cameroun en 2011 et la dirige aujourd’hui à partir de Toronto."
       ],
       "image": {
         "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
         "alt": "Caméraman filmant avec une caméra de cinéma"
       },
       "imageSide": "left",
-      "background": "light"
+      "background": "light",
+      "button": {
+        "label": "Lire son histoire",
+        "link": "/founder"
+      }
     },
     {
       "type": "cardGrid",
@@ -64,8 +96,8 @@
     {
       "type": "callToAction",
       "style": "gold",
-      "title": "Dites-nous ce dont vous avez besoin",
-      "text": "Chaque soumission est écrite et expliquée en langage clair avant de commencer.",
+      "title": "Vous avez une histoire à raconter? Racontons-la bien, ensemble",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
       "buttons": [
         {
           "label": "Demander une soumission",

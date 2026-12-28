@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Services | Na level Empire",
-    "description": "Son et éclairage de scène, diffusion en direct, captation d’événements, vidéos, gestion complète d’événements et location d’équipement, à Toronto et au Canada."
+    "title": "Services | Na Level Empire Media",
+    "description": "Mariages, congrès, galas et festivals : son, éclairage, diffusion en direct, captation, montage, gestion d’événements et location d’équipement à Toronto."
   },
   "sections": [
     {
@@ -10,6 +10,107 @@
       "title": "NOS",
       "titleAccent": "SERVICES",
       "text": "Bien des clients n’ont pas besoin d’un studio de cinéma. Ils ont besoin que le discours soit entendu, que la cérémonie soit enregistrée et que la diffusion tienne. Nous traitons ce travail avec le même soin que nos films."
+    },
+    {
+      "type": "coverage",
+      "label": "Couverture d’événements",
+      "title": "Que préparez-vous?",
+      "text": "À l’intérieur ou à l’extérieur, petit ou grand. Choisissez votre occasion, ajustez vos besoins, et le formulaire de soumission s’ouvre déjà rempli.",
+      "occasions": [
+        {
+          "name": "Mariages",
+          "image": {
+            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
+            "alt": "Mariés souriants pendant leur cérémonie"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Montage et postproduction",
+            "Son et éclairage de scène",
+            "Diffusion en direct"
+          ]
+        },
+        {
+          "name": "Anniversaires",
+          "image": {
+            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "alt": "Femme qui rit avec un gâteau d’anniversaire et des bougies"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Son et éclairage de scène",
+            "Montage et postproduction",
+            "Gestion complète d’événement"
+          ]
+        },
+        {
+          "name": "Congrès et sommets",
+          "image": {
+            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
+            "alt": "Femme parlant au micro lors d’un congrès"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Diffusion en direct",
+            "Captation et enregistrement",
+            "Gestion complète d’événement"
+          ]
+        },
+        {
+          "name": "Colloques et ateliers",
+          "image": {
+            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+            "alt": "Caméra filmant des conférenciers"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Diffusion en direct",
+            "Captation et enregistrement",
+            "Montage et postproduction"
+          ]
+        },
+        {
+          "name": "Galas et remises de prix",
+          "image": {
+            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
+            "alt": "Salle de gala, tables aux chandelles et lumières de scène"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Gestion complète d’événement",
+            "Captation et enregistrement",
+            "Diffusion en direct"
+          ]
+        },
+        {
+          "name": "Festivals et événements culturels",
+          "image": {
+            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+            "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Documentaire"
+          ]
+        },
+        {
+          "name": "Programmes communautaires",
+          "image": {
+            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
+            "alt": "Danseurs lors d’une fête communautaire en plein air"
+          },
+          "services": [
+            "Son et éclairage de scène",
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Gestion complète d’événement"
+          ]
+        }
+      ],
+      "servicesLabel": "Ce dont vous pourriez avoir besoin",
+      "buttonLabel": "Demander une soumission"
     },
     {
       "type": "cardGrid",
@@ -79,34 +180,16 @@
       ]
     },
     {
-      "type": "textImage",
-      "label": "Cinéma et télévision",
-      "title": "Des histoires racontées de l’intérieur",
-      "paragraphs": [
-        "Nous faisons du cinéma et de la télévision. Nous produisons des films et des séries où les communautés, dont les diasporas africaine et caribéenne, décident de la façon dont elles sont montrées.",
-        "Notre fondateur, Elvis Tanwie, a réalisé la série télévisée Bad Angel 312 pendant cinq ans et a mené plus de cinquante projets."
-      ],
+      "type": "gradeSlider",
+      "label": "Montage et couleur",
+      "title": "Voyez ce que change la finition",
+      "text": "Faites glisser la poignée. À gauche, l’image neutre que la caméra enregistre. À droite, la même image après l’étalonnage des couleurs.",
       "image": {
-        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
-        "alt": "Chaise de réalisateur sur un plateau rouge"
+        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
+        "alt": "Caméraman avec un casque vérifiant son plan"
       },
-      "imageSide": "left",
-      "background": "dark"
-    },
-    {
-      "type": "textImage",
-      "label": "Où nous travaillons",
-      "title": "Établis à Toronto, actifs partout au Canada",
-      "paragraphs": [
-        "À Toronto, nous planifions, formons l’équipe et livrons les projets nous-mêmes.",
-        "Ailleurs au Canada, nous planifions et montons à partir de Toronto et travaillons avec des équipes locales sur place lorsque c’est possible. Cela réduit les frais de déplacement et donne du travail à la communauté d’accueil."
-      ],
-      "image": {
-        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-        "alt": "Silhouette de Toronto et la tour CN la nuit"
-      },
-      "imageSide": "right",
-      "background": "light"
+      "rawLabel": "Sortie de caméra",
+      "gradedLabel": "Finie"
     },
     {
       "type": "cardGrid",
@@ -141,10 +224,44 @@
       ]
     },
     {
+      "type": "textImage",
+      "label": "Cinéma et télévision",
+      "title": "Des histoires racontées de l’intérieur",
+      "paragraphs": [
+        "Nous faisons du cinéma et de la télévision. Nous produisons des films et des séries où les communautés, dont les diasporas africaine et caribéenne, décident de la façon dont elles sont montrées.",
+        "Notre fondateur, Elvis Tanwie, a réalisé Bad Angel, une série télévisée de 312 épisodes, pendant cinq ans et a mené plus de cinquante projets."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
+        "alt": "Chaise de réalisateur sur un plateau rouge"
+      },
+      "imageSide": "left",
+      "background": "dark",
+      "button": {
+        "label": "Films et prix",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "textImage",
+      "label": "Où nous travaillons",
+      "title": "Établis à Toronto, actifs partout au Canada",
+      "paragraphs": [
+        "À Toronto, nous planifions, formons l’équipe et livrons les projets nous-mêmes.",
+        "Ailleurs au Canada, nous planifions et montons à partir de Toronto et travaillons avec des équipes locales sur place lorsque c’est possible. Cela réduit les frais de déplacement et donne du travail à la communauté d’accueil."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
+        "alt": "Silhouette de Toronto et la tour CN la nuit"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
       "type": "callToAction",
       "style": "gold",
-      "title": "Dites-nous ce dont vous avez besoin",
-      "text": "Chaque soumission est écrite et expliquée en langage clair avant de commencer.",
+      "title": "Vous avez une histoire à raconter? Racontons-la bien, ensemble",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
       "buttons": [
         {
           "label": "Demander une soumission",

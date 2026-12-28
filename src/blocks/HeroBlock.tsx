@@ -1,129 +1,141 @@
+import { useEffect, useRef, useState } from 'react';
 import type { SectionOf } from '@/content';
 import CmsImage from '@/components/ui/CmsImage';
 import LocalizedLink from '@/components/ui/LocalizedLink';
+import Waveform from '@/components/ui/Waveform';
 
-const BUTTON_STYLES = [
-  'bg-gold text-charcoal hover:bg-cream hover:text-charcoal shadow-[0_4px_24px_rgba(200,146,42,0.35)]',
-  'bg-transparent text-cream border border-gold/40 hover:border-gold hover:text-gold',
-];
+/** The camera's recording mark, the same in every language. */
+const REC = 'REC';
+const SHOT_MS = 5200;
+const pad = (n: number) => String(n).padStart(2, '0');
 
-export default function HeroBlock({ block }: { block: SectionOf<'hero'> }) {
-  // The reel scrolls through the images twice so the loop is seamless.
-  const reel = [...block.reel, ...block.reel];
+/** Running timecode, hours:minutes:seconds:frames at 24 frames a second, written straight to the page (no re-render). */
+function Timecode() {
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const start = performance.now();
+    const id = setInterval(() => {
+      const f = Math.floor(((performance.now() - start) / 1000) * 24);
+      if (ref.current) ref.current.textContent = `${pad(Math.floor(f / 86400))}:${pad(Math.floor(f / 1440) % 60)}:${pad(Math.floor(f / 24) % 60)}:${pad(f % 24)}`;
+    }, 1000 / 12);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <span ref={ref} className="tabular-nums">
+      00:00:00:00
+    </span>
+  );
+}
+
+/** The studio monitor: the photos cut from one to the next like a live camera feed. */
+function Monitor({ reel }: { reel: SectionOf<'hero'>['reel'] }) {
+  const [shot, setShot] = useState(0);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const id = setTimeout(() => setShot((s) => (s + 1) % reel.length), SHOT_MS);
+    return () => clearTimeout(id);
+  }, [shot, paused, reel.length]);
 
   return (
-    <section
-      className="min-h-[calc(100vh-76px)] grid grid-cols-1 lg:grid-cols-2 relative overflow-hidden"
-      style={{ background: 'linear-gradient(135deg, #2C2C2E 0%, #1e1e20 60%, #252527 100%)' }}
-    >
-      {/* Subtle grid bg */}
-      <div
-        className="absolute inset-0 opacity-[0.04] pointer-events-none"
-        style={{
-          backgroundImage:
-            'linear-gradient(rgba(200,146,42,0.6) 1px, transparent 1px), linear-gradient(90deg, rgba(200,146,42,0.6) 1px, transparent 1px)',
-          backgroundSize: '56px 56px',
-        }}
-      />
-
-      {/* Gold glow top-left */}
-      <div
-        className="absolute top-0 left-0 w-[500px] h-[500px] pointer-events-none"
-        style={{ background: 'radial-gradient(circle at 0% 0%, rgba(200,146,42,0.08) 0%, transparent 70%)' }}
-      />
-
-      {/* Left */}
-      <div className="flex flex-col justify-center px-8 md:px-16 lg:px-20 py-20 relative z-10 animate-fadeUp">
-        <div className="flex items-center gap-3 mb-7 text-gold text-[11px] font-bold tracking-[4px] uppercase font-heading">
-          <span className="w-8 h-px bg-gold" />
-          {block.eyebrow}
+    <div className="relative" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+      <div className="focus-lock focus-on relative overflow-hidden rounded-[22px] bg-bark shadow-[0_40px_80px_-36px_rgba(90,56,22,0.75)] ring-[10px] ring-white/70">
+        <div className="relative aspect-[4/5] sm:aspect-[16/11] lg:aspect-[10/11] xl:aspect-[1/1]">
+          {reel.map((image, i) => (
+            <div key={image.url} aria-hidden={i !== shot} className="absolute inset-0 transition-opacity duration-[900ms]" style={{ opacity: i === shot ? 1 : 0 }}>
+              <CmsImage
+                image={image}
+                width={900}
+                height={900}
+                sizes="(min-width: 1024px) 46vw, 100vw"
+                widths={[640, 960, 1400]}
+                priority={i === 0}
+                className="h-full w-full object-cover"
+                style={i === shot ? { animation: `kenburns ${SHOT_MS + 1500}ms linear both` } : undefined}
+              />
+            </div>
+          ))}
+          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-ink/45 via-transparent to-ink/50" />
         </div>
-
-        <h1
-          className="leading-[0.92] mb-8 font-display text-cream"
-          style={{ fontSize: 'clamp(72px, 7vw, 112px)', letterSpacing: '1px' }}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-10 top-10 z-[4] flex items-center justify-between text-[12px] font-semibold tracking-[0.12em] text-cream font-heading"
         >
-          {block.headlineLines.map((line, i) => (
-            <span key={i}>
-              {line}
-              <br />
-            </span>
-          ))}
-          <em className="not-italic text-gold" style={{ textShadow: '0 0 40px rgba(200,146,42,0.4)' }}>
-            {block.headlineAccent}
-          </em>
-        </h1>
-
-        <p className="text-cream/60 text-[17px] leading-[1.7] max-w-[440px] mb-12 font-light">{block.intro}</p>
-
-        <div className="flex gap-4 flex-wrap">
-          {block.buttons.map((b, i) => (
-            <LocalizedLink
-              key={b.link + i}
-              to={b.link}
-              className={`text-[12px] font-bold tracking-[2px] uppercase px-8 py-4 no-underline transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap font-heading ${BUTTON_STYLES[i % 2]}`}
+          <span className="flex items-center gap-2">
+            <i className="rec-dot" /> {REC}
+          </span>
+          <Timecode />
+        </div>
+        {/* The shot list: progress bars, one per photo */}
+        <div className="absolute inset-x-10 bottom-10 z-[4] flex gap-2">
+          {reel.map((image, i) => (
+            <button
+              key={image.url}
+              type="button"
+              onClick={() => setShot(i)}
+              aria-label={`${i + 1} / ${reel.length}`}
+              aria-pressed={i === shot}
+              className="group/b h-6 flex-1 cursor-pointer"
             >
-              {b.label}
-            </LocalizedLink>
+              <span className="block h-[3px] overflow-hidden rounded-full bg-cream/35">
+                <span className="block h-full origin-left bg-gold-light transition-transform duration-500" style={{ transform: `scaleX(${i <= shot ? 1 : 0})` }} />
+              </span>
+            </button>
           ))}
         </div>
+      </div>
+    </div>
+  );
+}
 
-        {block.stats.length > 0 && (
-          <div className="flex gap-10 mt-16 pt-10 border-t border-gold/15 flex-wrap">
-            {block.stats.map((s) => (
-              <div key={s.label}>
-                <div className="leading-none font-display text-cream" style={{ fontSize: '40px' }}>
+export default function HeroBlock({ block }: { block: SectionOf<'hero'> }) {
+  return (
+    <section className="relative isolate overflow-hidden pt-8 md:pt-12">
+      <div aria-hidden="true" className="leak absolute inset-0 -z-10" />
+      <div className="wrap grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
+        <div style={{ animation: 'fadeUp 0.8s ease both' }}>
+          <p className="mb-6 text-[13px] font-bold uppercase tracking-[0.2em] text-gold-ink font-heading">{block.eyebrow}</p>
+          <h1 className="h-xl">
+            {block.headlineLines.map((line) => (
+              <span key={line} className="block">
+                {line}{' '}
+              </span>
+            ))}
+            <em className="metal-text block not-italic">{block.headlineAccent}</em>
+          </h1>
+          <p className="mt-7 max-w-[34rem] text-[1.12rem] leading-[1.7] text-ink/75">{block.intro}</p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            {block.buttons.map((b, i) => (
+              <LocalizedLink key={b.link + i} to={b.link} className={i === 0 ? 'btn-gold' : 'btn-line'}>
+                {b.label}
+              </LocalizedLink>
+            ))}
+          </div>
+        </div>
+        <div style={{ animation: 'fadeUp 0.9s 0.12s ease both' }}>
+          <Monitor reel={block.reel} />
+        </div>
+      </div>
+      <Waveform className="mt-10 h-24 md:h-32" />
+      {block.stats.length > 0 && (
+        <div className="border-y border-linen bg-white/60">
+          <dl className="wrap grid grid-cols-2 lg:grid-cols-4">
+            {block.stats.map((s, i) => (
+              <div
+                key={s.label}
+                className={`flex flex-col-reverse justify-end gap-1 py-8 pr-4 ${i % 2 ? 'border-l border-linen pl-6' : ''} lg:border-l lg:pl-8 lg:first:border-l-0 lg:first:pl-0 lg:border-linen`}
+              >
+                <dt className="text-[0.95rem] text-ink/70">{s.label}</dt>
+                <dd className="m-0 font-display text-[3.6rem] leading-none text-ink">
                   {s.value}
                   {s.suffix && <span className="text-gold">{s.suffix}</span>}
-                </div>
-                <div className="text-cream/55 text-[11px] uppercase tracking-[2px] mt-1 font-heading">{s.label}</div>
+                </dd>
               </div>
             ))}
-          </div>
-        )}
-      </div>
-
-      {/* Right — reel */}
-      <div className="hidden lg:flex relative items-center justify-center overflow-hidden bg-night">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="flex flex-col gap-0" style={{ animation: 'reelScroll 18s linear infinite' }}>
-            {reel.map((image, i) => (
-              <div key={i} style={{ width: '100%', aspectRatio: '16/9', overflow: 'hidden' }} aria-hidden={i >= block.reel.length}>
-                <CmsImage
-                  image={i >= block.reel.length ? { ...image, alt: '' } : image}
-                  width={640}
-                  height={360}
-                  sizes="50vw"
-                  widths={[640, 960, 1280]}
-                  priority={i === 0}
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
-                />
-              </div>
-            ))}
-          </div>
+          </dl>
         </div>
-        {/* Gradient overlay */}
-        <div className="absolute inset-0 z-10" style={{ background: 'linear-gradient(to right, #2C2C2E 0%, transparent 30%)' }} />
-        {/* Gold bar */}
-        <div className="absolute left-0 top-0 bottom-0 w-1 z-20" style={{ background: 'linear-gradient(180deg, transparent, #C8922A, transparent)' }} />
-        {/* Gold shimmer overlay */}
-        <div
-          className="absolute inset-0 z-10 pointer-events-none"
-          style={{ background: 'linear-gradient(180deg, rgba(200,146,42,0.04) 0%, transparent 50%, rgba(200,146,42,0.04) 100%)' }}
-        />
-      </div>
-
-      <style>{`
-        @keyframes reelScroll {
-          0% { transform: translateY(0); }
-          100% { transform: translateY(-50%); }
-        }
-        @keyframes fadeUp {
-          from { opacity: 0; transform: translateY(24px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fadeUp { animation: fadeUp 0.7s ease both; }
-      `}</style>
+      )}
     </section>
   );
 }

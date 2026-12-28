@@ -32,7 +32,9 @@ export function switchLocalePath(pathname: string, from: Locale, to: Locale): st
 /** Formats an ISO date (2026-04-15) as "April 2026" / "avril 2026". */
 export function formatMonthYear(isoDate: string, locale: Locale): string {
   const [y, m] = isoDate.split('-').map(Number);
-  return new Intl.DateTimeFormat(`${locale}-CA`, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
-    new Date(Date.UTC(y, m - 1, 1)),
-  );
+  return new Intl.DateTimeFormat(`${locale}-CA`, {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(Date.UTC(y, m - 1, 1)));
 }

@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "title": "Elvis Tanwie, Founder & CEO | Na Level Empire",
+    "description": "From “Script Boy” to award-winning director: the story of Elvis Tanwie, founder and CEO of Na Level Empire Media in Toronto."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Founder and Chief Executive Officer",
+      "title": "ELVIS",
+      "titleAccent": "TANWIE",
+      "text": "Award-winning director, certified project manager and teacher."
+    },
+    {
+      "type": "statsBand",
+      "style": "band",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Film and media projects",
+          "kind": "result"
+        },
+        {
+          "value": "312",
+          "label": "Episodes of Bad Angel, on national television",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "International awards",
+          "kind": "result"
+        },
+        {
+          "value": "160",
+          "suffix": "+",
+          "label": "Filmmakers mentored",
+          "kind": "result"
+        }
+      ]
+    },
+    {
+      "type": "richText",
+      "label": "In His Own Words",
+      "width": "narrow",
+      "paragraphs": [
+        "On my first film sets, they called me “Script Boy.” I was the one who watched every detail, kept every scene consistent and made sure the story held together from one shot to the next.",
+        "Two decades later, I am still holding stories together, now as the head of my own company."
+      ]
+    },
+    {
+      "type": "textImage",
+      "title": "Two decades behind the camera",
+      "paragraphs": [
+        "My roots are in Nkwen, in the Grassfields of Cameroon’s Northwest Region. I entered the film industry as a production assistant, moved into script supervision, and earned an ACE Award for my continuity work in 2008. Along the way I trained in screenwriting, cinematography, lighting, sound and production design, learning a film set one department at a time.",
+        "That grounding carried me into the director’s chair. Over five years, I directed Bad Angel, a 312-episode drama broadcast on Cameroon’s national television network, CRTV. It meant sustaining one story, across hundreds of episodes, without losing the audience or the crew."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
+        "alt": "Director in his chair on a red-lit film set"
+      },
+      "imageSide": "right",
+      "background": "dark",
+      "button": {
+        "label": "Films and Awards",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "textImage",
+      "title": "From director to founder",
+      "paragraphs": [
+        "I founded Na Level Empire in Cameroon in 2011, while completing an advanced diploma in project planning and management. I was learning to run projects while building a company to run them.",
+        "Besides directing, I had managed awards ceremonies and live events, and I went on to direct the Miss West Africa Cameroon competition in 2012. I also organized filmmaking workshops for emerging artists.",
+        "When you bring us a film, a television project or a live event, you work with someone who has done the jobs he now oversees."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/33419097/pexels-photo-33419097.jpeg",
+        "alt": "Camera operator filming an outdoor event at dusk"
+      },
+      "imageSide": "left",
+      "background": "light"
+    },
+    {
+      "type": "richText",
+      "label": "Still Learning, and Teaching",
+      "width": "narrow",
+      "paragraphs": [
+        "I hold the Project Management Professional (PMP) certification, which brings recognized standards for planning, budgeting and risk to every production.",
+        "I am also completing a Bachelor of Creative Arts at Yorkville University, and at Town Centre Private School I teach Grade 12 film studies, visual arts and communications technology. The classroom keeps me close to the next generation of storytellers."
+      ]
+    },
+    {
+      "type": "quote",
+      "paragraphs": [
+        "I am an immigrant too. When you leave home, you pack your clothes and your certificates. No one tells you what to do with everything that will not fit in a suitcase: your mother tongue, your father’s compound, the people who knew your name before you ever had to spell it.",
+        "Many of us carry this quietly. We work, we smile, we are grateful, and we truly are. But gratitude and grief can live in one chest."
+      ],
+      "quote": "“The craft of a director, the discipline of a project manager and the patience of a teacher.”",
+      "source": "Elvis Tanwie"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "If you have a story to tell, we can help you tell it well",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

@@ -1,74 +1,175 @@
 {
   "seo": {
-    "title": "Na level Empire | Film, audiovisual & event production, Toronto",
-    "description": "Toronto production company since 2011: sound, lighting, filming, live streaming, events, films and TV, with a paid trainee on every crew."
+    "title": "Na Level Empire Media | Film, AV & event production, Toronto",
+    "description": "Toronto film, television, audiovisual and event production: filming, sound, lighting, live streaming, weddings, conferences and galas. Award-winning director."
   },
   "sections": [
     {
       "type": "hero",
-      "eyebrow": "Film · Audiovisual · Events — Toronto, since 2011",
+      "eyebrow": "Film, audiovisual and event production in Toronto",
       "headlineLines": [
-        "A NEW",
-        "STORYTELLER",
-        "ON EVERY"
+        "WE HOLD",
+        "YOUR STORY"
       ],
-      "headlineAccent": "JOB",
-      "intro": "Clear sound, good light, a reliable recording, a live stream that works and a well-run event, plus films and television. On every crew, a paid trainee learns the trade.",
+      "headlineAccent": "TOGETHER",
+      "intro": "Films and television. Weddings, conferences and galas. Clear sound, good light, a stream that stays online. An award-winning director’s team, and a paid trainee on every crew.",
       "buttons": [
-        {
-          "label": "Our Services",
-          "link": "/services"
-        },
         {
           "label": "Get a Quote",
           "link": "/contact"
+        },
+        {
+          "label": "See the Films",
+          "link": "/work"
         }
       ],
       "stats": [
         {
-          "value": "2011",
-          "label": "Founded in Toronto",
-          "kind": "result"
-        },
-        {
           "value": "50",
           "suffix": "+",
-          "label": "Projects led by our founder",
+          "label": "Film and media projects",
           "kind": "result"
         },
         {
-          "value": "20",
+          "value": "312",
+          "label": "Episodes of Bad Angel, on national television",
+          "kind": "result"
+        },
+        {
+          "value": "13",
+          "label": "International awards",
+          "kind": "result"
+        },
+        {
+          "value": "160",
           "suffix": "+",
-          "label": "Years of founder experience",
+          "label": "Filmmakers mentored",
           "kind": "result"
         }
       ],
       "reel": [
         {
-          "url": "https://images.pexels.com/photos/8089651/pexels-photo-8089651.jpeg",
-          "alt": "Film crew recording a scene on set"
+          "url": "https://images.pexels.com/photos/2461691/pexels-photo-2461691.jpeg",
+          "alt": "Videographer filming with a camera on a stabilizer"
         },
         {
-          "url": "https://images.pexels.com/photos/39332198/pexels-photo-39332198.jpeg",
-          "alt": "Lit audio mixing console at a live event"
+          "url": "https://images.pexels.com/photos/33250988/pexels-photo-33250988.jpeg",
+          "alt": "Couple’s first dance among sparklers and guests"
         },
         {
-          "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-          "alt": "Toronto skyline and CN Tower at night"
+          "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+          "alt": "Camera filming speakers at a conference"
         },
         {
-          "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
-          "alt": "Camera operator filming with a cinema camera"
+          "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+          "alt": "Woman dancing in traditional dress at a cultural festival"
         },
         {
-          "url": "https://images.pexels.com/photos/37975405/pexels-photo-37975405.jpeg",
-          "alt": "Event stage with dramatic lighting"
-        },
-        {
-          "url": "https://images.pexels.com/photos/9433169/pexels-photo-9433169.jpeg",
-          "alt": "Creative team working together"
+          "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
+          "alt": "Director in his chair on a red-lit film set"
         }
       ]
+    },
+    {
+      "type": "coverage",
+      "label": "Event Coverage",
+      "title": "What are you planning?",
+      "text": "Indoors or outdoors, large or small. Pick your occasion, adjust what you need, and the quote form opens with everything filled in.",
+      "occasions": [
+        {
+          "name": "Weddings",
+          "image": {
+            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
+            "alt": "Smiling bride and groom during their wedding ceremony"
+          },
+          "services": [
+            "Event Filming & Recording",
+            "Editing & Post-Production",
+            "Sound & Stage Lighting",
+            "Live Streaming"
+          ]
+        },
+        {
+          "name": "Birthdays & Anniversaries",
+          "image": {
+            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "alt": "Woman laughing with a birthday cake and candles"
+          },
+          "services": [
+            "Event Filming & Recording",
+            "Sound & Stage Lighting",
+            "Editing & Post-Production",
+            "Full Event Management"
+          ]
+        },
+        {
+          "name": "Conferences & Summits",
+          "image": {
+            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
+            "alt": "Woman speaking into a microphone at a conference"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Live Streaming",
+            "Event Filming & Recording",
+            "Full Event Management"
+          ]
+        },
+        {
+          "name": "Symposiums & Workshops",
+          "image": {
+            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
+            "alt": "Camera filming speakers at a conference"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Live Streaming",
+            "Event Filming & Recording",
+            "Editing & Post-Production"
+          ]
+        },
+        {
+          "name": "Galas & Award Ceremonies",
+          "image": {
+            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
+            "alt": "Gala hall with candlelit tables and stage lights"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Full Event Management",
+            "Event Filming & Recording",
+            "Live Streaming"
+          ]
+        },
+        {
+          "name": "Festivals & Cultural Events",
+          "image": {
+            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
+            "alt": "Woman dancing in traditional dress at a cultural festival"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Event Filming & Recording",
+            "Live Streaming",
+            "Documentary"
+          ]
+        },
+        {
+          "name": "Community Programs",
+          "image": {
+            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
+            "alt": "Dancers at an outdoor community celebration"
+          },
+          "services": [
+            "Sound & Stage Lighting",
+            "Event Filming & Recording",
+            "Live Streaming",
+            "Full Event Management"
+          ]
+        }
+      ],
+      "servicesLabel": "What you may need",
+      "buttonLabel": "Get a Quote for This"
     },
     {
       "type": "cardGrid",
@@ -138,6 +239,38 @@
       ]
     },
     {
+      "type": "filmography",
+      "label": "Films and Television",
+      "title": "Two decades behind the camera",
+      "text": "From a 312-episode national television drama to a new feature film about starting again in Toronto.",
+      "works": [
+        {
+          "title": "Bad Angel",
+          "genre": "TV drama, 312 episodes",
+          "role": "Directed by Elvis Tanwie",
+          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Feature film",
+          "year": "2010",
+          "role": "Written, directed and produced by Elvis Tanwie"
+        },
+        {
+          "title": "Between the Mortar and the Camera",
+          "genre": "Documentary, in progress",
+          "role": "A film by Elvis Tanwie",
+          "note": "The traditional Grassfields dish Achu, and the women who carry its knowledge from one generation to the next."
+        },
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Feature film, in development",
+          "role": "A film by Elvis Tanwie",
+          "note": "Nanje, a former teacher from Cameroon, comes to Toronto as a refugee. As he rebuilds his life, his own heart begins to fail him."
+        }
+      ]
+    },
+    {
       "type": "textImage",
       "label": "The Idea That Sets Us Apart",
       "title": "Every job leaves something with three people",
@@ -159,37 +292,41 @@
       }
     },
     {
-      "type": "cardGrid",
-      "style": "values",
-      "label": "Our Goals",
-      "cards": [
-        {
-          "title": "Make the Basics Accessible",
-          "text": "Simple, clearly priced sound, video, lighting and live-stream packages for small organizations and families."
-        },
-        {
-          "title": "A Learner on Every Crew",
-          "text": "At least one paid trainee with a real role on each production, with a named mentor."
-        },
-        {
-          "title": "Protect Community Memory",
-          "text": "Every project delivered as an organized, labelled record that the client owns and can use."
-        },
-        {
-          "title": "Tell Stories From the Inside",
-          "text": "Films and series in which communities, including the African and Caribbean diaspora, shape how they are shown."
-        },
-        {
-          "title": "Grow From Toronto to Canada",
-          "text": "A strong base in Toronto, then Ontario, then work with local crews in other provinces."
-        }
-      ]
+      "type": "textImage",
+      "label": "Meet the Founder",
+      "title": "They called me “Script Boy”",
+      "paragraphs": [
+        "“On my first film sets, I was the one who watched every detail, kept every scene consistent and made sure the story held together from one shot to the next. Two decades later, I am still holding stories together.”",
+        "Elvis Tanwie is an award-winning director, a certified project manager (PMP) and a teacher. He founded Na Level Empire in Cameroon in 2011 and leads it today from Toronto."
+      ],
+      "image": {
+        "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
+        "alt": "Camera operator filming with a cinema camera"
+      },
+      "imageSide": "left",
+      "background": "light",
+      "button": {
+        "label": "Read His Story",
+        "link": "/founder"
+      }
+    },
+    {
+      "type": "gradeSlider",
+      "label": "Editing and Colour",
+      "title": "See what finishing does",
+      "text": "Drag the handle. On the left, the flat picture a camera records. On the right, the same picture after colour grading.",
+      "image": {
+        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
+        "alt": "Camera operator with headphones checking his shot"
+      },
+      "rawLabel": "From the camera",
+      "gradedLabel": "Finished"
     },
     {
       "type": "callToAction",
       "style": "gold",
-      "title": "Tell us what you need",
-      "text": "Every quote is written and explained in plain language before we start.",
+      "title": "If you have a story to tell, we can help you tell it well",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
       "buttons": [
         {
           "label": "Get a Quote",

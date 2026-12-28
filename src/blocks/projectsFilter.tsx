@@ -19,7 +19,7 @@ export function ProjectsFilterBar() {
           onClick={() => ctx.setActive(f)}
           aria-pressed={ctx.active === f}
           className={`text-[11px] font-bold tracking-[2px] uppercase px-5 py-2.5 border-none cursor-pointer transition-all duration-200 whitespace-nowrap font-heading ${
-            ctx.active === f ? 'bg-gold text-charcoal' : 'bg-cream/[0.08] text-cream/60 hover:bg-gold/20 hover:text-gold'
+            ctx.active === f ? 'bg-gold text-ink' : 'bg-white/[0.08] text-ink/75 hover:bg-gold/20 hover:text-gold-ink'
           }`}
         >
           {ctx.labels[f]}

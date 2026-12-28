@@ -22,7 +22,10 @@ test('config.yml parses to exactly the schema-derived config', () => {
 
 test('every fixed page is editable and every section type is offered', () => {
   const pages = parsed.collections.find((c: any) => c.name === 'pages');
-  assert.deepEqual(pages.files.map((f: any) => f.name), [...PAGE_IDS]);
+  assert.deepEqual(
+    pages.files.map((f: any) => f.name),
+    [...PAGE_IDS],
+  );
   const sections = pages.files[0].fields.find((f: any) => f.name === 'sections');
   assert.deepEqual(sections.types.map((t: any) => t.name).sort(), Object.keys(BLOCK_LABELS).sort());
 });
