@@ -245,3 +245,6 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - `src/lib/guide.ts` matches a question to a topic (accents, plurals and typing mistakes allowed), then to the text of the pages. When nothing fits it says so and offers to send the question. It is not an AI service: no cost, no outside company reads the chat, no invented answer. `scripts/guide.test.ts` holds about 110 real questions; add a line there for each question it got wrong.
 - Requests are sent with the same Web3Forms key as the contact form. Subjects: `[PRODUCTION] Quote request…`, `[GENERAL] Question…`, `[REQUEST] Service we do not list yet…`, `[CALLBACK] Please call back…`. Each email carries the questions the visitor asked in the guide.
 - The conversation stays in the visitor's browser tab (`sessionStorage`) until a request is sent.
+
+## Google Search Console (29 Dec 2026)
+- `public/googlecb556f8ffeaf5349.html` proves to Google that Jacques owns nalevelempire.ca. Never remove it, nor its line in `public/_redirects`.

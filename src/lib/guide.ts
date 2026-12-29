@@ -146,14 +146,16 @@ export type Reply =
   | { kind: 'choose'; topics: Topic[] }
   | { kind: 'pages'; pages: PageText[] }
   /** The visitor left an email address or a number: offer to send it. */
-  | { kind: 'leave' }
+  | { kind: 'leave'; phone: string; email: string }
   | { kind: 'unknown' };
 
 export const EMAIL = /[^\s@<>()]+@[^\s@<>()]+\.[a-z]{2,}/i;
-const PHONE = /(?:\+?\d[\s().-]*){10,}/;
+export const PHONE = /\+?(?:\d[\s().-]*){10,15}/;
 
 export function reply(message: string, guide: Guide, pages: PageText[]): Reply {
-  if (EMAIL.test(message) || PHONE.test(message)) return { kind: 'leave' };
+  const email = message.match(EMAIL)?.[0] ?? '';
+  const phone = message.match(PHONE)?.[0].trim() ?? '';
+  if (email || phone) return { kind: 'leave', phone, email };
   const hits = matchTopics(message, guide);
   const top = hits[0];
   if (top) {

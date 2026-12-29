@@ -1026,6 +1026,35 @@
       "first": true
     },
     {
+      "id": "abroad",
+      "question": "Travaillez-vous hors du Canada?",
+      "keywords": [
+        "etats unis",
+        "aux usa",
+        "usa",
+        "amerique",
+        "new york",
+        "international",
+        "a l etranger",
+        "hors du canada",
+        "autre pays",
+        "afrique",
+        "cameroun",
+        "nigeria",
+        "ghana",
+        "europe",
+        "france"
+      ],
+      "answer": "Ce site parle de projets partout au Canada. Pour un autre pays, donnez-moi le lieu et la date et je demande à l’équipe : elle décide projet par projet.",
+      "links": [],
+      "related": [
+        "travel",
+        "person"
+      ],
+      "opens": "quote",
+      "first": true
+    },
+    {
       "id": "contact",
       "question": "Comment vous joindre?",
       "keywords": [

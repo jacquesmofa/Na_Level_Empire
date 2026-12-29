@@ -131,7 +131,7 @@ export default function GuidePanel({ settings, takeFocus, onClose }: { settings:
       };
     } else if (r.kind === 'choose') message = { ...base, text: g.unsureText, next: r.topics.map((t) => t.id) };
     else if (r.kind === 'pages') message = { ...base, text: g.foundText, links: r.pages.map((p) => ({ label: p.title, link: p.link })), opens: 'question' };
-    else if (r.kind === 'leave') message = { ...base, text: g.leaveText, opens: 'question' };
+    else if (r.kind === 'leave') message = { ...base, text: g.leaveText, opens: r.phone && !r.email ? 'callback' : 'question' };
     else message = { ...base, text: g.notFoundText, opens: 'service' };
     setMessages([...said, message]);
     setThinking(false);
@@ -157,10 +157,13 @@ export default function GuidePanel({ settings, takeFocus, onClose }: { settings:
       const r = reply(s, g, []);
       return r.kind === 'answer' ? r.topics : [];
     });
+    // A number or an address typed in the chat goes in its own box; the message is what was asked before it.
+    const isContact = (s: string) => reply(s, g, []).kind === 'leave';
+    const subject = isContact(about) ? (said.filter((s) => !isContact(s)).pop() ?? '') : about;
     setDraft({
       locale: lang,
       kind,
-      message: kind === 'question' || kind === 'service' ? about : '',
+      message: kind === 'question' || kind === 'service' || kind === 'callback' ? subject : '',
       occasion: topics.flatMap((t) => t.occasion ?? []).pop() ?? '',
       services: [...new Set(topics.flatMap((t) => (t.service ? [t.service] : [])))],
       asked: said,

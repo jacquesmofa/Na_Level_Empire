@@ -37,6 +37,9 @@ const ASKED: Record<'en' | 'fr', [string, string][]> = {
     ['can I be an actor in your film', 'careers'],
     ['do you work on sundays', 'hours'],
     ['can you make a drone video of my house', 'other'],
+    ['do you cover eveents in the US ?', 'abroad'],
+    ['i want a coverage in the US', 'abroad'],
+    ['do you work in Cameroon', 'abroad'],
     ['prices', 'price'],
     ['whats your rate', 'price'],
     ['I need a quote for a birthday party', 'quote'],
@@ -98,6 +101,7 @@ const ASKED: Record<'en' | 'fr', [string, string][]> = {
     ['Combien ça coûte pour un mariage?', 'price'],
     ['Combien ça coûte pour un mariage?', 'weddings'],
     ['vos tarifs', 'price'],
+    ['travaillez-vous aux États-Unis', 'abroad'],
     ['c’est combien pour filmer un baptême de 60 personnes', 'price'],
     ['c’est combien pour filmer un baptême de 60 personnes', 'birthdays'],
     ['je veux faire un film sur mon village', 'filmproject'],
@@ -159,6 +163,8 @@ test('guide: finds a page when no topic fits', () => {
 
 test('guide: an email address or a phone number is offered to the team', () => {
   assert.equal(reply('write me at jane@example.ca', guides.en, PAGES).kind, 'leave');
+  const left = reply('64739038471', guides.en, PAGES);
+  assert.equal(left.kind === 'leave' && left.phone, '64739038471');
   assert.equal(reply('my number is 416 555 0100 0', guides.en, PAGES).kind, 'leave');
 });
 

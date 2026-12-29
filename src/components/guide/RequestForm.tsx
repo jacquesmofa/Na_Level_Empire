@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { getPage, type Guide, type Locale, type SectionOf, type SiteSettings } from '@/content';
 import Honeypot from '@/components/ui/Honeypot';
 import { isBot, submitForm } from '@/lib/forms';
-import { EMAIL } from '@/lib/guide';
+import { EMAIL, PHONE } from '@/lib/guide';
 import { fillSubject, SITE_CONFIG } from '@/site.config';
 import type { RequestKind } from './session';
 
@@ -43,6 +43,8 @@ export default function RequestForm({
   const services = (getPage(locale, 'contact').sections.find((s) => s.type === 'form') as SectionOf<'form'> | undefined)?.serviceOptions ?? [];
   const occasions = (getPage(locale, 'home').sections.find((s) => s.type === 'coverage') as SectionOf<'coverage'> | undefined)?.occasions ?? [];
   const givenEmail = draft.asked.flatMap((a) => a.match(EMAIL)?.[0] ?? []).pop() ?? '';
+
+  const givenPhone = draft.asked.flatMap((a) => a.match(PHONE)?.[0].trim() ?? []).pop() ?? '';
 
   const submit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -171,16 +173,16 @@ export default function RequestForm({
       {field('name', copy.name, { required: true, complete: 'name' })}
       {kind === 'callback' ? (
         <>
-          {field('phone', copy.phone, { required: true, type: 'tel', complete: 'tel' })}
+          {field('phone', copy.phone, { required: true, type: 'tel', complete: 'tel', value: givenPhone })}
           {field('best_time', copy.time, { placeholder: copy.timePlaceholder })}
         </>
       ) : (
         <>
           {field('email', copy.email, { required: true, type: 'email', complete: 'email', value: givenEmail })}
-          {field('phone', copy.phone, { type: 'tel', complete: 'tel' })}
+          {field('phone', copy.phone, { type: 'tel', complete: 'tel', value: givenPhone })}
         </>
       )}
-      {(kind === 'quote' || kind === 'callback') && field('message', copy.message, { rows: 3 })}
+      {(kind === 'quote' || kind === 'callback') && field('message', copy.message, { rows: 3, value: draft.message })}
       <p className="m-0 text-[0.95rem] leading-snug text-ink/80">{copy.note.replace('{email}', companyEmail)}</p>
       {status === 'error' && (
         <p role="alert" className="m-0 font-semibold text-[#A8281A]">

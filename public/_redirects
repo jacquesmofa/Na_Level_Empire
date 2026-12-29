@@ -5,3 +5,6 @@
 /fr/media     /fr           301
 /news         /             301
 /fr/news      /fr           301
+
+# Google Search Console ownership file: served at its exact address, without the usual .html redirect. Never remove.
+/googlecb556f8ffeaf5349.html /googlecb556f8ffeaf5349 200

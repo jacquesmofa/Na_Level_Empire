@@ -1069,6 +1069,37 @@
       "first": true
     },
     {
+      "id": "abroad",
+      "question": "Do you work outside Canada?",
+      "keywords": [
+        "the us",
+        "usa",
+        "united states",
+        "america",
+        "new york",
+        "international",
+        "abroad",
+        "overseas",
+        "outside canada",
+        "another country",
+        "africa",
+        "cameroon",
+        "nigeria",
+        "ghana",
+        "europe",
+        "uk",
+        "france"
+      ],
+      "answer": "This site lists work across Canada. For another country, tell me the place and the date and I will ask the team: they decide project by project.",
+      "links": [],
+      "related": [
+        "travel",
+        "person"
+      ],
+      "opens": "quote",
+      "first": true
+    },
+    {
       "id": "contact",
       "question": "How do I contact you?",
       "keywords": [
