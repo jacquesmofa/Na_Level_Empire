@@ -172,7 +172,7 @@
             {
               "title": "Location d’équipement",
               "image": {
-                "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+                "url": "/media/photos/stock-306088.webp",
                 "alt": "Console de mixage en studio"
               },
               "service": "Location d’équipement"
@@ -215,7 +215,7 @@
         {
           "name": "Anniversaires",
           "image": {
-            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "url": "/media/photos/stock-7867763.webp",
             "alt": "Femme qui rit avec un gâteau d’anniversaire et des bougies"
           },
           "services": [
@@ -327,7 +327,7 @@
           "title": "Joindre ceux qui ne peuvent pas venir",
           "text": "Diffusion en direct d’événements et de webinaires, avec un enregistrement par la suite. Clients types : Organismes de bienfaisance, associations, organismes publics.",
           "image": {
-            "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
+            "url": "/media/photos/stock-39579124.webp",
             "alt": "Mélangeur vidéo et écrans de diffusion en direct"
           },
           "link": "/contact"
@@ -387,7 +387,7 @@
           "title": "Le faire vous-même",
           "text": "Location d’équipement audio, vidéo et d’éclairage. Clients types : Producteurs indépendants, petits organismes.",
           "image": {
-            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "url": "/media/photos/stock-306088.webp",
             "alt": "Table de mixage dans un studio"
           },
           "link": "/contact"

@@ -12,12 +12,15 @@ import { fileURLToPath } from 'node:url';
 import { validateContent } from './validate-content.ts';
 
 const CONTENT = fileURLToPath(new URL('../src/content', import.meta.url));
+/** Sample stories, films and people for these tests only: the site has none of its own yet. */
+const SAMPLES = fileURLToPath(new URL('./test-content', import.meta.url));
 
 /** Copies the real content into a temp folder shaped like <root>/src/content, applies a change, validates. */
 function validateWith(change: (dir: string) => void): string[] {
   const root = mkdtempSync(join(tmpdir(), 'nlem-content-'));
   const dir = join(root, 'src', 'content');
   cpSync(CONTENT, dir, { recursive: true });
+  cpSync(SAMPLES, dir, { recursive: true });
   try {
     change(dir);
     return validateContent(dir);

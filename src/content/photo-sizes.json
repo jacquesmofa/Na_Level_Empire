@@ -1,314 +1,326 @@
 {
-"/images/photos/african-cup/flags.webp": [
-1800,
-1107
-],
-"/images/photos/african-cup/player.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/cameroon-lineup.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/congo-lineup.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/somalia-team.webp": [
-1800,
-1086
-],
-"/images/photos/african-cup/captains.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/linesman.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/goalkeeper.webp": [
-1800,
-1243
-],
-"/images/photos/african-cup/supporters.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/stands.webp": [
-1800,
-1068
-],
-"/images/photos/african-cup/coin-toss.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/cameroon-team.webp": [
-1800,
-1024
-],
-"/images/photos/african-cup/warm-up.webp": [
-1800,
-1014
-],
-"/images/photos/african-cup/squad.webp": [
-1800,
-1014
-],
-"/images/photos/caribana/troupe.webp": [
-1800,
-1084
-],
-"/images/photos/caribana/float.webp": [
-1800,
-1210
-],
-"/images/photos/caribana/purple-band.webp": [
-1800,
-1269
-],
-"/images/photos/caribana/feathers.webp": [
-1800,
-1014
-],
-"/images/photos/caribana/road.webp": [
-1800,
-1014
-],
-"/images/photos/caribana/masqueraders.webp": [
-1800,
-1194
-],
-"/images/photos/caribana/flags.webp": [
-1800,
-1036
-],
-"/images/photos/caribana/crowd.webp": [
-1800,
-1014
-],
-"/images/photos/caribana/parade-route.webp": [
-1800,
-1014
-],
-"/images/photos/caribana/truck.webp": [
-1800,
-1171
-],
-"/images/photos/caribana/lake-sunset.webp": [
-1800,
-1014
-],
-"/images/photos/cultural-fusion/dancers.webp": [
-1506,
-887
-],
-"/images/photos/cultural-fusion/panel.webp": [
-1617,
-897
-],
-"/images/photos/cultural-fusion/talk.webp": [
-1502,
-892
-],
-"/images/photos/cultural-fusion/audience.webp": [
-1552,
-905
-],
-"/images/photos/cultural-fusion/runway.webp": [
-1616,
-902
-],
-"/images/photos/weddings/couple.webp": [
-1800,
-1200
-],
-"/images/photos/weddings/party.webp": [
-1800,
-1200
-],
-"/images/photos/weddings/ceremony.webp": [
-1800,
-1200
-],
-"/images/photos/weddings/family.webp": [
-1800,
-1200
-],
-"/images/photos/weddings/groom.webp": [
-1800,
-1200
-],
-"/images/photos/dundas/group.webp": [
-1800,
-1014
-],
-"/images/photos/dundas/sisters.webp": [
-1800,
-1014
-],
-"/images/photos/dundas/friends.webp": [
-1800,
-1014
-],
-"/images/photos/dundas/trio.webp": [
-1800,
-1014
-],
-"/images/photos/dundas/laughter.webp": [
-1800,
-1014
-],
-"/images/photos/dundas/grey-dress.webp": [
-1014,
-1800
-],
-"/images/photos/dundas/blue-dress.webp": [
-1014,
-1800
-],
-"/images/photos/dundas/suit.webp": [
-1800,
-1014
-],
-"/images/photos/lake/chairs.webp": [
-1800,
-1014
-],
-"/images/photos/lake/cheers.webp": [
-1800,
-1014
-],
-"/images/photos/lake/jersey.webp": [
-1014,
-1800
-],
-"/images/photos/lake/paddle.webp": [
-1800,
-966
-],
-"/images/photos/lake/afternoon.webp": [
-1800,
-1014
-],
-"/images/photos/tiff/stage.webp": [
-1620,
-897
-],
-"/images/photos/tiff/audience.webp": [
-1800,
-1200
-],
-"/images/photos/tiff/room.webp": [
-1800,
-1200
-],
-"/images/photos/tiff/red-carpet.webp": [
-1024,
-768
-],
-"/images/photos/tiff/evening.webp": [
-878,
-435
-],
-"/images/photos/crew/team.webp": [
-1800,
-1104
-],
-"/images/photos/crew/filming.webp": [
-1800,
-1013
-],
-"/images/photos/crew/set.webp": [
-1800,
-1013
-],
-"/images/photos/crew/boat.webp": [
-1646,
-1800
-],
-"/images/photos/crew/workshop.webp": [
-1800,
-1013
-],
-"/images/photos/crew/saxophone.webp": [
-1800,
-1014
-],
-"/images/photos/crew/cn-tower.webp": [
-1800,
-1350
-],
-"/images/photos/founder/portrait.webp": [
-968,
-1529
-],
-"/images/photos/founder/award.webp": [
-741,
-960
-],
-"/images/photos/founder/jury.webp": [
-1800,
-1200
-],
-"/images/photos/founder/embassy.webp": [
-810,
-1080
-],
-"/images/photos/founder/africa-map.webp": [
-640,
-640
-],
-"/images/photos/films/bad-angel.webp": [
-1536,
-616
-],
-"/images/photos/films/two-ways.webp": [
-1414,
-1800
-],
-"/images/photos/films/two-ways-still.webp": [
-1800,
-1012
-],
-"/images/photos/films/two-ways-field.webp": [
-1800,
-1012
-],
-"/images/photos/films/zafaa.webp": [
-1800,
-1012
-],
-"/images/photos/films/heart-beats.webp": [
-1350,
-1800
-],
-"/images/photos/films/ride-my-wrongs.webp": [
-841,
-1190
-],
-"/images/photos/films/the-decision.webp": [
-1273,
-1800
-],
-"/images/photos/films/heart-beats-still.webp": [
-1800,
-1012
-],
-"/images/photos/tiff/festival-carpet.webp": [
-1200,
-1600
-],
-"/images/photos/crew/studio.webp": [
-1710,
-1800
-],
-"/images/photos/films/bad-angel-still.webp": [
-1800,
-1012
-],
-"/images/photos/films/two-ways-poster.webp": [
-1350,
-1800
-]
+  "/images/photos/african-cup/flags.webp": [
+    1800,
+    1107
+  ],
+  "/images/photos/african-cup/player.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/cameroon-lineup.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/congo-lineup.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/somalia-team.webp": [
+    1800,
+    1086
+  ],
+  "/images/photos/african-cup/captains.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/linesman.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/goalkeeper.webp": [
+    1800,
+    1243
+  ],
+  "/images/photos/african-cup/supporters.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/stands.webp": [
+    1800,
+    1068
+  ],
+  "/images/photos/african-cup/coin-toss.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/cameroon-team.webp": [
+    1800,
+    1024
+  ],
+  "/images/photos/african-cup/warm-up.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/african-cup/squad.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/caribana/troupe.webp": [
+    1800,
+    1084
+  ],
+  "/images/photos/caribana/float.webp": [
+    1800,
+    1210
+  ],
+  "/images/photos/caribana/purple-band.webp": [
+    1800,
+    1269
+  ],
+  "/images/photos/caribana/feathers.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/caribana/road.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/caribana/masqueraders.webp": [
+    1800,
+    1194
+  ],
+  "/images/photos/caribana/flags.webp": [
+    1800,
+    1036
+  ],
+  "/images/photos/caribana/crowd.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/caribana/parade-route.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/caribana/truck.webp": [
+    1800,
+    1171
+  ],
+  "/images/photos/caribana/lake-sunset.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/cultural-fusion/dancers.webp": [
+    1506,
+    887
+  ],
+  "/images/photos/cultural-fusion/panel.webp": [
+    1617,
+    897
+  ],
+  "/images/photos/cultural-fusion/talk.webp": [
+    1502,
+    892
+  ],
+  "/images/photos/cultural-fusion/audience.webp": [
+    1552,
+    905
+  ],
+  "/images/photos/cultural-fusion/runway.webp": [
+    1616,
+    902
+  ],
+  "/images/photos/weddings/couple.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/weddings/party.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/weddings/ceremony.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/weddings/family.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/weddings/groom.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/dundas/group.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/dundas/sisters.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/dundas/friends.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/dundas/trio.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/dundas/laughter.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/dundas/grey-dress.webp": [
+    1014,
+    1800
+  ],
+  "/images/photos/dundas/blue-dress.webp": [
+    1014,
+    1800
+  ],
+  "/images/photos/dundas/suit.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/lake/chairs.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/lake/cheers.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/lake/jersey.webp": [
+    1014,
+    1800
+  ],
+  "/images/photos/lake/paddle.webp": [
+    1800,
+    966
+  ],
+  "/images/photos/lake/afternoon.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/tiff/stage.webp": [
+    1620,
+    897
+  ],
+  "/images/photos/tiff/audience.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/tiff/room.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/tiff/red-carpet.webp": [
+    1024,
+    768
+  ],
+  "/images/photos/tiff/evening.webp": [
+    878,
+    435
+  ],
+  "/images/photos/crew/team.webp": [
+    1800,
+    1104
+  ],
+  "/images/photos/crew/filming.webp": [
+    1800,
+    1013
+  ],
+  "/images/photos/crew/set.webp": [
+    1800,
+    1013
+  ],
+  "/images/photos/crew/boat.webp": [
+    1646,
+    1800
+  ],
+  "/images/photos/crew/workshop.webp": [
+    1800,
+    1013
+  ],
+  "/images/photos/crew/saxophone.webp": [
+    1800,
+    1014
+  ],
+  "/images/photos/crew/cn-tower.webp": [
+    1800,
+    1350
+  ],
+  "/images/photos/founder/portrait.webp": [
+    968,
+    1529
+  ],
+  "/images/photos/founder/award.webp": [
+    741,
+    960
+  ],
+  "/images/photos/founder/jury.webp": [
+    1800,
+    1200
+  ],
+  "/images/photos/founder/embassy.webp": [
+    810,
+    1080
+  ],
+  "/images/photos/founder/africa-map.webp": [
+    640,
+    640
+  ],
+  "/images/photos/films/bad-angel.webp": [
+    1536,
+    616
+  ],
+  "/images/photos/films/two-ways.webp": [
+    1414,
+    1800
+  ],
+  "/images/photos/films/two-ways-still.webp": [
+    1800,
+    1012
+  ],
+  "/images/photos/films/two-ways-field.webp": [
+    1800,
+    1012
+  ],
+  "/images/photos/films/zafaa.webp": [
+    1800,
+    1012
+  ],
+  "/images/photos/films/heart-beats.webp": [
+    1350,
+    1800
+  ],
+  "/images/photos/films/ride-my-wrongs.webp": [
+    841,
+    1190
+  ],
+  "/images/photos/films/the-decision.webp": [
+    1273,
+    1800
+  ],
+  "/images/photos/films/heart-beats-still.webp": [
+    1800,
+    1012
+  ],
+  "/images/photos/tiff/festival-carpet.webp": [
+    1200,
+    1600
+  ],
+  "/images/photos/crew/studio.webp": [
+    1710,
+    1800
+  ],
+  "/images/photos/films/bad-angel-still.webp": [
+    1800,
+    1012
+  ],
+  "/images/photos/films/two-ways-poster.webp": [
+    1350,
+    1800
+  ],
+  "/media/photos/stock-306088.webp": [
+    1600,
+    1060
+  ],
+  "/media/photos/stock-39579124.webp": [
+    1600,
+    1067
+  ],
+  "/media/photos/stock-7867763.webp": [
+    1600,
+    1067
+  ]
 }

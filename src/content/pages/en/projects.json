@@ -172,7 +172,7 @@
             {
               "title": "Equipment Rental",
               "image": {
-                "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+                "url": "/media/photos/stock-306088.webp",
                 "alt": "Sound mixing desk in a studio"
               },
               "service": "Equipment Rental"
@@ -215,7 +215,7 @@
         {
           "name": "Birthdays & Anniversaries",
           "image": {
-            "url": "https://images.pexels.com/photos/7867763/pexels-photo-7867763.jpeg",
+            "url": "/media/photos/stock-7867763.webp",
             "alt": "Woman laughing with a birthday cake and candles"
           },
           "services": [
@@ -327,7 +327,7 @@
           "title": "Reach People Who Cannot Attend",
           "text": "Live streaming of events and webinars, with a recording afterward. Typical clients: Charities, associations, public agencies.",
           "image": {
-            "url": "https://images.pexels.com/photos/39579124/pexels-photo-39579124.jpeg",
+            "url": "/media/photos/stock-39579124.webp",
             "alt": "Live broadcast switcher and monitors"
           },
           "link": "/contact"
@@ -387,7 +387,7 @@
           "title": "Do It Yourself",
           "text": "Rental of audio, video and lighting equipment. Typical clients: Independent producers, small organizations.",
           "image": {
-            "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+            "url": "/media/photos/stock-306088.webp",
             "alt": "Sound mixing desk in a studio"
           },
           "link": "/contact"

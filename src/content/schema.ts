@@ -40,12 +40,13 @@ export const CLOUDINARY_IMAGE = new RegExp(
  * to Cloudinary (scripts/migrate-images). Set to false right after the move;
  * a test then guarantees no Readdy URL can come back.
  */
-export const ALLOW_LEGACY_READDY_IMAGES = true;
+export const ALLOW_LEGACY_READDY_IMAGES = false;
 const LEGACY_READDY = /^https:\/\/(?:readdy\.ai\/api\/search-image\?|storage\.readdy-site\.link\/)/;
 /** Licence-free Pexels stock photos stand in until NLEM's own photos are uploaded (listed in PLACEHOLDERS.md). */
 const STOCK_PEXELS = /^https:\/\/images\.pexels\.com\/photos\/\d+\/pexels-photo-\d+\.(?:jpeg|jpg|png)$/;
 /** Files kept in this repository under public/images/ (e.g. the logo, sent by the client on 27 Dec 2026). */
-export const SITE_IMAGE = /^\/images\/[\w\-/]+\.(?:png|jpe?g|webp|svg)$/i;
+/** Also public/media/photos/: stock photos brought in on 29 Dec 2026, so that nothing loads from another website. */
+export const SITE_IMAGE = /^\/(?:images|media\/photos)\/[\w\-/]+\.(?:png|jpe?g|webp|svg)$/i;
 
 /** Short films kept in this repository (public/media/), each under 25 MB. */
 export const SITE_VIDEO = /^\/media\/[\w-]+\.mp4$/;
