@@ -369,6 +369,8 @@ export const FilmographyBlock = block('filmography', {
       }),
     )
     .max(16),
+  /** Show upright pictures as whole posters. */
+  posters: z.boolean().optional(),
   awardsLabel: optionalText(60),
   awards: z
     .array(z.strictObject({ year: text(10), title: text(80), text: text(200) }))

@@ -373,15 +373,15 @@
     {
       "type": "cinema",
       "label": "Trailer",
-      "title": "Two Ways",
-      "text": "A feature film directed by Elvis Tanwie, with Syriette Che, Epule Jeffrey and Mayohchu Atem-Ebai. A Desiree Sonya Production.",
-      "video": "/media/two-ways-trailer.mp4",
+      "title": "Bad Angel",
+      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network. Produced by Godwin Nganah.",
+      "video": "/media/bad-angel-trailer.mp4",
       "image": {
-        "url": "/images/photos/films/two-ways-field.webp",
-        "alt": "Children playing in tall grass, scene from Two Ways"
+        "url": "/images/photos/films/bad-angel-still.webp",
+        "alt": "Close-up of an actress in a tense scene of Bad Angel"
       },
       "loop": false,
-      "playLabel": "Play the Two Ways trailer",
+      "playLabel": "Play the Bad Angel trailer",
       "button": {
         "label": "Films & Awards",
         "link": "/work"

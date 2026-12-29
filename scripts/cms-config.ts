@@ -219,6 +219,7 @@ const LABELS: Record<string, Label> = {
   year: L('Year'),
   note: L('Short description'),
   awardsLabel: L('Title above the awards'),
+  posters: L('Show whole posters'),
   awards: L('Awards'),
   video: L('Film file', 'A file in public/media/, like /media/two-ways-trailer.mp4'),
   loop: L('Plays by itself', 'Silent and in a loop while on screen; otherwise visitors press play'),

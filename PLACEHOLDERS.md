@@ -19,9 +19,10 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | Social media links | `settings/{en,fr}/site.json` → social (empty = hidden) | Profile links when the accounts exist (none yet, 26 Dec) |
 | Legal pages (privacy, terms) | footer column shows contact details instead | Privacy policy when one is written |
 | Received 28 Dec 2026: 71 of the client’s photos, 2 films and 3 posters are in place (7 albums on /gallery) | `public/images/photos/`, `public/media/` | Confirm the album names, places and dates (taken from the folder names and the camera dates), and that the people shown agree to be on the site |
-| Trailer credits | Two Ways trailer, home and /work | Confirm the permission of Desiree Sonya Production to show the trailer |
+| Trailer credits | Home and /work: Bad Angel, Two Ways, Heart Beats in Exile | Confirm the permission to show them: Godwin Nganah (Bad Angel), Desiree Sangha Production (Two Ways; the poster logo spells it "Sanga"), Kiyoh Belinda (Heart Beats in Exile), and KAF Production for The Decision poster |
 | Content creation page | /content-creation | The CEO to confirm the six offers and the way AI is described |
-| Film posters or stills (Bad Angel, Ride My Wrongs, The Decision, Chasing Tails, Night in the Grass Field, Two Ways) | Films are shown as title cards without pictures | Stills, plus release years for the four films without one |
+| Film posters or stills (Chasing Tails, Night in the Grass Field, Between the Mortar and the Camera) | These three are shown as title cards without a picture | Posters or stills, plus release years for the films without one |
+| Second batch received 28 Dec 2026 (evening): Bad Angel trailer, Heart Beats in Exile teaser, posters of Ride My Wrongs and The Decision, TIFF red carpet photo, sound studio photo | /work, home, /gallery, /content-creation | Tell us who is in the two photos, to name them in the description |
 | Which 13 international awards | Films & Awards lists the 4 named in the CEO profile | Full list if the client wants it |
 
 ## Contact and forms

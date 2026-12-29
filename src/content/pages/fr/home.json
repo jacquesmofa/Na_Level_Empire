@@ -373,15 +373,15 @@
     {
       "type": "cinema",
       "label": "Bande-annonce",
-      "title": "Two Ways",
-      "text": "Un long métrage réalisé par Elvis Tanwie, avec Syriette Che, Epule Jeffrey et Mayohchu Atem-Ebai. Une production de Desiree Sonya Production.",
-      "video": "/media/two-ways-trailer.mp4",
+      "title": "Bad Angel",
+      "text": "La série de 312 épisodes réalisée par Elvis Tanwie pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun. Produite par Godwin Nganah.",
+      "video": "/media/bad-angel-trailer.mp4",
       "image": {
-        "url": "/images/photos/films/two-ways-field.webp",
-        "alt": "Des enfants jouent dans l’herbe haute, scène de Two Ways"
+        "url": "/images/photos/films/bad-angel-still.webp",
+        "alt": "Gros plan d’une actrice dans une scène tendue de Bad Angel"
       },
       "loop": false,
-      "playLabel": "Lire la bande-annonce de Two Ways",
+      "playLabel": "Lire la bande-annonce de Bad Angel",
       "button": {
         "label": "Films et prix",
         "link": "/work"

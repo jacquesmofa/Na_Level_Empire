@@ -42,21 +42,60 @@
     {
       "type": "cinema",
       "label": "Trailer",
-      "title": "Two Ways",
-      "text": "A feature film directed by Elvis Tanwie, with Syriette Che, Epule Jeffrey and Mayohchu Atem-Ebai. A Desiree Sonya Production.",
-      "video": "/media/two-ways-trailer.mp4",
+      "title": "Bad Angel",
+      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network. Produced by Godwin Nganah.",
+      "video": "/media/bad-angel-trailer.mp4",
       "image": {
-        "url": "/images/photos/films/two-ways-field.webp",
-        "alt": "Children playing in tall grass, scene from Two Ways"
+        "url": "/images/photos/films/bad-angel-still.webp",
+        "alt": "Close-up of an actress in a tense scene of Bad Angel"
       },
       "loop": false,
-      "playLabel": "Play the Two Ways trailer"
+      "playLabel": "Play the Bad Angel trailer"
     },
     {
       "type": "filmography",
       "title": "The films",
       "text": "“My creative work keeps returning to the people and places that formed me.” Elvis Tanwie",
       "works": [
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Feature film, in development",
+          "role": "A film by Elvis Tanwie",
+          "note": "Nanje, a former teacher from Cameroon, comes to Toronto as a refugee. As he rebuilds his life, his own heart begins to fail him.",
+          "image": {
+            "url": "/images/photos/films/heart-beats.webp",
+            "alt": "Poster of the film Heart Beats in Exile"
+          }
+        },
+        {
+          "title": "Two Ways",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/two-ways-poster.webp",
+            "alt": "Poster of the film Two Ways"
+          }
+        },
+        {
+          "title": "The Decision",
+          "genre": "Feature film",
+          "role": "Directed by Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/the-decision.webp",
+            "alt": "Poster of the film The Decision"
+          },
+          "note": "With Se’ali Bumuh, Chiatoh Collins, Forkwa Odette and Leslie Nsame. A KAF Production, produced by Alex Kenfack."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Feature film",
+          "year": "2010",
+          "role": "Written, directed and produced by Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/ride-my-wrongs.webp",
+            "alt": "Poster of the film Ride My Wrongs"
+          }
+        },
         {
           "title": "Bad Angel",
           "genre": "TV drama, 312 episodes",
@@ -66,17 +105,6 @@
             "url": "/images/photos/films/bad-angel.webp",
             "alt": "Cast of the television drama Bad Angel"
           }
-        },
-        {
-          "title": "Ride My Wrongs",
-          "genre": "Feature film",
-          "year": "2010",
-          "role": "Written, directed and produced by Elvis Tanwie"
-        },
-        {
-          "title": "The Decision",
-          "genre": "Feature film",
-          "role": "Directed by Elvis Tanwie"
         },
         {
           "title": "Chasing Tails",
@@ -89,29 +117,10 @@
           "role": "Directed by Elvis Tanwie"
         },
         {
-          "title": "Two Ways",
-          "genre": "Feature film",
-          "role": "Directed by Elvis Tanwie",
-          "image": {
-            "url": "/images/photos/films/two-ways-still.webp",
-            "alt": "Two men arguing, scene from Two Ways"
-          }
-        },
-        {
           "title": "Between the Mortar and the Camera",
           "genre": "Documentary, in progress",
           "role": "A film by Elvis Tanwie",
           "note": "The traditional Grassfields dish Achu, and the women who carry its knowledge from one generation to the next."
-        },
-        {
-          "title": "Heart Beats in Exile",
-          "genre": "Feature film, in development",
-          "role": "A film by Elvis Tanwie",
-          "note": "Nanje, a former teacher from Cameroon, comes to Toronto as a refugee. As he rebuilds his life, his own heart begins to fail him.",
-          "image": {
-            "url": "/images/photos/films/heart-beats.webp",
-            "alt": "Poster of the film Heart Beats in Exile"
-          }
         }
       ],
       "awardsLabel": "Selected awards",
@@ -136,7 +145,21 @@
           "title": "Canal d’Or, Cameroon",
           "text": "Honours for the series Bad Angel."
         }
-      ]
+      ],
+      "posters": true
+    },
+    {
+      "type": "cinema",
+      "label": "Trailer",
+      "title": "Two Ways",
+      "text": "A feature film directed by Elvis Tanwie, with Syriette Che, Epule Jeffrey and Mayohchu Atem-Ebai. A Desiree Sangha Production.",
+      "video": "/media/two-ways-trailer.mp4",
+      "image": {
+        "url": "/images/photos/films/two-ways-field.webp",
+        "alt": "Children playing in tall grass, scene from Two Ways"
+      },
+      "loop": false,
+      "playLabel": "Play the Two Ways trailer"
     },
     {
       "type": "cinema",
@@ -150,6 +173,19 @@
       },
       "loop": true,
       "playLabel": "Play"
+    },
+    {
+      "type": "cinema",
+      "label": "Teaser",
+      "title": "Heart Beats in Exile",
+      "text": "“It’s the story of every immigrant who has ever left everything behind.” A Na Level Empire production, with Kiyoh Belinda as executive producer.",
+      "video": "/media/heart-beats-teaser.mp4",
+      "image": {
+        "url": "/images/photos/films/heart-beats-still.webp",
+        "alt": "Man in a blue winter hood, scene from Heart Beats in Exile"
+      },
+      "loop": false,
+      "playLabel": "Play the Heart Beats in Exile teaser"
     },
     {
       "type": "textImage",

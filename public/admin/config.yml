@@ -1456,6 +1456,12 @@ collections:
                             widget: string
                             i18n: true
                             maxlength: 150
+                  - name: posters
+                    label: Show whole posters
+                    required: false
+                    i18n: duplicate
+                    widget: boolean
+                    default: false
                   - name: awardsLabel
                     label: Title above the awards
                     required: false

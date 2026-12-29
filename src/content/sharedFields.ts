@@ -17,6 +17,7 @@ export const SHARED_KEYS = new Set([
   'width',
   'form',
   'showFilters',
+  'posters',
   'showChannelCard',
   'cardLink',
   'embedUrl',

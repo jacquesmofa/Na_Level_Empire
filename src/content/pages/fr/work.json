@@ -42,21 +42,60 @@
     {
       "type": "cinema",
       "label": "Bande-annonce",
-      "title": "Two Ways",
-      "text": "Un long métrage réalisé par Elvis Tanwie, avec Syriette Che, Epule Jeffrey et Mayohchu Atem-Ebai. Une production de Desiree Sonya Production.",
-      "video": "/media/two-ways-trailer.mp4",
+      "title": "Bad Angel",
+      "text": "La série de 312 épisodes réalisée par Elvis Tanwie pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun. Produite par Godwin Nganah.",
+      "video": "/media/bad-angel-trailer.mp4",
       "image": {
-        "url": "/images/photos/films/two-ways-field.webp",
-        "alt": "Des enfants jouent dans l’herbe haute, scène de Two Ways"
+        "url": "/images/photos/films/bad-angel-still.webp",
+        "alt": "Gros plan d’une actrice dans une scène tendue de Bad Angel"
       },
       "loop": false,
-      "playLabel": "Lire la bande-annonce de Two Ways"
+      "playLabel": "Lire la bande-annonce de Bad Angel"
     },
     {
       "type": "filmography",
       "title": "Les films",
       "text": "« Mon travail de création revient toujours aux gens et aux lieux qui m’ont formé. » Elvis Tanwie",
       "works": [
+        {
+          "title": "Heart Beats in Exile",
+          "genre": "Long métrage, en développement",
+          "role": "Un film d’Elvis Tanwie",
+          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir.",
+          "image": {
+            "url": "/images/photos/films/heart-beats.webp",
+            "alt": "Affiche du film Heart Beats in Exile"
+          }
+        },
+        {
+          "title": "Two Ways",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/two-ways-poster.webp",
+            "alt": "Affiche du film Two Ways"
+          }
+        },
+        {
+          "title": "The Decision",
+          "genre": "Long métrage",
+          "role": "Réalisation : Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/the-decision.webp",
+            "alt": "Affiche du film The Decision"
+          },
+          "note": "Avec Se’ali Bumuh, Chiatoh Collins, Forkwa Odette et Leslie Nsame. Une production KAF, produite par Alex Kenfack."
+        },
+        {
+          "title": "Ride My Wrongs",
+          "genre": "Long métrage",
+          "year": "2010",
+          "role": "Scénario, réalisation et production : Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/ride-my-wrongs.webp",
+            "alt": "Affiche du film Ride My Wrongs"
+          }
+        },
         {
           "title": "Bad Angel",
           "genre": "Série télé, 312 épisodes",
@@ -66,17 +105,6 @@
             "url": "/images/photos/films/bad-angel.webp",
             "alt": "Les acteurs de la série Bad Angel"
           }
-        },
-        {
-          "title": "Ride My Wrongs",
-          "genre": "Long métrage",
-          "year": "2010",
-          "role": "Scénario, réalisation et production : Elvis Tanwie"
-        },
-        {
-          "title": "The Decision",
-          "genre": "Long métrage",
-          "role": "Réalisation : Elvis Tanwie"
         },
         {
           "title": "Chasing Tails",
@@ -89,29 +117,10 @@
           "role": "Réalisation : Elvis Tanwie"
         },
         {
-          "title": "Two Ways",
-          "genre": "Long métrage",
-          "role": "Réalisation : Elvis Tanwie",
-          "image": {
-            "url": "/images/photos/films/two-ways-still.webp",
-            "alt": "Deux hommes en désaccord, scène de Two Ways"
-          }
-        },
-        {
           "title": "Between the Mortar and the Camera",
           "genre": "Documentaire, en cours",
           "role": "Un film d’Elvis Tanwie",
           "note": "L’achu, plat traditionnel des Grassfields, et les femmes qui en transmettent le savoir d’une génération à l’autre."
-        },
-        {
-          "title": "Heart Beats in Exile",
-          "genre": "Long métrage, en développement",
-          "role": "Un film d’Elvis Tanwie",
-          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir.",
-          "image": {
-            "url": "/images/photos/films/heart-beats.webp",
-            "alt": "Affiche du film Heart Beats in Exile"
-          }
         }
       ],
       "awardsLabel": "Prix choisis",
@@ -136,7 +145,21 @@
           "title": "Canal d’Or, Cameroun",
           "text": "Distinctions pour la série Bad Angel."
         }
-      ]
+      ],
+      "posters": true
+    },
+    {
+      "type": "cinema",
+      "label": "Bande-annonce",
+      "title": "Two Ways",
+      "text": "Un long métrage réalisé par Elvis Tanwie, avec Syriette Che, Epule Jeffrey et Mayohchu Atem-Ebai. Une production Desiree Sangha Production.",
+      "video": "/media/two-ways-trailer.mp4",
+      "image": {
+        "url": "/images/photos/films/two-ways-field.webp",
+        "alt": "Des enfants jouent dans l’herbe haute, scène de Two Ways"
+      },
+      "loop": false,
+      "playLabel": "Lire la bande-annonce de Two Ways"
     },
     {
       "type": "cinema",
@@ -150,6 +173,19 @@
       },
       "loop": true,
       "playLabel": "Lire"
+    },
+    {
+      "type": "cinema",
+      "label": "Teaser",
+      "title": "Heart Beats in Exile",
+      "text": "« C’est l’histoire de chaque immigrant qui a un jour tout laissé derrière lui. » Une production de Na Level Empire, production exécutive : Kiyoh Belinda.",
+      "video": "/media/heart-beats-teaser.mp4",
+      "image": {
+        "url": "/images/photos/films/heart-beats-still.webp",
+        "alt": "Homme sous un capuchon d’hiver bleu, scène de Heart Beats in Exile"
+      },
+      "loop": false,
+      "playLabel": "Lire le teaser de Heart Beats in Exile"
     },
     {
       "type": "textImage",
