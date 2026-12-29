@@ -126,7 +126,7 @@ test('an image in our Cloudinary folder passes', () => {
 test('English and French with different sections fail', () => {
   const errors = validateWith((d) => edit(d, 'pages/fr/home.json', (p) => p.sections.pop()));
   assert.ok(
-    errors.some((e) => e.includes('pages/fr/home.json') && e.includes('English has 8 item(s), this language has 7')),
+    errors.some((e) => e.includes('pages/fr/home.json') && e.includes('English has 10 item(s), this language has 9')),
     errors.join('\n'),
   );
 });

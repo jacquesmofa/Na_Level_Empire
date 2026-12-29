@@ -56,8 +56,8 @@
         "Elvis Tanwie est un réalisateur primé, un gestionnaire de projet certifié (PMP) et un enseignant. Il a fondé Na Level Empire au Cameroun en 2011 et la dirige aujourd’hui à partir de Toronto."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
-        "alt": "Caméraman filmant avec une caméra de cinéma"
+        "url": "/images/photos/founder/portrait.webp",
+        "alt": "Portrait d’Elvis Tanwie"
       },
       "imageSide": "left",
       "background": "light",

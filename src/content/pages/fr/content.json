@@ -1,0 +1,139 @@
+{
+  "seo": {
+    "title": "Création de contenu, YouTube et vidéo IA | Na Level",
+    "description": "Création de contenu à Toronto : vidéos YouTube, formats courts, balados, visuels de marque et production assistée par IA, avec un réalisateur primé."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Création de contenu",
+      "title": "NOURRISSEZ",
+      "titleAccent": "VOS CHAÎNES",
+      "text": "Vidéos et visuels conçus pour YouTube, les réseaux sociaux et le Web. Tournés en équipe, créés avec des outils d’IA, ou les deux.",
+      "buttons": [
+        {
+          "label": "Planifier mon contenu",
+          "link": "/contact"
+        }
+      ]
+    },
+    {
+      "type": "formats",
+      "label": "Un seul tournage",
+      "title": "Un tournage, tous les écrans",
+      "text": "Nous cadrons chaque plan pour qu’il fonctionne partout. Choisissez un écran et regardez la même image changer de forme.",
+      "image": {
+        "url": "/images/photos/caribana/troupe.webp",
+        "alt": "Troupe de carnaval en plumes vertes et turquoise"
+      },
+      "formats": [
+        {
+          "name": "YouTube et site Web",
+          "ratio": "16:9",
+          "text": "Épisodes, entrevues, bandes-annonces et films d’événements."
+        },
+        {
+          "name": "Shorts, Reels et TikTok",
+          "ratio": "9:16",
+          "text": "Des clips verticaux qui remplissent le téléphone."
+        },
+        {
+          "name": "Publications",
+          "ratio": "4:5",
+          "text": "Photos et clips pour Instagram et Facebook."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "style": "perks",
+      "label": "Ce que nous créons",
+      "cards": [
+        {
+          "icon": "play",
+          "title": "Vidéos YouTube",
+          "text": "Scénario, tournage, montage et miniatures pour une chaîne qui garde son rythme."
+        },
+        {
+          "icon": "camera",
+          "title": "Formats courts",
+          "text": "Reels, Shorts et vidéos TikTok tirés de vos événements, conférences et films plus longs."
+        },
+        {
+          "icon": "live",
+          "title": "Balados et émissions",
+          "text": "Conversations filmées avec un son propre et plusieurs caméras."
+        },
+        {
+          "icon": "film",
+          "title": "Vidéo assistée par IA",
+          "text": "Scènes animées, effets visuels et décors qui coûteraient trop cher à filmer."
+        },
+        {
+          "icon": "stack",
+          "title": "Visuels de marque et de produits",
+          "text": "Photos, affiches et courtes publicités pour vos lancements, ventes et campagnes."
+        },
+        {
+          "icon": "team",
+          "title": "Sous-titres et versions",
+          "text": "Sous-titres en anglais et en français, et une version pour chaque plateforme."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "Comment nous utilisons l’IA",
+      "title": "D’abord un réalisateur, ensuite les outils",
+      "paragraphs": [
+        "L’IA peut dessiner une scène en quelques minutes. Elle ne peut pas décider quelle histoire mérite d’être racontée, ni ce que votre public ressentira. Cette part reste humaine.",
+        "Chaque projet commence par un scénario et un plan visuel que vous approuvez. Nous choisissons ensuite quoi filmer et quoi créer avec l’IA, et vous révisez le résultat avant la mise en ligne."
+      ],
+      "image": {
+        "url": "/images/photos/crew/boat.webp",
+        "alt": "Elvis Tanwie filme depuis un bateau"
+      },
+      "imageSide": "left",
+      "background": "light"
+    },
+    {
+      "type": "cardGrid",
+      "style": "pillars",
+      "label": "De l’idée à la mise en ligne",
+      "cards": [
+        {
+          "title": "Planifier",
+          "text": "Votre public, votre message et une liste d’épisodes ou de publications."
+        },
+        {
+          "title": "Créer",
+          "text": "Tournage, scènes créées avec l’IA, ou un mélange des deux."
+        },
+        {
+          "title": "Finaliser",
+          "text": "Montage, couleur, son, sous-titres et miniatures."
+        },
+        {
+          "title": "Livrer",
+          "text": "Des fichiers prêts pour chaque plateforme, nommés et classés."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Que doit dire votre prochaine vidéo ?",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

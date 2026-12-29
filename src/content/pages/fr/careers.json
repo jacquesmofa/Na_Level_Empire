@@ -11,12 +11,18 @@
       "titleAccent": "FORMATION"
     },
     {
-      "type": "richText",
-      "width": "narrow",
+      "type": "textImage",
+      "title": "Une vraie place dans une vraie équipe",
       "paragraphs": [
         "Sur chaque production, au moins un stagiaire payé a un vrai rôle dans l’équipe, avec un mentor nommé. Vous travaillez aux côtés de caméramans, d’ingénieurs du son, de techniciens d’éclairage et de monteurs, et votre travail est crédité.",
         "Que vous ayez de l’expérience ou que vous fassiez vos premiers pas dans le métier, parlez-nous de vous avec le formulaire de contact en choisissant « Carrières / formation »."
-      ]
+      ],
+      "image": {
+        "url": "/images/photos/crew/team.webp",
+        "alt": "Elvis Tanwie avec son équipe en t-shirts Na Level Empire"
+      },
+      "imageSide": "right",
+      "background": "light"
     },
     {
       "type": "cardGrid",

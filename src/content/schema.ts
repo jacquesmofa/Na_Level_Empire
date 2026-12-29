@@ -47,6 +47,9 @@ const STOCK_PEXELS = /^https:\/\/images\.pexels\.com\/photos\/\d+\/pexels-photo-
 /** Files kept in this repository under public/images/ (e.g. the logo, sent by the client on 27 Dec 2026). */
 export const SITE_IMAGE = /^\/images\/[\w\-/]+\.(?:png|jpe?g|webp|svg)$/i;
 
+/** Short films kept in this repository (public/media/), each under 25 MB. */
+export const SITE_VIDEO = /^\/media\/[\w-]+\.mp4$/;
+
 export const ImageSchema = z.strictObject({
   url: z
     .string()
@@ -151,6 +154,12 @@ export const TextImageBlock = block('textImage', {
 
 export const GalleryBlock = block('gallery', {
   label: optionalText(60),
+  /** Event name. The photos themselves carry no captions. */
+  title: optionalText(80),
+  /** Place and date. */
+  details: optionalText(120),
+  text: optionalText(400),
+  button: ButtonSchema.optional(),
   images: z.array(ImageSchema).min(2).max(24),
   background: z.enum(['dark', 'light']).optional(),
 });
@@ -356,6 +365,7 @@ export const FilmographyBlock = block('filmography', {
         year: optionalText(20),
         note: optionalText(240),
         role: text(80),
+        image: ImageSchema.optional(),
       }),
     )
     .max(16),
@@ -364,6 +374,30 @@ export const FilmographyBlock = block('filmography', {
     .array(z.strictObject({ year: text(10), title: text(80), text: text(200) }))
     .max(12)
     .optional(),
+});
+
+/** A film in the site's own player. "loop": silent, plays by itself while on screen; otherwise click to play, with sound. */
+export const CinemaBlock = block('cinema', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(500),
+  video: z.string().regex(SITE_VIDEO, 'must be a file in public/media/, like /media/trailer.mp4'),
+  image: ImageSchema,
+  loop: z.boolean(),
+  playLabel: text(40),
+  button: ButtonSchema.optional(),
+});
+
+/** One picture reframed for each screen: YouTube, Reels, feed. */
+export const FormatsBlock = block('formats', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(400),
+  image: ImageSchema,
+  formats: z
+    .array(z.strictObject({ name: text(40), ratio: z.enum(['16:9', '9:16', '1:1', '4:5']), text: text(160) }))
+    .min(2)
+    .max(4),
 });
 
 export const GradeSliderBlock = block('gradeSlider', {
@@ -397,6 +431,8 @@ export const SectionBlock = z.discriminatedUnion('type', [
   CoverageBlock,
   FilmographyBlock,
   GradeSliderBlock,
+  CinemaBlock,
+  FormatsBlock,
 ]);
 export type Section = z.infer<typeof SectionBlock>;
 export type SectionType = Section['type'];
@@ -419,6 +455,8 @@ export const RESERVED_SLUGS = [
   'about',
   'founder',
   'work',
+  'gallery',
+  'content-creation',
   'contact',
   'fr',
   'en',
@@ -633,5 +671,7 @@ export const BLOCK_LABELS: Record<SectionType, string> = {
   teamGrid: 'Team grid',
   coverage: 'Event planner (occasions and services)',
   filmography: 'Films and awards',
+  cinema: 'Film (own player)',
+  formats: 'One shoot, every screen',
   gradeSlider: 'Before / after colour slider',
 };

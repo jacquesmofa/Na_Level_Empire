@@ -11,9 +11,14 @@
  * returned unchanged.
  */
 import { SITE_CONFIG } from '@/site.config';
+import photoSizes from '@/content/photo-sizes.json';
 
 export const CLOUDINARY_CLOUD = SITE_CONFIG.cloudinary.cloud;
 const UPLOAD_PREFIX = `https://res.cloudinary.com/${CLOUDINARY_CLOUD}/image/upload/`;
+
+/** Real photos in public/images/photos/: each has a full file and a "-sm" one (800 px). [width, height] of the full file. */
+const PHOTO_SIZES = photoSizes as unknown as Record<string, [number, number]>;
+export const photoSize = (url: string): [number, number] | undefined => PHOTO_SIZES[url];
 
 export const DEFAULT_WIDTHS = [400, 800, 1200, 1600];
 
@@ -40,6 +45,8 @@ export function cld(url: string, { width }: { width: number }): string {
 }
 
 export function cldSrcSet(url: string, widths: number[] = DEFAULT_WIDTHS): string | undefined {
+  const size = photoSize(url);
+  if (size) return `${sitePath(url.replace('.webp', '-sm.webp'))} ${Math.round(Math.min(1, 800 / Math.max(...size)) * size[0])}w, ${sitePath(url)} ${size[0]}w`;
   if (!isCloudinary(url) && !isPexels(url)) return undefined;
   return widths.map((w) => `${cld(url, { width: w })} ${w}w`).join(', ');
 }

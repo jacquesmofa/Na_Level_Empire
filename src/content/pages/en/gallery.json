@@ -1,0 +1,303 @@
+{
+  "seo": {
+    "title": "Event Photos | Na Level Empire Media",
+    "description": "Weddings, festivals, tournaments and film events photographed by Na Level Empire Media in Toronto, Brampton and beyond. Browse the albums."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Event Albums",
+      "title": "WE WERE",
+      "titleAccent": "THERE",
+      "text": "Weddings, parades, matches and film nights. Pick an album, then open any photo to see it full screen."
+    },
+    {
+      "type": "gallery",
+      "title": "Toronto Caribbean Carnival",
+      "details": "Toronto, summer 2024",
+      "images": [
+        {
+          "url": "/images/photos/caribana/troupe.webp",
+          "alt": "Carnival troupe in green and turquoise feathers"
+        },
+        {
+          "url": "/images/photos/caribana/float.webp",
+          "alt": "Giant orange and pink carnival costume on the parade route"
+        },
+        {
+          "url": "/images/photos/caribana/purple-band.webp",
+          "alt": "Seven masqueraders in purple and gold"
+        },
+        {
+          "url": "/images/photos/caribana/feathers.webp",
+          "alt": "Two men in rainbow feather wings"
+        },
+        {
+          "url": "/images/photos/caribana/road.webp",
+          "alt": "Dancers in front of a music truck"
+        },
+        {
+          "url": "/images/photos/caribana/masqueraders.webp",
+          "alt": "Friends in bright feathers posing on the road"
+        },
+        {
+          "url": "/images/photos/caribana/flags.webp",
+          "alt": "Caribbean and African flags on a fence"
+        },
+        {
+          "url": "/images/photos/caribana/crowd.webp",
+          "alt": "Crowd walking through the park"
+        },
+        {
+          "url": "/images/photos/caribana/parade-route.webp",
+          "alt": "Families and officers along the route"
+        },
+        {
+          "url": "/images/photos/caribana/truck.webp",
+          "alt": "Woman holding a Jamaican flag on a parade truck"
+        },
+        {
+          "url": "/images/photos/caribana/lake-sunset.webp",
+          "alt": "Sailboats and the skyline at sunset"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "Weddings",
+      "details": "Greater Toronto Area, 2025",
+      "images": [
+        {
+          "url": "/images/photos/weddings/couple.webp",
+          "alt": "Bride and groom hand in hand in the park"
+        },
+        {
+          "url": "/images/photos/weddings/family.webp",
+          "alt": "Couple in traditional dress with the whole wedding party"
+        },
+        {
+          "url": "/images/photos/weddings/party.webp",
+          "alt": "Bride, groom and groomsmen in front of the skyline"
+        },
+        {
+          "url": "/images/photos/weddings/ceremony.webp",
+          "alt": "Couple in traditional dress with two friends"
+        },
+        {
+          "url": "/images/photos/weddings/groom.webp",
+          "alt": "Groom in black with his groomsmen in beige"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "African Cup of Nations Canada",
+      "details": "Brampton, July 2024",
+      "images": [
+        {
+          "url": "/images/photos/african-cup/player.webp",
+          "alt": "Smiling Cameroon player before the match"
+        },
+        {
+          "url": "/images/photos/african-cup/flags.webp",
+          "alt": "Cameroon supporters holding two flags beside the field"
+        },
+        {
+          "url": "/images/photos/african-cup/cameroon-lineup.webp",
+          "alt": "Cameroon team lined up before kick-off"
+        },
+        {
+          "url": "/images/photos/african-cup/captains.webp",
+          "alt": "Captains greeting each other before the referees"
+        },
+        {
+          "url": "/images/photos/african-cup/supporters.webp",
+          "alt": "Laughing supporters in the stands"
+        },
+        {
+          "url": "/images/photos/african-cup/linesman.webp",
+          "alt": "Assistant referee raising his flag"
+        },
+        {
+          "url": "/images/photos/african-cup/somalia-team.webp",
+          "alt": "Somalia team and supporters with their flag"
+        },
+        {
+          "url": "/images/photos/african-cup/congo-lineup.webp",
+          "alt": "Team in blue and red posing before the match"
+        },
+        {
+          "url": "/images/photos/african-cup/goalkeeper.webp",
+          "alt": "Goalkeeper with open arms on the training field"
+        },
+        {
+          "url": "/images/photos/african-cup/stands.webp",
+          "alt": "Full stands on match day"
+        },
+        {
+          "url": "/images/photos/african-cup/coin-toss.webp",
+          "alt": "Coin toss between Cameroon and Somalia"
+        },
+        {
+          "url": "/images/photos/african-cup/squad.webp",
+          "alt": "Cameroon players with their goalkeeper in front"
+        },
+        {
+          "url": "/images/photos/african-cup/cameroon-team.webp",
+          "alt": "Cameroon squad on the field"
+        },
+        {
+          "url": "/images/photos/african-cup/warm-up.webp",
+          "alt": "Players in orange bibs at the warm-up"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "African Hub at TIFF",
+      "details": "Toronto International Film Festival",
+      "images": [
+        {
+          "url": "/images/photos/tiff/stage.webp",
+          "alt": "Two women in conversation at the African Hub at TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/audience.webp",
+          "alt": "Full room at the African Hub at TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/room.webp",
+          "alt": "Audience listening at the African Hub at TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/red-carpet.webp",
+          "alt": "Elvis Tanwie on the red carpet at TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/evening.webp",
+          "alt": "Elvis Tanwie with three guests at an evening reception"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "Toronto Cultural Fusion",
+      "details": "Toronto, 30 June 2024",
+      "images": [
+        {
+          "url": "/images/photos/cultural-fusion/dancers.webp",
+          "alt": "Two women dancing down the runway"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/panel.webp",
+          "alt": "Three panelists talking on stage"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/runway.webp",
+          "alt": "Lit runway between two rows of guests"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/audience.webp",
+          "alt": "Audience beside the Toronto Cultural Fusion screen"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/talk.webp",
+          "alt": "Panelist making the others laugh"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "Ethiopian Style Downtown",
+      "details": "Portrait session, Toronto, 2024",
+      "images": [
+        {
+          "url": "/images/photos/dundas/group.webp",
+          "alt": "Group in traditional Ethiopian dress among city lights"
+        },
+        {
+          "url": "/images/photos/dundas/sisters.webp",
+          "alt": "Four women in traditional dress at night"
+        },
+        {
+          "url": "/images/photos/dundas/grey-dress.webp",
+          "alt": "Woman in a grey dress with red embroidery"
+        },
+        {
+          "url": "/images/photos/dundas/friends.webp",
+          "alt": "Four friends in traditional dress and a tan suit"
+        },
+        {
+          "url": "/images/photos/dundas/trio.webp",
+          "alt": "Two women in white dresses with a man in a tan suit"
+        },
+        {
+          "url": "/images/photos/dundas/blue-dress.webp",
+          "alt": "Woman turning in a long blue dress"
+        },
+        {
+          "url": "/images/photos/dundas/laughter.webp",
+          "alt": "Three friends laughing in traditional dress"
+        },
+        {
+          "url": "/images/photos/dundas/suit.webp",
+          "alt": "Man in a tan suit on the square"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "Summer by the Lake",
+      "details": "Outdoor shoot, 2024",
+      "images": [
+        {
+          "url": "/images/photos/lake/chairs.webp",
+          "alt": "Two friends in folding chairs facing the beach"
+        },
+        {
+          "url": "/images/photos/lake/cheers.webp",
+          "alt": "Friends raising their cups on the beach"
+        },
+        {
+          "url": "/images/photos/lake/jersey.webp",
+          "alt": "Man in a basketball jersey on the sand"
+        },
+        {
+          "url": "/images/photos/lake/paddle.webp",
+          "alt": "Friends around a paddle board on the lake"
+        },
+        {
+          "url": "/images/photos/lake/afternoon.webp",
+          "alt": "Afternoon on the beach under a wide sky"
+        },
+        {
+          "url": "/images/photos/crew/saxophone.webp",
+          "alt": "Musician sitting on a stone wall by the lake"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Your event could be the next album",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

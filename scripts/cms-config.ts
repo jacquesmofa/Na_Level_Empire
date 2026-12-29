@@ -220,6 +220,11 @@ const LABELS: Record<string, Label> = {
   note: L('Short description'),
   awardsLabel: L('Title above the awards'),
   awards: L('Awards'),
+  video: L('Film file', 'A file in public/media/, like /media/two-ways-trailer.mp4'),
+  loop: L('Plays by itself', 'Silent and in a loop while on screen; otherwise visitors press play'),
+  playLabel: L('Play button (screen readers)'),
+  formats: L('Screens'),
+  ratio: L('Shape'),
   rawLabel: L('Label on the left (before)'),
   gradedLabel: L('Label on the right (after)'),
   // collections
@@ -265,6 +270,7 @@ const CONTEXT_LABELS: Record<string, Label> = {
   'cards.text': L('Card text'),
   'items.link': L('Tile link'),
   'occasions.services': L('Suggested services', 'Same words as the services in the contact form'),
+  'gallery.details': L('Place and date', 'e.g. Brampton, July 2024'),
   'works.role': L('Credit', 'e.g. Director'),
 };
 
@@ -300,7 +306,9 @@ const OPTION_LABELS: Record<string, string> = {
 const PAGE_LABELS: Record<PageId, string> = {
   home: 'Home',
   projects: 'Services',
+  content: 'Content creation',
   work: 'Films and awards',
+  gallery: 'Gallery',
   impact: 'Social Impact',
   careers: 'Careers',
   about: 'About',

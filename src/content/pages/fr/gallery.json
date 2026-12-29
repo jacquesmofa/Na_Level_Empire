@@ -1,0 +1,303 @@
+{
+  "seo": {
+    "title": "Photos d’événements | Na Level Empire Media",
+    "description": "Mariages, festivals, tournois et événements de cinéma photographiés par Na Level Empire Media à Toronto, à Brampton et ailleurs."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Albums d’événements",
+      "title": "NOUS Y",
+      "titleAccent": "ÉTIONS",
+      "text": "Mariages, défilés, matchs et soirées de cinéma. Choisissez un album, puis ouvrez une photo en plein écran."
+    },
+    {
+      "type": "gallery",
+      "title": "Carnaval des Caraïbes de Toronto",
+      "details": "Toronto, été 2024",
+      "images": [
+        {
+          "url": "/images/photos/caribana/troupe.webp",
+          "alt": "Troupe de carnaval en plumes vertes et turquoise"
+        },
+        {
+          "url": "/images/photos/caribana/float.webp",
+          "alt": "Costume géant orange et rose sur le parcours du défilé"
+        },
+        {
+          "url": "/images/photos/caribana/purple-band.webp",
+          "alt": "Sept masqueraders en violet et or"
+        },
+        {
+          "url": "/images/photos/caribana/feathers.webp",
+          "alt": "Deux hommes portant des ailes de plumes arc-en-ciel"
+        },
+        {
+          "url": "/images/photos/caribana/road.webp",
+          "alt": "Danseuses devant un camion de musique"
+        },
+        {
+          "url": "/images/photos/caribana/masqueraders.webp",
+          "alt": "Amies en plumes vives posant sur la route"
+        },
+        {
+          "url": "/images/photos/caribana/flags.webp",
+          "alt": "Drapeaux des Caraïbes et d’Afrique sur une clôture"
+        },
+        {
+          "url": "/images/photos/caribana/crowd.webp",
+          "alt": "La foule traversant le parc"
+        },
+        {
+          "url": "/images/photos/caribana/parade-route.webp",
+          "alt": "Familles et policiers le long du parcours"
+        },
+        {
+          "url": "/images/photos/caribana/truck.webp",
+          "alt": "Femme tenant un drapeau de la Jamaïque sur un camion du défilé"
+        },
+        {
+          "url": "/images/photos/caribana/lake-sunset.webp",
+          "alt": "Voiliers et silhouette de la ville au coucher du soleil"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "Mariages",
+      "details": "Région du Grand Toronto, 2025",
+      "images": [
+        {
+          "url": "/images/photos/weddings/couple.webp",
+          "alt": "Les mariés main dans la main au parc"
+        },
+        {
+          "url": "/images/photos/weddings/family.webp",
+          "alt": "Le couple en tenue traditionnelle avec tout le cortège"
+        },
+        {
+          "url": "/images/photos/weddings/party.webp",
+          "alt": "Les mariés et leurs garçons d’honneur devant la ville"
+        },
+        {
+          "url": "/images/photos/weddings/ceremony.webp",
+          "alt": "Le couple en tenue traditionnelle avec deux amis"
+        },
+        {
+          "url": "/images/photos/weddings/groom.webp",
+          "alt": "Le marié en noir avec ses garçons d’honneur en beige"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "Coupe d’Afrique des nations Canada",
+      "details": "Brampton, juillet 2024",
+      "images": [
+        {
+          "url": "/images/photos/african-cup/player.webp",
+          "alt": "Joueur du Cameroun souriant avant le match"
+        },
+        {
+          "url": "/images/photos/african-cup/flags.webp",
+          "alt": "Supporters du Cameroun tenant deux drapeaux au bord du terrain"
+        },
+        {
+          "url": "/images/photos/african-cup/cameroon-lineup.webp",
+          "alt": "L’équipe du Cameroun alignée avant le coup d’envoi"
+        },
+        {
+          "url": "/images/photos/african-cup/captains.webp",
+          "alt": "Les capitaines se saluent devant les arbitres"
+        },
+        {
+          "url": "/images/photos/african-cup/supporters.webp",
+          "alt": "Supporters rieurs dans les gradins"
+        },
+        {
+          "url": "/images/photos/african-cup/linesman.webp",
+          "alt": "Arbitre assistant levant son drapeau"
+        },
+        {
+          "url": "/images/photos/african-cup/somalia-team.webp",
+          "alt": "L’équipe de Somalie et ses supporters avec leur drapeau"
+        },
+        {
+          "url": "/images/photos/african-cup/congo-lineup.webp",
+          "alt": "Équipe en bleu et rouge posant avant le match"
+        },
+        {
+          "url": "/images/photos/african-cup/goalkeeper.webp",
+          "alt": "Gardien de but les bras ouverts sur le terrain d’entraînement"
+        },
+        {
+          "url": "/images/photos/african-cup/stands.webp",
+          "alt": "Gradins pleins un jour de match"
+        },
+        {
+          "url": "/images/photos/african-cup/coin-toss.webp",
+          "alt": "Tirage au sort entre le Cameroun et la Somalie"
+        },
+        {
+          "url": "/images/photos/african-cup/squad.webp",
+          "alt": "Joueurs du Cameroun, leur gardien devant eux"
+        },
+        {
+          "url": "/images/photos/african-cup/cameroon-team.webp",
+          "alt": "L’équipe du Cameroun sur le terrain"
+        },
+        {
+          "url": "/images/photos/african-cup/warm-up.webp",
+          "alt": "Joueurs en chasubles orange à l’échauffement"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "African Hub du TIFF",
+      "details": "Festival international du film de Toronto",
+      "images": [
+        {
+          "url": "/images/photos/tiff/stage.webp",
+          "alt": "Deux femmes en conversation à l’African Hub du TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/audience.webp",
+          "alt": "Salle comble à l’African Hub du TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/room.webp",
+          "alt": "Le public à l’écoute à l’African Hub du TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/red-carpet.webp",
+          "alt": "Elvis Tanwie sur le tapis rouge du TIFF"
+        },
+        {
+          "url": "/images/photos/tiff/evening.webp",
+          "alt": "Elvis Tanwie avec trois invités lors d’une soirée"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "Toronto Cultural Fusion",
+      "details": "Toronto, 30 juin 2024",
+      "images": [
+        {
+          "url": "/images/photos/cultural-fusion/dancers.webp",
+          "alt": "Deux femmes dansant sur la piste du défilé"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/panel.webp",
+          "alt": "Trois panélistes en discussion sur scène"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/runway.webp",
+          "alt": "Piste éclairée entre deux rangées d’invités"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/audience.webp",
+          "alt": "Public à côté de l’écran Toronto Cultural Fusion"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/talk.webp",
+          "alt": "Un panéliste fait rire les autres"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "gallery",
+      "title": "L’élégance éthiopienne au centre-ville",
+      "details": "Séance de portraits, Toronto, 2024",
+      "images": [
+        {
+          "url": "/images/photos/dundas/group.webp",
+          "alt": "Groupe en habits traditionnels éthiopiens parmi les lumières de la ville"
+        },
+        {
+          "url": "/images/photos/dundas/sisters.webp",
+          "alt": "Quatre femmes en habits traditionnels, la nuit"
+        },
+        {
+          "url": "/images/photos/dundas/grey-dress.webp",
+          "alt": "Femme en robe grise à broderies rouges"
+        },
+        {
+          "url": "/images/photos/dundas/friends.webp",
+          "alt": "Quatre amis en habits traditionnels et costume beige"
+        },
+        {
+          "url": "/images/photos/dundas/trio.webp",
+          "alt": "Deux femmes en robe blanche et un homme en costume beige"
+        },
+        {
+          "url": "/images/photos/dundas/blue-dress.webp",
+          "alt": "Femme tournoyant dans une longue robe bleue"
+        },
+        {
+          "url": "/images/photos/dundas/laughter.webp",
+          "alt": "Trois amis riant en habits traditionnels"
+        },
+        {
+          "url": "/images/photos/dundas/suit.webp",
+          "alt": "Homme en costume beige sur la place"
+        }
+      ],
+      "background": "dark"
+    },
+    {
+      "type": "gallery",
+      "title": "Un été au bord du lac",
+      "details": "Tournage en plein air, 2024",
+      "images": [
+        {
+          "url": "/images/photos/lake/chairs.webp",
+          "alt": "Deux amis assis face à la plage"
+        },
+        {
+          "url": "/images/photos/lake/cheers.webp",
+          "alt": "Des amis trinquent sur la plage"
+        },
+        {
+          "url": "/images/photos/lake/jersey.webp",
+          "alt": "Homme en maillot de basket sur le sable"
+        },
+        {
+          "url": "/images/photos/lake/paddle.webp",
+          "alt": "Des amis autour d’une planche à pagaie sur le lac"
+        },
+        {
+          "url": "/images/photos/lake/afternoon.webp",
+          "alt": "Après-midi à la plage sous un grand ciel"
+        },
+        {
+          "url": "/images/photos/crew/saxophone.webp",
+          "alt": "Musicien assis sur un muret au bord du lac"
+        }
+      ],
+      "background": "light"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Votre événement pourrait être le prochain album",
+      "text": "Dites-nous la date, le lieu et vos besoins. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Demander une soumission",
+          "link": "/contact"
+        },
+        {
+          "label": "Appeler le +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

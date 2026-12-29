@@ -27,7 +27,11 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <section className="py-20 md:py-28">
           <div className="wrap">
-            {block.label && <SectionLabel as="h2" className="mb-10">{block.label}</SectionLabel>}
+            {block.label && (
+              <SectionLabel as="h2" className="mb-10">
+                {block.label}
+              </SectionLabel>
+            )}
             <div className={`grid gap-x-7 gap-y-12 sm:grid-cols-2 ${cols(block.cards.length)}`}>
               {block.cards.map((card) => (
                 <CardShell key={card.title} card={card} className="rise">
@@ -65,7 +69,11 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <section className="bg-sand py-20 md:py-28">
           <div className="wrap">
-            {block.label && <SectionLabel as="h2" className="mb-12">{block.label}</SectionLabel>}
+            {block.label && (
+              <SectionLabel as="h2" className="mb-12">
+                {block.label}
+              </SectionLabel>
+            )}
             <ol
               className={`m-0 grid list-none gap-4 p-0 ${block.cards.length === 5 ? 'lg:grid-cols-5' : block.cards.length % 4 === 0 ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-2 lg:grid-cols-3'}`}
             >
@@ -93,7 +101,11 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <section className="py-20 md:py-28">
           <div className="wrap">
-            {block.label && <SectionLabel as="h2" className="mb-10">{block.label}</SectionLabel>}
+            {block.label && (
+              <SectionLabel as="h2" className="mb-10">
+                {block.label}
+              </SectionLabel>
+            )}
             <div className={`grid gap-4 sm:grid-cols-2 ${cols(block.cards.length)}`}>
               {block.cards.map((card) => (
                 <CardShell
@@ -115,7 +127,13 @@ export default function CardGridBlock({ block }: { block: SectionOf<'cardGrid'> 
       return (
         <section className="bg-sand py-20 md:py-28">
           <div className="wrap grid gap-12 lg:grid-cols-[0.32fr_1fr]">
-            <div>{block.label && <SectionLabel as="h2" className="lg:sticky lg:top-28">{block.label}</SectionLabel>}</div>
+            <div>
+              {block.label && (
+                <SectionLabel as="h2" className="lg:sticky lg:top-28">
+                  {block.label}
+                </SectionLabel>
+              )}
+            </div>
             <ul className="m-0 list-none p-0">
               {block.cards.map((card) => (
                 <li key={card.title} className="rise border-t border-gold/40 last:border-b">

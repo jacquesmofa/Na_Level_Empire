@@ -56,8 +56,8 @@
         "Ces bases m’ont mené au fauteuil de réalisateur. Pendant cinq ans, j’ai réalisé Bad Angel, une série de 312 épisodes diffusée à la CRTV, la télévision nationale du Cameroun. Il fallait porter une même histoire, sur des centaines d’épisodes, sans perdre ni le public ni l’équipe."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
-        "alt": "Réalisateur dans son fauteuil sur un plateau éclairé en rouge"
+        "url": "/images/photos/crew/set.webp",
+        "alt": "Elvis Tanwie sur un plateau avec un acteur"
       },
       "imageSide": "right",
       "background": "dark",
@@ -75,8 +75,8 @@
         "Quand vous nous confiez un film, un projet de télévision ou un événement, vous travaillez avec quelqu’un qui a exercé les métiers qu’il supervise aujourd’hui."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/33419097/pexels-photo-33419097.jpeg",
-        "alt": "Caméraman filmant un événement extérieur au crépuscule"
+        "url": "/images/photos/founder/award.webp",
+        "alt": "Elvis Tanwie reçoit un prix sur scène"
       },
       "imageSide": "left",
       "background": "light"
@@ -89,6 +89,45 @@
         "Je détiens la certification Project Management Professional (PMP), qui apporte à chaque production des normes reconnues de planification, de budget et de gestion des risques.",
         "Je termine aussi un baccalauréat en arts créatifs à l’Université Yorkville, et à la Town Centre Private School j’enseigne le cinéma, les arts visuels et les technologies de la communication en 12e année. La classe me garde proche de la prochaine génération de conteurs."
       ]
+    },
+    {
+      "type": "gallery",
+      "title": "Sur les plateaux, sur scène, sur la route",
+      "images": [
+        {
+          "url": "/images/photos/founder/jury.webp",
+          "alt": "Elvis Tanwie sur scène avec des membres du jury du festival Yarha"
+        },
+        {
+          "url": "/images/photos/tiff/red-carpet.webp",
+          "alt": "Elvis Tanwie sur le tapis rouge du TIFF"
+        },
+        {
+          "url": "/images/photos/crew/boat.webp",
+          "alt": "Elvis Tanwie filme depuis un bateau"
+        },
+        {
+          "url": "/images/photos/founder/embassy.webp",
+          "alt": "Elvis Tanwie avec un diplomate canadien, entre les drapeaux du Canada et du Cameroun"
+        },
+        {
+          "url": "/images/photos/crew/workshop.webp",
+          "alt": "Elvis Tanwie avec un groupe de jeunes bénévoles"
+        },
+        {
+          "url": "/images/photos/founder/africa-map.webp",
+          "alt": "Elvis Tanwie devant une carte de l’Afrique"
+        },
+        {
+          "url": "/images/photos/tiff/evening.webp",
+          "alt": "Elvis Tanwie avec trois invités lors d’une soirée"
+        },
+        {
+          "url": "/images/photos/crew/team.webp",
+          "alt": "Elvis Tanwie avec son équipe en t-shirts Na Level Empire"
+        }
+      ],
+      "background": "light"
     },
     {
       "type": "quote",

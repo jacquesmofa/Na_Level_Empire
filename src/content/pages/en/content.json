@@ -1,0 +1,139 @@
+{
+  "seo": {
+    "title": "Content Creation, YouTube & AI Video | Na Level Empire Media",
+    "description": "Content creation in Toronto: YouTube videos, shorts, podcasts, brand visuals and AI-assisted production, directed by an award-winning filmmaker."
+  },
+  "sections": [
+    {
+      "type": "pageHeader",
+      "eyebrow": "Content Creation",
+      "title": "FEED YOUR",
+      "titleAccent": "CHANNELS",
+      "text": "Videos and visuals made for YouTube, social media and the web. Filmed with a crew, built with AI tools, or both.",
+      "buttons": [
+        {
+          "label": "Plan My Content",
+          "link": "/contact"
+        }
+      ]
+    },
+    {
+      "type": "formats",
+      "label": "One Shoot",
+      "title": "One shoot, every screen",
+      "text": "We frame each shot so it works everywhere. Pick a screen and watch the same picture change shape.",
+      "image": {
+        "url": "/images/photos/caribana/troupe.webp",
+        "alt": "Carnival troupe in green and turquoise feathers"
+      },
+      "formats": [
+        {
+          "name": "YouTube and website",
+          "ratio": "16:9",
+          "text": "Episodes, interviews, trailers and event films."
+        },
+        {
+          "name": "Shorts, Reels and TikTok",
+          "ratio": "9:16",
+          "text": "Vertical clips that fill the phone."
+        },
+        {
+          "name": "Feed posts",
+          "ratio": "4:5",
+          "text": "Photos and clips for Instagram and Facebook."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "style": "perks",
+      "label": "What We Make",
+      "cards": [
+        {
+          "icon": "play",
+          "title": "YouTube Videos",
+          "text": "Scripting, filming, editing and thumbnails for a channel that keeps its rhythm."
+        },
+        {
+          "icon": "camera",
+          "title": "Short Clips",
+          "text": "Reels, Shorts and TikTok videos cut from your events, talks and longer films."
+        },
+        {
+          "icon": "live",
+          "title": "Podcasts and Talk Shows",
+          "text": "Filmed conversations with clean sound and several cameras."
+        },
+        {
+          "icon": "film",
+          "title": "AI-Assisted Video",
+          "text": "Animated scenes, visual effects and backgrounds that would cost too much to film."
+        },
+        {
+          "icon": "stack",
+          "title": "Brand and Product Visuals",
+          "text": "Photos, posters and short ads for launches, sales and campaigns."
+        },
+        {
+          "icon": "team",
+          "title": "Subtitles and Versions",
+          "text": "English and French subtitles, and a version for each platform."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "How We Use AI",
+      "title": "A director first, then the tools",
+      "paragraphs": [
+        "AI can draw a scene in minutes. It cannot decide which story is worth telling, or what your audience will feel. That part stays with people.",
+        "Every project starts with a script and a visual plan you approve. We then choose what to film and what to create with AI, and you review the result before it goes online."
+      ],
+      "image": {
+        "url": "/images/photos/crew/boat.webp",
+        "alt": "Elvis Tanwie filming from a boat"
+      },
+      "imageSide": "left",
+      "background": "light"
+    },
+    {
+      "type": "cardGrid",
+      "style": "pillars",
+      "label": "From Idea to Upload",
+      "cards": [
+        {
+          "title": "Plan",
+          "text": "Your audience, your message and a list of episodes or posts."
+        },
+        {
+          "title": "Create",
+          "text": "Filming, AI-assisted scenes, or a mix of both."
+        },
+        {
+          "title": "Finish",
+          "text": "Editing, colour, sound, subtitles and thumbnails."
+        },
+        {
+          "title": "Deliver",
+          "text": "Files ready for each platform, named and organized."
+        }
+      ]
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "What should your next video say?",
+      "text": "Tell us the date, the place and what you need. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Quote",
+          "link": "/contact"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

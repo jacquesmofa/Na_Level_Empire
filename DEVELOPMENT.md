@@ -105,6 +105,18 @@ docs/template-repo.md      starting another client's site from this one
 5. **Design stays identical** unless the owner approves; visual changes ship
    with before/after screenshots in the PR.
 
+## Real photos and films (28 Dec 2026)
+
+- The client's own photos live in `public/images/photos/<album>/<name>.webp` (1800 px) with a
+  `<name>-sm.webp` (800 px) beside each. Their sizes are listed in `src/content/photo-sizes.json`
+  ("/images/photos/….webp": [width, height]); add a line for every new photo, or it loads without a
+  phone version and albums cannot keep its shape.
+- Films in the site's own player: `public/media/*.mp4`, each under 25 MB (Cloudflare's limit per file).
+  The Two Ways trailer moves to YouTube once the company has a channel.
+- New sections: `cinema` (trailer or silent loop), `formats` (one picture, every screen), albums
+  (`gallery` with a title). A page with more than three titled albums gets its album covers in the header.
+- Photo captions: none. The album title says what the event is.
+
 ## Images
 
 - Content stores the plain Cloudinary URL plus `alt`. Zod accepts only

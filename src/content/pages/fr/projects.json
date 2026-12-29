@@ -20,8 +20,8 @@
         {
           "name": "Mariages",
           "image": {
-            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
-            "alt": "Mariés souriants pendant leur cérémonie"
+            "url": "/images/photos/weddings/family.webp",
+            "alt": "Le couple en tenue traditionnelle avec tout le cortège"
           },
           "services": [
             "Captation et enregistrement",
@@ -46,8 +46,8 @@
         {
           "name": "Congrès et sommets",
           "image": {
-            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
-            "alt": "Femme parlant au micro lors d’un congrès"
+            "url": "/images/photos/tiff/audience.webp",
+            "alt": "Salle comble à l’African Hub du TIFF"
           },
           "services": [
             "Son et éclairage de scène",
@@ -59,8 +59,8 @@
         {
           "name": "Colloques et ateliers",
           "image": {
-            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
-            "alt": "Caméra filmant des conférenciers"
+            "url": "/images/photos/cultural-fusion/panel.webp",
+            "alt": "Trois panélistes en discussion sur scène"
           },
           "services": [
             "Son et éclairage de scène",
@@ -72,8 +72,8 @@
         {
           "name": "Galas et remises de prix",
           "image": {
-            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
-            "alt": "Salle de gala, tables aux chandelles et lumières de scène"
+            "url": "/images/photos/founder/jury.webp",
+            "alt": "Elvis Tanwie sur scène avec des membres du jury du festival Yarha"
           },
           "services": [
             "Son et éclairage de scène",
@@ -85,8 +85,8 @@
         {
           "name": "Festivals et événements culturels",
           "image": {
-            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
-            "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
+            "url": "/images/photos/caribana/float.webp",
+            "alt": "Costume géant orange et rose sur le parcours du défilé"
           },
           "services": [
             "Son et éclairage de scène",
@@ -96,10 +96,23 @@
           ]
         },
         {
+          "name": "Sports et tournois",
+          "image": {
+            "url": "/images/photos/african-cup/captains.webp",
+            "alt": "Les capitaines se saluent devant les arbitres"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Montage et postproduction",
+            "Contenu pour YouTube et réseaux sociaux"
+          ]
+        },
+        {
           "name": "Programmes communautaires",
           "image": {
-            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
-            "alt": "Danseurs lors d’une fête communautaire en plein air"
+            "url": "/images/photos/african-cup/supporters.webp",
+            "alt": "Supporters rieurs dans les gradins"
           },
           "services": [
             "Son et éclairage de scène",
@@ -122,8 +135,8 @@
           "title": "Être entendu et vu",
           "text": "Microphones, haut-parleurs, mixage du son et éclairage de scène, avec techniciens. Clients types : Groupes communautaires, écoles, congrès.",
           "image": {
-            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
-            "alt": "Femme parlant dans un microphone"
+            "url": "/images/photos/cultural-fusion/talk.webp",
+            "alt": "Un panéliste fait rire les autres"
           },
           "link": "/contact"
         },
@@ -142,18 +155,38 @@
           "title": "Garder une trace",
           "text": "Captation vidéo d’événements, enregistrement audio, montage et postproduction. Clients types : Familles, groupes culturels, institutions.",
           "image": {
-            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
-            "alt": "Caméraman dans les coulisses"
+            "url": "/images/photos/crew/filming.webp",
+            "alt": "L’équipe Na Level Empire filme une conférence"
           },
           "link": "/contact"
+        },
+        {
+          "icon": "play",
+          "title": "Nourrir vos chaînes",
+          "text": "Vidéos, formats courts et visuels pour YouTube et les réseaux sociaux, y compris avec l’aide de l’IA. Clients types : Entrepreneurs, artistes, églises, marques.",
+          "image": {
+            "url": "/images/photos/dundas/trio.webp",
+            "alt": "Deux femmes en robe blanche et un homme en costume beige"
+          },
+          "link": "/content-creation"
+        },
+        {
+          "icon": "film",
+          "title": "Raconter une histoire à l’écran",
+          "text": "Longs métrages, séries et documentaires, du scénario au montage final. Clients types : Producteurs, diffuseurs, bailleurs de fonds culturels.",
+          "image": {
+            "url": "/images/photos/films/two-ways-still.webp",
+            "alt": "Deux hommes en désaccord, scène de Two Ways"
+          },
+          "link": "/work"
         },
         {
           "icon": "film",
           "title": "Expliquer ou faire connaître votre travail",
           "text": "Vidéos promotionnelles, de formation et documentaires. Clients types : Petites entreprises, OBNL, éducateurs.",
           "image": {
-            "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
-            "alt": "Entrevue documentaire filmée en extérieur"
+            "url": "/images/photos/crew/boat.webp",
+            "alt": "Elvis Tanwie filme depuis un bateau"
           },
           "link": "/contact"
         },
@@ -162,8 +195,8 @@
           "title": "Organiser tout l’événement",
           "text": "Planification complète, recherche de salle, budget, gestion des fournisseurs (traiteur, décor, divertissement), inscriptions, logistique sur place et rapport après l’événement. Clients types : Congrès, galas, mariages, ateliers.",
           "image": {
-            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
-            "alt": "Salle de gala sous les projecteurs"
+            "url": "/images/photos/cultural-fusion/runway.webp",
+            "alt": "Piste éclairée entre deux rangées d’invités"
           },
           "link": "/contact"
         },
@@ -185,8 +218,8 @@
       "title": "Voyez ce que change la finition",
       "text": "Faites glisser la poignée. À gauche, l’image neutre que la caméra enregistre. À droite, la même image après l’étalonnage des couleurs.",
       "image": {
-        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
-        "alt": "Caméraman avec un casque vérifiant son plan"
+        "url": "/images/photos/caribana/masqueraders.webp",
+        "alt": "Amies en plumes vives posant sur la route"
       },
       "rawLabel": "Sortie de caméra",
       "gradedLabel": "Finie"
@@ -232,8 +265,8 @@
         "Notre fondateur, Elvis Tanwie, a réalisé Bad Angel, une série télévisée de 312 épisodes, pendant cinq ans et a mené plus de cinquante projets."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
-        "alt": "Chaise de réalisateur sur un plateau rouge"
+        "url": "/images/photos/crew/set.webp",
+        "alt": "Elvis Tanwie sur un plateau avec un acteur"
       },
       "imageSide": "left",
       "background": "dark",
@@ -251,8 +284,8 @@
         "Ailleurs au Canada, nous planifions et montons à partir de Toronto et travaillons avec des équipes locales sur place lorsque c’est possible. Cela réduit les frais de déplacement et donne du travail à la communauté d’accueil."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-        "alt": "Silhouette de Toronto et la tour CN la nuit"
+        "url": "/images/photos/crew/cn-tower.webp",
+        "alt": "La Tour CN sous un ciel du soir"
       },
       "imageSide": "right",
       "background": "light"

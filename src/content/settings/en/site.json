@@ -17,16 +17,20 @@
       "link": "/services"
     },
     {
+      "label": "Content Creation",
+      "link": "/content-creation"
+    },
+    {
       "label": "Films & Awards",
       "link": "/work"
     },
     {
-      "label": "Social Impact",
-      "link": "/impact"
+      "label": "Gallery",
+      "link": "/gallery"
     },
     {
-      "label": "Careers",
-      "link": "/careers"
+      "label": "Social Impact",
+      "link": "/impact"
     },
     {
       "label": "About",
@@ -49,8 +53,16 @@
         "link": "/services"
       },
       {
+        "label": "Content Creation",
+        "link": "/content-creation"
+      },
+      {
         "label": "Films & Awards",
         "link": "/work"
+      },
+      {
+        "label": "Gallery",
+        "link": "/gallery"
       },
       {
         "label": "Social Impact",
@@ -79,6 +91,7 @@
       "Live Streaming",
       "Event Filming",
       "Editing & Post-Production",
+      "Content Creation",
       "Promotional & Training Videos",
       "Documentaries",
       "Event Management",

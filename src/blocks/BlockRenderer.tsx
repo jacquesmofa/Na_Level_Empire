@@ -3,10 +3,13 @@ import { getJobs, getNews, getProjects, getTeam, getVideos, type Section, type S
 import { useLocale } from '@/lib/locale';
 import CallToActionBlock from './CallToActionBlock';
 import CardGridBlock from './CardGridBlock';
+import CinemaBlock from './CinemaBlock';
 import CoverageBlock from './CoverageBlock';
 import FilmographyBlock from './FilmographyBlock';
 import FormBlock from './FormBlock';
+import FormatsBlock from './FormatsBlock';
 import GalleryBlock from './GalleryBlock';
+import AlbumIndex from './AlbumIndex';
 import GradeSliderBlock from './GradeSliderBlock';
 import HeroBlock from './HeroBlock';
 import JobsListBlock from './JobsListBlock';
@@ -33,12 +36,16 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
   const grid = gridIndex >= 0 ? sections[gridIndex] : undefined;
   const filterHostIndex = grid?.type === 'projectsGrid' && grid.showFilters !== false && sections[gridIndex - 1]?.type === 'pageHeader' ? gridIndex - 1 : -1;
 
+  const albums = sections.flatMap((s) => (s.type === 'gallery' && s.title ? [s] : []));
+
   const render = (s: Section, i: number): ReactNode => {
     switch (s.type) {
       case 'hero':
         return <HeroBlock block={s} />;
       case 'pageHeader':
-        return <PageHeaderBlock block={s} below={i === filterHostIndex ? <ProjectsFilterBar /> : undefined} />;
+        return (
+          <PageHeaderBlock block={s} below={i === filterHostIndex ? <ProjectsFilterBar /> : i === 0 && albums.length > 3 ? <AlbumIndex albums={albums} /> : undefined} />
+        );
       case 'richText':
         return <RichTextBlock block={s} />;
       case 'quote':
@@ -51,6 +58,10 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
         return <TextImageBlock block={s} />;
       case 'gallery':
         return <GalleryBlock block={s} />;
+      case 'cinema':
+        return <CinemaBlock block={s} />;
+      case 'formats':
+        return <FormatsBlock block={s} />;
       case 'video':
         return <VideoBlock block={s} />;
       case 'partners':

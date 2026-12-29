@@ -20,8 +20,8 @@
         {
           "name": "Weddings",
           "image": {
-            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
-            "alt": "Smiling bride and groom during their wedding ceremony"
+            "url": "/images/photos/weddings/family.webp",
+            "alt": "Couple in traditional dress with the whole wedding party"
           },
           "services": [
             "Event Filming & Recording",
@@ -46,8 +46,8 @@
         {
           "name": "Conferences & Summits",
           "image": {
-            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
-            "alt": "Woman speaking into a microphone at a conference"
+            "url": "/images/photos/tiff/audience.webp",
+            "alt": "Full room at the African Hub at TIFF"
           },
           "services": [
             "Sound & Stage Lighting",
@@ -59,8 +59,8 @@
         {
           "name": "Symposiums & Workshops",
           "image": {
-            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
-            "alt": "Camera filming speakers at a conference"
+            "url": "/images/photos/cultural-fusion/panel.webp",
+            "alt": "Three panelists talking on stage"
           },
           "services": [
             "Sound & Stage Lighting",
@@ -72,8 +72,8 @@
         {
           "name": "Galas & Award Ceremonies",
           "image": {
-            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
-            "alt": "Gala hall with candlelit tables and stage lights"
+            "url": "/images/photos/founder/jury.webp",
+            "alt": "Elvis Tanwie on stage with fellow jury members at the Yarha festival"
           },
           "services": [
             "Sound & Stage Lighting",
@@ -85,8 +85,8 @@
         {
           "name": "Festivals & Cultural Events",
           "image": {
-            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
-            "alt": "Woman dancing in traditional dress at a cultural festival"
+            "url": "/images/photos/caribana/float.webp",
+            "alt": "Giant orange and pink carnival costume on the parade route"
           },
           "services": [
             "Sound & Stage Lighting",
@@ -96,10 +96,23 @@
           ]
         },
         {
+          "name": "Sports & Tournaments",
+          "image": {
+            "url": "/images/photos/african-cup/captains.webp",
+            "alt": "Captains greeting each other before the referees"
+          },
+          "services": [
+            "Event Filming & Recording",
+            "Live Streaming",
+            "Editing & Post-Production",
+            "Content for YouTube and Social Media"
+          ]
+        },
+        {
           "name": "Community Programs",
           "image": {
-            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
-            "alt": "Dancers at an outdoor community celebration"
+            "url": "/images/photos/african-cup/supporters.webp",
+            "alt": "Laughing supporters in the stands"
           },
           "services": [
             "Sound & Stage Lighting",
@@ -122,8 +135,8 @@
           "title": "Be Heard and Seen",
           "text": "Microphones, speakers, sound mixing and stage lighting, with operators. Typical clients: Community groups, schools, conferences.",
           "image": {
-            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
-            "alt": "Woman speaking into a microphone"
+            "url": "/images/photos/cultural-fusion/talk.webp",
+            "alt": "Panelist making the others laugh"
           },
           "link": "/contact"
         },
@@ -142,18 +155,38 @@
           "title": "Keep a Record",
           "text": "Event filming, audio recording, editing and post-production. Typical clients: Families, cultural groups, institutions.",
           "image": {
-            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
-            "alt": "Camera operator behind the scenes"
+            "url": "/images/photos/crew/filming.webp",
+            "alt": "Na Level Empire crew filming a conference"
           },
           "link": "/contact"
+        },
+        {
+          "icon": "play",
+          "title": "Feed Your Channels",
+          "text": "Videos, shorts and visuals for YouTube and social media, including AI-assisted production. Typical clients: Entrepreneurs, artists, churches, brands.",
+          "image": {
+            "url": "/images/photos/dundas/trio.webp",
+            "alt": "Two women in white dresses with a man in a tan suit"
+          },
+          "link": "/content-creation"
+        },
+        {
+          "icon": "film",
+          "title": "Tell a Story on Screen",
+          "text": "Feature films, series and documentaries, from the script to the final cut. Typical clients: Producers, broadcasters, cultural funders.",
+          "image": {
+            "url": "/images/photos/films/two-ways-still.webp",
+            "alt": "Two men arguing, scene from Two Ways"
+          },
+          "link": "/work"
         },
         {
           "icon": "film",
           "title": "Explain or Promote Your Work",
           "text": "Promotional, training and documentary videos. Typical clients: Small businesses, non-profits, educators.",
           "image": {
-            "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
-            "alt": "Documentary interview being filmed outdoors"
+            "url": "/images/photos/crew/boat.webp",
+            "alt": "Elvis Tanwie filming from a boat"
           },
           "link": "/contact"
         },
@@ -162,8 +195,8 @@
           "title": "Run the Whole Event",
           "text": "Full planning, venue sourcing, budgeting, vendor management (catering, decor, entertainment), registration, on-site logistics and a post-event report. Typical clients: Conferences, galas, weddings, workshops.",
           "image": {
-            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
-            "alt": "Gala venue with stage lights"
+            "url": "/images/photos/cultural-fusion/runway.webp",
+            "alt": "Lit runway between two rows of guests"
           },
           "link": "/contact"
         },
@@ -185,8 +218,8 @@
       "title": "See what finishing does",
       "text": "Drag the handle. On the left, the flat picture a camera records. On the right, the same picture after colour grading.",
       "image": {
-        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
-        "alt": "Camera operator with headphones checking his shot"
+        "url": "/images/photos/caribana/masqueraders.webp",
+        "alt": "Friends in bright feathers posing on the road"
       },
       "rawLabel": "From the camera",
       "gradedLabel": "Finished"
@@ -232,8 +265,8 @@
         "Our founder, Elvis Tanwie, directed Bad Angel, a 312-episode television drama, over five years and has led more than fifty projects."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/30714259/pexels-photo-30714259.jpeg",
-        "alt": "Director’s chair on a red film set"
+        "url": "/images/photos/crew/set.webp",
+        "alt": "Elvis Tanwie on set with an actor"
       },
       "imageSide": "left",
       "background": "dark",
@@ -251,8 +284,8 @@
         "Elsewhere in Canada, we plan and edit from Toronto and work with local crews on site where we can. That keeps travel costs down and puts work into the host community."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-        "alt": "Toronto skyline and CN Tower at night"
+        "url": "/images/photos/crew/cn-tower.webp",
+        "alt": "CN Tower under an evening sky"
       },
       "imageSide": "right",
       "background": "light"

@@ -11,12 +11,18 @@
       "titleAccent": "TRAINING"
     },
     {
-      "type": "richText",
-      "width": "narrow",
+      "type": "textImage",
+      "title": "A real place on a real crew",
       "paragraphs": [
         "On every production, at least one paid trainee has a real role on the crew, with a named mentor. You work beside camera operators, sound engineers, lighting technicians and editors, and you get a credit for the work.",
         "Whether you have experience or are taking your first step into the industry, tell us about yourself through the contact form and choose “Careers / Training”."
-      ]
+      ],
+      "image": {
+        "url": "/images/photos/crew/team.webp",
+        "alt": "Elvis Tanwie with his crew in Na Level Empire shirts"
+      },
+      "imageSide": "right",
+      "background": "light"
     },
     {
       "type": "cardGrid",

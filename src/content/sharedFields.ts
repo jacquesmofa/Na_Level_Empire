@@ -37,6 +37,9 @@ export const SHARED_KEYS = new Set([
   'navOrder',
   'value',
   'suffix',
+  'video',
+  'loop',
+  'ratio',
   'watermark',
   'initials',
 ]);

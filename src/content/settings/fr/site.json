@@ -17,16 +17,20 @@
       "link": "/services"
     },
     {
+      "label": "Création de contenu",
+      "link": "/content-creation"
+    },
+    {
       "label": "Films et prix",
       "link": "/work"
     },
     {
-      "label": "Impact social",
-      "link": "/impact"
+      "label": "Galerie",
+      "link": "/gallery"
     },
     {
-      "label": "Carrières",
-      "link": "/careers"
+      "label": "Impact social",
+      "link": "/impact"
     },
     {
       "label": "À propos",
@@ -49,8 +53,16 @@
         "link": "/services"
       },
       {
+        "label": "Création de contenu",
+        "link": "/content-creation"
+      },
+      {
         "label": "Films et prix",
         "link": "/work"
+      },
+      {
+        "label": "Galerie",
+        "link": "/gallery"
       },
       {
         "label": "Impact social",
@@ -79,6 +91,7 @@
       "Diffusion en direct",
       "Captation d’événements",
       "Montage et postproduction",
+      "Création de contenu",
       "Vidéos promotionnelles et de formation",
       "Documentaires",
       "Gestion d’événements",

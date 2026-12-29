@@ -18,7 +18,9 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | Business hours | `settings/{en,fr}/site.json` → contact.hours (empty = hidden) | Hours, if the client wants them shown |
 | Social media links | `settings/{en,fr}/site.json` → social (empty = hidden) | Profile links when the accounts exist (none yet, 26 Dec) |
 | Legal pages (privacy, terms) | footer column shows contact details instead | Privacy policy when one is written |
-| **Founder photo** and the company's own event photos (weddings, conferences, festival, sets) | Home, Films & Awards, About, Founder and the event planner use stock photos | The client says he has many: once received, add an album with the `gallery` section (event name as its label, no caption per photo) and replace the stock |
+| Received 28 Dec 2026: 71 of the client’s photos, 2 films and 3 posters are in place (7 albums on /gallery) | `public/images/photos/`, `public/media/` | Confirm the album names, places and dates (taken from the folder names and the camera dates), and that the people shown agree to be on the site |
+| Trailer credits | Two Ways trailer, home and /work | Confirm the permission of Desiree Sonya Production to show the trailer |
+| Content creation page | /content-creation | The CEO to confirm the six offers and the way AI is described |
 | Film posters or stills (Bad Angel, Ride My Wrongs, The Decision, Chasing Tails, Night in the Grass Field, Two Ways) | Films are shown as title cards without pictures | Stills, plus release years for the four films without one |
 | Which 13 international awards | Films & Awards lists the 4 named in the CEO profile | Full list if the client wants it |
 
@@ -34,7 +36,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | What | Where | Action |
 | --- | --- | --- |
 | Logo: real file received 27 Dec 2026 | `public/images/brand/` (nle-logo-full, nle-crest cut from it) | Done |
-| All photos are licence-free Pexels stock photos (none used on another studio site) | every `image`, `reel` field | Replace with the company's own photos as they arrive |
+| A few licence-free Pexels stock photos remain: Birthdays (event planner), “Reach People Who Cannot Attend” and “Do It Yourself” (service cards) | home.json, projects.json | A birthday, a live-streaming desk and the rental equipment, photographed by the company |
 
 ## Language
 

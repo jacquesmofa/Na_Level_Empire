@@ -523,6 +523,44 @@ collections:
                     i18n: true
                     widget: string
                     maxlength: 60
+                  - name: title
+                    label: Title
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: details
+                    label: Place and date
+                    hint: "e.g. Brampton, July 2024"
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 120
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 400
+                  - name: button
+                    label: Button
+                    required: false
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: label
+                        label: Label
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: link
+                        label: Link
+                        hint: "A page of this site like /contact, or a full https:// address"
+                        i18n: duplicate
+                        widget: string
+                        pattern:
+                          - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                          - "Use a site path like /contact or a full https:// link"
                   - name: images
                     label: Images
                     i18n: true
@@ -1401,6 +1439,23 @@ collections:
                         i18n: true
                         widget: string
                         maxlength: 80
+                      - name: image
+                        label: Image
+                        required: false
+                        i18n: true
+                        widget: object
+                        fields:
+                          - name: url
+                            label: Image file
+                            widget: image
+                            i18n: duplicate
+                            hint: "Choose or upload in Cloudinary (folder nlem)"
+                          - name: alt
+                            label: Image description
+                            hint: "What the image shows, for people using screen readers (required)"
+                            widget: string
+                            i18n: true
+                            maxlength: 150
                   - name: awardsLabel
                     label: Title above the awards
                     required: false
@@ -1476,14 +1531,166 @@ collections:
                     i18n: true
                     widget: string
                     maxlength: 30
+              - name: cinema
+                label: "Film (own player)"
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 500
+                  - name: video
+                    label: Film file
+                    hint: "A file in public/media/, like /media/two-ways-trailer.mp4"
+                    i18n: duplicate
+                    widget: string
+                    pattern:
+                      - "^\\/media\\/[\\w-]+\\.mp4$"
+                      - "Use a site path like /contact or a full https:// link"
+                  - name: image
+                    label: Image
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: loop
+                    label: Plays by itself
+                    hint: "Silent and in a loop while on screen; otherwise visitors press play"
+                    i18n: duplicate
+                    widget: boolean
+                    default: false
+                  - name: playLabel
+                    label: "Play button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: button
+                    label: Button
+                    required: false
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: label
+                        label: Label
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: link
+                        label: Link
+                        hint: "A page of this site like /contact, or a full https:// address"
+                        i18n: duplicate
+                        widget: string
+                        pattern:
+                          - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                          - "Use a site path like /contact or a full https:// link"
+              - name: formats
+                label: "One shoot, every screen"
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 400
+                  - name: image
+                    label: Image
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: formats
+                    label: Screens
+                    i18n: true
+                    widget: list
+                    min: 2
+                    max: 4
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: ratio
+                        label: Shape
+                        i18n: duplicate
+                        widget: select
+                        options:
+                          - label: "16:9"
+                            value: "16:9"
+                          - label: "9:16"
+                            value: "9:16"
+                          - label: "1:1"
+                            value: "1:1"
+                          - label: "4:5"
+                            value: "4:5"
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 160
       - name: projects
         label: Services
         file: src/content/pages/{{locale}}/projects.json
         i18n: true
         fields: *shared1
+      - name: content
+        label: Content creation
+        file: src/content/pages/{{locale}}/content.json
+        i18n: true
+        fields: *shared1
       - name: work
         label: Films and awards
         file: src/content/pages/{{locale}}/work.json
+        i18n: true
+        fields: *shared1
+      - name: gallery
+        label: Gallery
+        file: src/content/pages/{{locale}}/gallery.json
         i18n: true
         fields: *shared1
       - name: impact

@@ -40,6 +40,19 @@
       ]
     },
     {
+      "type": "cinema",
+      "label": "Bande-annonce",
+      "title": "Two Ways",
+      "text": "Un long métrage réalisé par Elvis Tanwie, avec Syriette Che, Epule Jeffrey et Mayohchu Atem-Ebai. Une production de Desiree Sonya Production.",
+      "video": "/media/two-ways-trailer.mp4",
+      "image": {
+        "url": "/images/photos/films/two-ways-field.webp",
+        "alt": "Des enfants jouent dans l’herbe haute, scène de Two Ways"
+      },
+      "loop": false,
+      "playLabel": "Lire la bande-annonce de Two Ways"
+    },
+    {
       "type": "filmography",
       "title": "Les films",
       "text": "« Mon travail de création revient toujours aux gens et aux lieux qui m’ont formé. » Elvis Tanwie",
@@ -48,7 +61,11 @@
           "title": "Bad Angel",
           "genre": "Série télé, 312 épisodes",
           "role": "Réalisation : Elvis Tanwie",
-          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun."
+          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun.",
+          "image": {
+            "url": "/images/photos/films/bad-angel.webp",
+            "alt": "Les acteurs de la série Bad Angel"
+          }
         },
         {
           "title": "Ride My Wrongs",
@@ -74,7 +91,11 @@
         {
           "title": "Two Ways",
           "genre": "Long métrage",
-          "role": "Réalisation : Elvis Tanwie"
+          "role": "Réalisation : Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/two-ways-still.webp",
+            "alt": "Deux hommes en désaccord, scène de Two Ways"
+          }
         },
         {
           "title": "Between the Mortar and the Camera",
@@ -86,7 +107,11 @@
           "title": "Heart Beats in Exile",
           "genre": "Long métrage, en développement",
           "role": "Un film d’Elvis Tanwie",
-          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir."
+          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir.",
+          "image": {
+            "url": "/images/photos/films/heart-beats.webp",
+            "alt": "Affiche du film Heart Beats in Exile"
+          }
         }
       ],
       "awardsLabel": "Prix choisis",
@@ -114,6 +139,19 @@
       ]
     },
     {
+      "type": "cinema",
+      "label": "ZAFAA Awards, Londres, 2018",
+      "title": "Meilleur réalisateur",
+      "text": "L’un des 13 prix internationaux derrière ce nom.",
+      "video": "/media/zafaa-trophy.mp4",
+      "image": {
+        "url": "/images/photos/films/zafaa.webp",
+        "alt": "Trophée doré ZAFAA du meilleur réalisateur"
+      },
+      "loop": true,
+      "playLabel": "Lire"
+    },
+    {
       "type": "textImage",
       "label": "En développement",
       "title": "Heart Beats in Exile",
@@ -122,8 +160,8 @@
         "« Je veux que ses voisins sortent et regardent autrement la personne qui conduit le taxi, qui nettoie le bureau ou qui attend seule à la clinique. Et je veux que nos enfants sachent ce qu’il a fallu pour les amener jusqu’ici, et combien d’amour il y avait là-dedans. »"
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/30831616/pexels-photo-30831616.jpeg",
-        "alt": "Silhouette de Toronto et la tour CN la nuit"
+        "url": "/images/photos/films/heart-beats.webp",
+        "alt": "Affiche du film Heart Beats in Exile"
       },
       "imageSide": "right",
       "background": "light",

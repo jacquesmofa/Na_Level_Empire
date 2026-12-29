@@ -56,8 +56,8 @@
         "That grounding carried me into the director’s chair. Over five years, I directed Bad Angel, a 312-episode drama broadcast on Cameroon’s national television network, CRTV. It meant sustaining one story, across hundreds of episodes, without losing the audience or the crew."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
-        "alt": "Director in his chair on a red-lit film set"
+        "url": "/images/photos/crew/set.webp",
+        "alt": "Elvis Tanwie on set with an actor"
       },
       "imageSide": "right",
       "background": "dark",
@@ -75,8 +75,8 @@
         "When you bring us a film, a television project or a live event, you work with someone who has done the jobs he now oversees."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/33419097/pexels-photo-33419097.jpeg",
-        "alt": "Camera operator filming an outdoor event at dusk"
+        "url": "/images/photos/founder/award.webp",
+        "alt": "Elvis Tanwie receiving an award on stage"
       },
       "imageSide": "left",
       "background": "light"
@@ -89,6 +89,45 @@
         "I hold the Project Management Professional (PMP) certification, which brings recognized standards for planning, budgeting and risk to every production.",
         "I am also completing a Bachelor of Creative Arts at Yorkville University, and at Town Centre Private School I teach Grade 12 film studies, visual arts and communications technology. The classroom keeps me close to the next generation of storytellers."
       ]
+    },
+    {
+      "type": "gallery",
+      "title": "On set, on stage, on the road",
+      "images": [
+        {
+          "url": "/images/photos/founder/jury.webp",
+          "alt": "Elvis Tanwie on stage with fellow jury members at the Yarha festival"
+        },
+        {
+          "url": "/images/photos/tiff/red-carpet.webp",
+          "alt": "Elvis Tanwie on the red carpet at TIFF"
+        },
+        {
+          "url": "/images/photos/crew/boat.webp",
+          "alt": "Elvis Tanwie filming from a boat"
+        },
+        {
+          "url": "/images/photos/founder/embassy.webp",
+          "alt": "Elvis Tanwie with a Canadian diplomat, between the flags of Canada and Cameroon"
+        },
+        {
+          "url": "/images/photos/crew/workshop.webp",
+          "alt": "Elvis Tanwie with a group of young volunteers"
+        },
+        {
+          "url": "/images/photos/founder/africa-map.webp",
+          "alt": "Elvis Tanwie in front of a map of Africa"
+        },
+        {
+          "url": "/images/photos/tiff/evening.webp",
+          "alt": "Elvis Tanwie with three guests at an evening reception"
+        },
+        {
+          "url": "/images/photos/crew/team.webp",
+          "alt": "Elvis Tanwie with his crew in Na Level Empire shirts"
+        }
+      ],
+      "background": "light"
     },
     {
       "type": "quote",

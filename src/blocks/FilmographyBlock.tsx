@@ -1,4 +1,5 @@
 import type { SectionOf } from '@/content';
+import CmsImage from '@/components/ui/CmsImage';
 import SectionLabel from '@/components/ui/SectionLabel';
 
 /** Clapper stripes on top of each title card. */
@@ -23,6 +24,15 @@ export default function FilmographyBlock({ block }: { block: SectionOf<'filmogra
             {block.works.map((w) => (
               <li key={w.title} className="rise group flex flex-col overflow-hidden rounded-[14px] bg-umber">
                 <div aria-hidden="true" className="h-7 origin-bottom-left transition-transform duration-300 group-hover:-rotate-[5deg]" style={{ background: STRIPES }} />
+                {w.image && (
+                  <CmsImage
+                    image={w.image}
+                    width={600}
+                    height={400}
+                    sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 100vw"
+                    className="aspect-[3/2] w-full object-cover object-[50%_28%]"
+                  />
+                )}
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="font-display text-[2.1rem] leading-[0.95]">{w.title}</h3>
                   <p className="mt-3 font-semibold text-gold-light">

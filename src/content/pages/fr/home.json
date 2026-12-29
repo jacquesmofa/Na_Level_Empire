@@ -12,7 +12,7 @@
         "PORTONS VOTRE"
       ],
       "headlineAccent": "HISTOIRE",
-      "intro": "Films et télévision. Mariages, congrès et galas. Un son clair, une belle lumière, une diffusion qui tient. L’équipe d’un réalisateur primé, et un stagiaire payé dans chaque équipe.",
+      "intro": "Films et télévision. Mariages, congrès, festivals. Vidéos pour vos chaînes. L’équipe d’un réalisateur primé, avec un son clair, une belle lumière et un stagiaire payé sur chaque plateau.",
       "buttons": [
         {
           "label": "Demander une soumission",
@@ -49,24 +49,28 @@
       ],
       "reel": [
         {
-          "url": "https://images.pexels.com/photos/2461691/pexels-photo-2461691.jpeg",
-          "alt": "Vidéaste filmant avec une caméra stabilisée"
+          "url": "/images/photos/crew/filming.webp",
+          "alt": "L’équipe Na Level Empire filme une conférence"
         },
         {
-          "url": "https://images.pexels.com/photos/33250988/pexels-photo-33250988.jpeg",
-          "alt": "Première danse des mariés parmi les étincelles et les invités"
+          "url": "/images/photos/weddings/couple.webp",
+          "alt": "Les mariés main dans la main au parc"
         },
         {
-          "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
-          "alt": "Caméra filmant des conférenciers"
+          "url": "/images/photos/caribana/troupe.webp",
+          "alt": "Troupe de carnaval en plumes vertes et turquoise"
         },
         {
-          "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
-          "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
+          "url": "/images/photos/tiff/stage.webp",
+          "alt": "Deux femmes en conversation à l’African Hub du TIFF"
         },
         {
-          "url": "https://images.pexels.com/photos/8088387/pexels-photo-8088387.jpeg",
-          "alt": "Réalisateur dans son fauteuil sur un plateau éclairé en rouge"
+          "url": "/images/photos/african-cup/player.webp",
+          "alt": "Joueur du Cameroun souriant avant le match"
+        },
+        {
+          "url": "/images/photos/dundas/sisters.webp",
+          "alt": "Quatre femmes en habits traditionnels, la nuit"
         }
       ]
     },
@@ -79,8 +83,8 @@
         {
           "name": "Mariages",
           "image": {
-            "url": "https://images.pexels.com/photos/29891256/pexels-photo-29891256.jpeg",
-            "alt": "Mariés souriants pendant leur cérémonie"
+            "url": "/images/photos/weddings/family.webp",
+            "alt": "Le couple en tenue traditionnelle avec tout le cortège"
           },
           "services": [
             "Captation et enregistrement",
@@ -105,8 +109,8 @@
         {
           "name": "Congrès et sommets",
           "image": {
-            "url": "https://images.pexels.com/photos/33664025/pexels-photo-33664025.jpeg",
-            "alt": "Femme parlant au micro lors d’un congrès"
+            "url": "/images/photos/tiff/audience.webp",
+            "alt": "Salle comble à l’African Hub du TIFF"
           },
           "services": [
             "Son et éclairage de scène",
@@ -118,8 +122,8 @@
         {
           "name": "Colloques et ateliers",
           "image": {
-            "url": "https://images.pexels.com/photos/15861555/pexels-photo-15861555.jpeg",
-            "alt": "Caméra filmant des conférenciers"
+            "url": "/images/photos/cultural-fusion/panel.webp",
+            "alt": "Trois panélistes en discussion sur scène"
           },
           "services": [
             "Son et éclairage de scène",
@@ -131,8 +135,8 @@
         {
           "name": "Galas et remises de prix",
           "image": {
-            "url": "https://images.pexels.com/photos/38446275/pexels-photo-38446275.jpeg",
-            "alt": "Salle de gala, tables aux chandelles et lumières de scène"
+            "url": "/images/photos/founder/jury.webp",
+            "alt": "Elvis Tanwie sur scène avec des membres du jury du festival Yarha"
           },
           "services": [
             "Son et éclairage de scène",
@@ -144,8 +148,8 @@
         {
           "name": "Festivals et événements culturels",
           "image": {
-            "url": "https://images.pexels.com/photos/34752632/pexels-photo-34752632.jpeg",
-            "alt": "Femme dansant en tenue traditionnelle lors d’un festival"
+            "url": "/images/photos/caribana/float.webp",
+            "alt": "Costume géant orange et rose sur le parcours du défilé"
           },
           "services": [
             "Son et éclairage de scène",
@@ -155,10 +159,23 @@
           ]
         },
         {
+          "name": "Sports et tournois",
+          "image": {
+            "url": "/images/photos/african-cup/captains.webp",
+            "alt": "Les capitaines se saluent devant les arbitres"
+          },
+          "services": [
+            "Captation et enregistrement",
+            "Diffusion en direct",
+            "Montage et postproduction",
+            "Contenu pour YouTube et réseaux sociaux"
+          ]
+        },
+        {
           "name": "Programmes communautaires",
           "image": {
-            "url": "https://images.pexels.com/photos/36766622/pexels-photo-36766622.jpeg",
-            "alt": "Danseurs lors d’une fête communautaire en plein air"
+            "url": "/images/photos/african-cup/supporters.webp",
+            "alt": "Supporters rieurs dans les gradins"
           },
           "services": [
             "Son et éclairage de scène",
@@ -172,6 +189,58 @@
       "buttonLabel": "Demander une soumission"
     },
     {
+      "type": "gallery",
+      "label": "Événements récents",
+      "title": "Devant nos caméras",
+      "images": [
+        {
+          "url": "/images/photos/caribana/purple-band.webp",
+          "alt": "Sept masqueraders en violet et or"
+        },
+        {
+          "url": "/images/photos/weddings/party.webp",
+          "alt": "Les mariés et leurs garçons d’honneur devant la ville"
+        },
+        {
+          "url": "/images/photos/african-cup/flags.webp",
+          "alt": "Supporters du Cameroun tenant deux drapeaux au bord du terrain"
+        },
+        {
+          "url": "/images/photos/cultural-fusion/dancers.webp",
+          "alt": "Deux femmes dansant sur la piste du défilé"
+        },
+        {
+          "url": "/images/photos/tiff/room.webp",
+          "alt": "Le public à l’écoute à l’African Hub du TIFF"
+        },
+        {
+          "url": "/images/photos/dundas/laughter.webp",
+          "alt": "Trois amis riant en habits traditionnels"
+        },
+        {
+          "url": "/images/photos/african-cup/linesman.webp",
+          "alt": "Arbitre assistant levant son drapeau"
+        },
+        {
+          "url": "/images/photos/caribana/feathers.webp",
+          "alt": "Deux hommes portant des ailes de plumes arc-en-ciel"
+        },
+        {
+          "url": "/images/photos/weddings/ceremony.webp",
+          "alt": "Le couple en tenue traditionnelle avec deux amis"
+        },
+        {
+          "url": "/images/photos/lake/chairs.webp",
+          "alt": "Deux amis assis face à la plage"
+        }
+      ],
+      "background": "dark",
+      "button": {
+        "label": "Voir tous les albums",
+        "link": "/gallery"
+      }
+    },
+    {
       "type": "cardGrid",
       "style": "services",
       "label": "Ce que nous faisons",
@@ -181,8 +250,8 @@
           "title": "Être entendu et vu",
           "text": "Microphones, haut-parleurs, mixage du son et éclairage de scène, avec techniciens.",
           "image": {
-            "url": "https://images.pexels.com/photos/6883817/pexels-photo-6883817.jpeg",
-            "alt": "Femme parlant dans un microphone"
+            "url": "/images/photos/cultural-fusion/talk.webp",
+            "alt": "Un panéliste fait rire les autres"
           },
           "link": "/services"
         },
@@ -201,18 +270,38 @@
           "title": "Garder une trace",
           "text": "Captation vidéo d’événements, enregistrement audio, montage et postproduction.",
           "image": {
-            "url": "https://images.pexels.com/photos/10140954/pexels-photo-10140954.jpeg",
-            "alt": "Caméraman dans les coulisses"
+            "url": "/images/photos/crew/filming.webp",
+            "alt": "L’équipe Na Level Empire filme une conférence"
           },
           "link": "/services"
+        },
+        {
+          "icon": "play",
+          "title": "Nourrir vos chaînes",
+          "text": "Vidéos, formats courts et visuels pour YouTube et les réseaux sociaux, y compris avec l’aide de l’IA.",
+          "image": {
+            "url": "/images/photos/dundas/trio.webp",
+            "alt": "Deux femmes en robe blanche et un homme en costume beige"
+          },
+          "link": "/content-creation"
+        },
+        {
+          "icon": "film",
+          "title": "Raconter une histoire à l’écran",
+          "text": "Longs métrages, séries et documentaires, du scénario au montage final.",
+          "image": {
+            "url": "/images/photos/films/two-ways-still.webp",
+            "alt": "Deux hommes en désaccord, scène de Two Ways"
+          },
+          "link": "/work"
         },
         {
           "icon": "film",
           "title": "Expliquer ou faire connaître votre travail",
           "text": "Vidéos promotionnelles, de formation et documentaires.",
           "image": {
-            "url": "https://images.pexels.com/photos/8084702/pexels-photo-8084702.jpeg",
-            "alt": "Entrevue documentaire filmée en extérieur"
+            "url": "/images/photos/crew/boat.webp",
+            "alt": "Elvis Tanwie filme depuis un bateau"
           },
           "link": "/services"
         },
@@ -221,8 +310,8 @@
           "title": "Organiser tout l’événement",
           "text": "Planification complète, recherche de salle, budget, gestion des fournisseurs (traiteur, décor, divertissement), inscriptions, logistique sur place et rapport après l’événement.",
           "image": {
-            "url": "https://images.pexels.com/photos/12688989/pexels-photo-12688989.jpeg",
-            "alt": "Salle de gala sous les projecteurs"
+            "url": "/images/photos/cultural-fusion/runway.webp",
+            "alt": "Piste éclairée entre deux rangées d’invités"
           },
           "link": "/services"
         },
@@ -248,13 +337,20 @@
           "title": "Bad Angel",
           "genre": "Série télé, 312 épisodes",
           "role": "Réalisation : Elvis Tanwie",
-          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun."
+          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun.",
+          "image": {
+            "url": "/images/photos/films/bad-angel.webp",
+            "alt": "Les acteurs de la série Bad Angel"
+          }
         },
         {
-          "title": "Ride My Wrongs",
+          "title": "Two Ways",
           "genre": "Long métrage",
-          "year": "2010",
-          "role": "Scénario, réalisation et production : Elvis Tanwie"
+          "role": "Réalisation : Elvis Tanwie",
+          "image": {
+            "url": "/images/photos/films/two-ways-still.webp",
+            "alt": "Deux hommes en désaccord, scène de Two Ways"
+          }
         },
         {
           "title": "Between the Mortar and the Camera",
@@ -266,9 +362,30 @@
           "title": "Heart Beats in Exile",
           "genre": "Long métrage, en développement",
           "role": "Un film d’Elvis Tanwie",
-          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir."
+          "note": "Nanje, ancien enseignant du Cameroun, arrive à Toronto comme réfugié. Alors qu’il rebâtit sa vie, son propre cœur commence à le trahir.",
+          "image": {
+            "url": "/images/photos/films/heart-beats.webp",
+            "alt": "Affiche du film Heart Beats in Exile"
+          }
         }
       ]
+    },
+    {
+      "type": "cinema",
+      "label": "Bande-annonce",
+      "title": "Two Ways",
+      "text": "Un long métrage réalisé par Elvis Tanwie, avec Syriette Che, Epule Jeffrey et Mayohchu Atem-Ebai. Une production de Desiree Sonya Production.",
+      "video": "/media/two-ways-trailer.mp4",
+      "image": {
+        "url": "/images/photos/films/two-ways-field.webp",
+        "alt": "Des enfants jouent dans l’herbe haute, scène de Two Ways"
+      },
+      "loop": false,
+      "playLabel": "Lire la bande-annonce de Two Ways",
+      "button": {
+        "label": "Films et prix",
+        "link": "/work"
+      }
     },
     {
       "type": "textImage",
@@ -281,8 +398,8 @@
         "La communauté garde sa mémoire. Nous remettons des fichiers finis, identifiés par noms, dates et lieux, pour qu’on puisse encore les retrouver et les utiliser des années plus tard."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/38886710/pexels-photo-38886710.jpeg",
-        "alt": "Équipe de documentaire filmant des membres de la communauté"
+        "url": "/images/photos/crew/team.webp",
+        "alt": "Elvis Tanwie avec son équipe en t-shirts Na Level Empire"
       },
       "imageSide": "right",
       "background": "dark",
@@ -300,8 +417,8 @@
         "Elvis Tanwie est un réalisateur primé, un gestionnaire de projet certifié (PMP) et un enseignant. Il a fondé Na Level Empire au Cameroun en 2011 et la dirige aujourd’hui à partir de Toronto."
       ],
       "image": {
-        "url": "https://images.pexels.com/photos/3928528/pexels-photo-3928528.jpeg",
-        "alt": "Caméraman filmant avec une caméra de cinéma"
+        "url": "/images/photos/founder/portrait.webp",
+        "alt": "Portrait d’Elvis Tanwie"
       },
       "imageSide": "left",
       "background": "light",
@@ -316,8 +433,8 @@
       "title": "Voyez ce que change la finition",
       "text": "Faites glisser la poignée. À gauche, l’image neutre que la caméra enregistre. À droite, la même image après l’étalonnage des couleurs.",
       "image": {
-        "url": "https://images.pexels.com/photos/40000126/pexels-photo-40000126.jpeg",
-        "alt": "Caméraman avec un casque vérifiant son plan"
+        "url": "/images/photos/caribana/masqueraders.webp",
+        "alt": "Amies en plumes vives posant sur la route"
       },
       "rawLabel": "Sortie de caméra",
       "gradedLabel": "Finie"

@@ -14,8 +14,8 @@ const { chromium } = await import(process.env.PLAYWRIGHT || 'playwright-core');
 const read = (p) => JSON.parse(readFileSync(resolve(root, p), 'utf8'));
 const font = (pkg, file) => `data:font/woff2;base64,${readFileSync(resolve(root, `node_modules/@fontsource/${pkg}/files/${file}`)).toString('base64')}`;
 const DOMAIN = 'nalevelempire.ca';
-const PAGES = ['home', 'projects', 'work', 'impact', 'careers', 'about', 'founder', 'contact'];
-const SLUG = { home: 'home', projects: 'services', work: 'work', impact: 'impact', careers: 'careers', about: 'about', founder: 'founder', contact: 'contact' };
+const PAGES = ['home', 'projects', 'content', 'work', 'gallery', 'impact', 'careers', 'about', 'founder', 'contact'];
+const SLUG = { home: 'home', projects: 'services', content: 'content', work: 'work', gallery: 'gallery', impact: 'impact', careers: 'careers', about: 'about', founder: 'founder', contact: 'contact' };
 const crest = `data:image/webp;base64,${readFileSync(resolve(root, 'public/images/brand/nle-crest.webp')).toString('base64')}`;
 const mark = `<img src="${crest}" alt="">`;
 const css = `
