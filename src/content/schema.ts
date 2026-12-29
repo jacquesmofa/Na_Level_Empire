@@ -333,6 +333,41 @@ export const TeamGridBlock = block('teamGrid', {
   label: text(60),
 });
 
+/**
+ * Moving film: each strip is a list of pictures sliding from left to right. A picture opens the event
+ * planner of the same page with its occasion chosen, or the quote form with its service ticked.
+ */
+export const FilmStripBlock = block('filmStrip', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(200),
+  strips: z
+    .array(
+      z.strictObject({
+        name: text(30),
+        frames: z
+          .array(
+            z.strictObject({
+              title: text(40),
+              image: ImageSchema,
+              /** Same words as an occasion of the event planner. */
+              occasion: optionalText(40),
+              /** Same words as a service of the contact form. */
+              service: optionalText(40),
+            }),
+          )
+          .min(6)
+          .max(14),
+      }),
+    )
+    .min(1)
+    .max(3),
+  pauseLabel: text(40),
+  playLabel: text(40),
+  previousLabel: text(40),
+  nextLabel: text(40),
+});
+
 /** "What are you planning?" picker: each occasion suggests services, which are carried into the quote form. */
 export const CoverageBlock = block('coverage', {
   label: optionalText(60),
@@ -431,6 +466,7 @@ export const SectionBlock = z.discriminatedUnion('type', [
   VideoGridBlock,
   TeamGridBlock,
   CoverageBlock,
+  FilmStripBlock,
   FilmographyBlock,
   GradeSliderBlock,
   CinemaBlock,
@@ -544,6 +580,8 @@ export const UiStringsSchema = z.strictObject({
   switchToAria: text(60),
   menuToggleAria: text(40),
   skipToContent: text(40),
+  guideLauncher: text(24),
+  guideOpen: text(60),
   statusCurrent: text(20),
   statusCompleted: text(20),
   targetTag: text(20),
@@ -557,6 +595,97 @@ export const UiStringsSchema = z.strictObject({
   }),
 });
 export type UiStrings = z.infer<typeof UiStringsSchema>;
+
+// ---------------------------------------------------------------------------
+// Guide: the automatic assistant in the corner of every page. It answers only from this file and the
+// pages of the site; it never invents an answer. What it cannot answer goes to the company by email.
+// ---------------------------------------------------------------------------
+
+export const REQUEST_KINDS = ['quote', 'question', 'service', 'callback'] as const;
+const topicId = z.string().regex(/^[a-z0-9-]{2,30}$/, 'use lowercase letters, numbers and dashes');
+
+export const GuideSchema = z
+  .strictObject({
+    name: text(40),
+    status: text(60),
+    closeLabel: text(40),
+    restartLabel: text(30),
+    welcome: text(200),
+    inputPlaceholder: text(60),
+    sendLabel: text(20),
+    thinking: text(30),
+    related: text(60),
+    /** Under every answer: opens a message to the team with the question already written. */
+    missedLabel: text(40),
+    leaveText: text(160),
+    foundText: text(240),
+    /** {email} and {phone} become the company's own, as links. */
+    notFoundText: text(300),
+    unsureText: text(160),
+    formLabels: z.strictObject({ quote: text(50), question: text(50), service: text(50), callback: text(50) }),
+    /** Topics offered when the guide opens. */
+    starters: z.array(topicId).min(2).max(8),
+    topics: z
+      .array(
+        z.strictObject({
+          id: topicId,
+          question: text(70),
+          /** Words and short phrases visitors use. No accents needed. */
+          keywords: z.array(text(40)).min(1).max(40),
+          answer: text(600),
+          links: z.array(ButtonSchema).max(3),
+          related: z.array(topicId).max(4),
+          opens: z.enum(REQUEST_KINDS).optional(),
+          /** Answered before other topics: "how much for a wedding" is first a question about the price. */
+          first: z.boolean().optional(),
+          /** Filled in for the visitor in the quote form: same words as the event planner and the contact form. */
+          occasion: optionalText(40),
+          service: optionalText(40),
+        }),
+      )
+      .min(5)
+      .max(120),
+    request: z.strictObject({
+      quoteTitle: text(50),
+      questionTitle: text(50),
+      serviceTitle: text(50),
+      callbackTitle: text(50),
+      occasion: text(50),
+      occasionPrompt: text(30),
+      other: text(30),
+      date: text(30),
+      datePlaceholder: text(50),
+      place: text(30),
+      placePlaceholder: text(50),
+      services: text(60),
+      name: text(30),
+      email: text(30),
+      phone: text(30),
+      optional: text(20),
+      time: text(50),
+      timePlaceholder: text(50),
+      message: text(50),
+      questionLabel: text(50),
+      serviceLabel: text(50),
+      note: text(200),
+      send: text(20),
+      sending: text(20),
+      cancel: text(20),
+      success: text(200),
+      error: text(200),
+      requiredText: text(60),
+      emailText: text(60),
+    }),
+  })
+  .superRefine((g, ctx) => {
+    const ids = new Set(g.topics.map((t) => t.id));
+    if (ids.size !== g.topics.length) ctx.addIssue({ code: 'custom', path: ['topics'], message: 'two topics have the same id' });
+    g.starters.forEach((id, i) => ids.has(id) || ctx.addIssue({ code: 'custom', path: ['starters', i], message: `no topic called "${id}"` }));
+    g.topics.forEach((t, i) =>
+      t.related.forEach((id, j) => ids.has(id) || ctx.addIssue({ code: 'custom', path: ['topics', i, 'related', j], message: `no topic called "${id}"` })),
+    );
+  });
+export type Guide = z.infer<typeof GuideSchema>;
 
 // ---------------------------------------------------------------------------
 // Collections (one JSON file per item, per language)
@@ -672,6 +801,7 @@ export const BLOCK_LABELS: Record<SectionType, string> = {
   videoGrid: 'Video grid',
   teamGrid: 'Team grid',
   coverage: 'Event planner (occasions and services)',
+  filmStrip: 'Moving film (events and services)',
   filmography: 'Films and awards',
   cinema: 'Film (own player)',
   formats: 'One shoot, every screen',

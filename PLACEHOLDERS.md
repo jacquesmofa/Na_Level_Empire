@@ -31,6 +31,8 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | --- | --- | --- |
 | Shown email nalevel001@gmail.com and phone +1 (437) 551-3155 (given by Jacques, 26 Dec) | `settings/{en,fr}/site.json` → contact | Done |
 | Forms deliver to nalevel001@gmail.com (Web3Forms key created by the client, 26 Dec 2026) | `src/site.config.ts` → forms.web3formsAccessKey | Done |
+- Automatic guide: these answers say "not published yet" until the client confirms them: opening hours, street address, social media, deposit and cancellation terms, list of rental equipment, event photography as a service. Update both `src/content/assistant/*/guide.json` files.
+- Moving film: the Birthdays, Galas, Community, Documentary and Promotional video frames use the company's nearest real photo. Better pictures of those events are welcome. Equipment rental uses a stock photo.
 
 ## Images and media
 

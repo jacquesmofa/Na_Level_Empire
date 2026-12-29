@@ -75,6 +75,188 @@
       ]
     },
     {
+      "type": "filmStrip",
+      "label": "Ce que nous couvrons",
+      "title": "Chaque événement a son film",
+      "text": "Faites glisser la pellicule, arrêtez-la, ou touchez une image pour commencer à planifier.",
+      "strips": [
+        {
+          "name": "Événements",
+          "frames": [
+            {
+              "title": "Mariages",
+              "image": {
+                "url": "/images/photos/weddings/couple.webp",
+                "alt": "Les mariés main dans la main au parc"
+              },
+              "occasion": "Mariages"
+            },
+            {
+              "title": "Carnavals et défilés",
+              "image": {
+                "url": "/images/photos/caribana/purple-band.webp",
+                "alt": "Troupe de carnaval en plumes violettes et turquoise"
+              },
+              "occasion": "Festivals et événements culturels"
+            },
+            {
+              "title": "Congrès et sommets",
+              "image": {
+                "url": "/images/photos/tiff/stage.webp",
+                "alt": "Deux femmes en discussion à l’African Hub du TIFF"
+              },
+              "occasion": "Congrès et sommets"
+            },
+            {
+              "title": "Sports et tournois",
+              "image": {
+                "url": "/images/photos/african-cup/player.webp",
+                "alt": "Joueur du Cameroun souriant avant le match"
+              },
+              "occasion": "Sports et tournois"
+            },
+            {
+              "title": "Galas et remises de prix",
+              "image": {
+                "url": "/images/photos/founder/award.webp",
+                "alt": "Remise d’un prix sur scène"
+              },
+              "occasion": "Galas et remises de prix"
+            },
+            {
+              "title": "Festivals et événements culturels",
+              "image": {
+                "url": "/images/photos/caribana/troupe.webp",
+                "alt": "Troupe de carnaval en plumes vertes et turquoise"
+              },
+              "occasion": "Festivals et événements culturels"
+            },
+            {
+              "title": "Anniversaires",
+              "image": {
+                "url": "/images/photos/lake/cheers.webp",
+                "alt": "Des amis portent un toast à la plage"
+              },
+              "occasion": "Anniversaires"
+            },
+            {
+              "title": "Colloques et ateliers",
+              "image": {
+                "url": "/images/photos/crew/workshop.webp",
+                "alt": "Groupe d’un atelier avec l’équipe"
+              },
+              "occasion": "Colloques et ateliers"
+            },
+            {
+              "title": "Défilés de mode et danse",
+              "image": {
+                "url": "/images/photos/cultural-fusion/dancers.webp",
+                "alt": "Danseuses sur scène dans une lumière rouge"
+              },
+              "occasion": "Festivals et événements culturels"
+            },
+            {
+              "title": "Programmes communautaires",
+              "image": {
+                "url": "/images/photos/african-cup/stands.webp",
+                "alt": "Gradins remplis de supporters"
+              },
+              "occasion": "Programmes communautaires"
+            }
+          ]
+        },
+        {
+          "name": "Services",
+          "frames": [
+            {
+              "title": "Son et éclairage de scène",
+              "image": {
+                "url": "/images/photos/cultural-fusion/runway.webp",
+                "alt": "Scène éclairée entre deux rangées d’invités"
+              },
+              "service": "Son et éclairage de scène"
+            },
+            {
+              "title": "Diffusion en direct",
+              "image": {
+                "url": "/images/photos/tiff/room.webp",
+                "alt": "Intervenants sur scène près d’un écran"
+              },
+              "service": "Diffusion en direct"
+            },
+            {
+              "title": "Captation et enregistrement",
+              "image": {
+                "url": "/images/photos/crew/filming.webp",
+                "alt": "L’équipe de Na Level Empire filme un congrès"
+              },
+              "service": "Captation et enregistrement"
+            },
+            {
+              "title": "Montage et postproduction",
+              "image": {
+                "url": "/images/photos/crew/studio.webp",
+                "alt": "Studio de son avec une grande console"
+              },
+              "service": "Montage et postproduction"
+            },
+            {
+              "title": "Vidéo promotionnelle ou de formation",
+              "image": {
+                "url": "/images/photos/crew/boat.webp",
+                "alt": "Tournage à bord d’un bateau"
+              },
+              "service": "Vidéo promotionnelle ou de formation"
+            },
+            {
+              "title": "Contenu pour YouTube et réseaux sociaux",
+              "image": {
+                "url": "/images/photos/dundas/trio.webp",
+                "alt": "Trois amis au centre-ville à la tombée du jour"
+              },
+              "service": "Contenu pour YouTube et réseaux sociaux"
+            },
+            {
+              "title": "Documentaire",
+              "image": {
+                "url": "/images/photos/crew/saxophone.webp",
+                "alt": "Musicien au repos près du lac"
+              },
+              "service": "Documentaire"
+            },
+            {
+              "title": "Gestion complète d’événement",
+              "image": {
+                "url": "/images/photos/weddings/party.webp",
+                "alt": "Le cortège aligné au parc"
+              },
+              "service": "Gestion complète d’événement"
+            },
+            {
+              "title": "Location d’équipement",
+              "image": {
+                "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+                "alt": "Console de mixage en studio"
+              },
+              "service": "Location d’équipement"
+            },
+            {
+              "title": "Projet de film ou de télé",
+              "image": {
+                "url": "/images/photos/films/two-ways-still.webp",
+                "alt": "Deux hommes se disputent, scène de Two Ways"
+              },
+              "service": "Projet de film ou de télé"
+            }
+          ]
+        }
+      ],
+      "pauseLabel": "Arrêter la pellicule",
+      "playLabel": "Lancer la pellicule",
+      "previousLabel": "Images précédentes",
+      "nextLabel": "Images suivantes"
+    },
+    {
       "type": "coverage",
       "label": "Couverture d’événements",
       "title": "Que préparez-vous?",

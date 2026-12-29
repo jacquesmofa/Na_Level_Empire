@@ -13,10 +13,12 @@ type Props = {
   style?: CSSProperties;
   /** First visible image on a page: load immediately with high priority. */
   priority?: boolean;
+  /** Load now, without the high priority (pictures about to slide into view). */
+  eager?: boolean;
 };
 
 /** Every content image goes through here: Cloudinary format, quality and width, plus srcset. */
-export default function CmsImage({ image, width, height, sizes = '100vw', widths = DEFAULT_WIDTHS, className, style, priority = false }: Props) {
+export default function CmsImage({ image, width, height, sizes = '100vw', widths = DEFAULT_WIDTHS, className, style, priority = false, eager = false }: Props) {
   const srcSet = cldSrcSet(image.url, widths);
   return (
     <img
@@ -30,7 +32,7 @@ export default function CmsImage({ image, width, height, sizes = '100vw', widths
       alt={image.alt}
       className={className}
       style={style}
-      loading={priority ? 'eager' : 'lazy'}
+      loading={priority || eager ? 'eager' : 'lazy'}
       decoding="async"
       {...(priority ? { fetchPriority: 'high' as const } : {})}
     />

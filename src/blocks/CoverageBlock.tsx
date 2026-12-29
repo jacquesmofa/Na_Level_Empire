@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import type { SectionOf } from '@/content';
 import CmsImage from '@/components/ui/CmsImage';
 import LocalizedLink from '@/components/ui/LocalizedLink';
@@ -13,6 +14,22 @@ export default function CoverageBlock({ block }: { block: SectionOf<'coverage'> 
   const [needs, setNeeds] = useState<string[]>(block.occasions[0].services);
   const all = [...new Set(block.occasions.flatMap((o) => o.services))];
   const occasion = block.occasions[active];
+  const section = useRef<HTMLElement>(null);
+  const { search, key } = useLocation();
+
+  // A picture of the moving film (FilmStripBlock) or the guide links here with ?plan=Weddings: that
+  // occasion is chosen and the planner comes into view. Any other value only brings it into view.
+  useEffect(() => {
+    const plan = new URLSearchParams(search).get('plan');
+    if (!plan) return;
+    const i = block.occasions.findIndex((o) => o.name === plan);
+    if (i >= 0) {
+      setActive(i);
+      setNeeds(block.occasions[i].services);
+    }
+    const frame = requestAnimationFrame(() => section.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }));
+    return () => cancelAnimationFrame(frame);
+  }, [search, key, block.occasions]);
 
   const pick = (i: number) => {
     setActive(i);
@@ -22,7 +39,7 @@ export default function CoverageBlock({ block }: { block: SectionOf<'coverage'> 
   const query = new URLSearchParams([['occasion', occasion.name], ...needs.map((n) => ['need', n])]).toString();
 
   return (
-    <section className="py-20 md:py-28">
+    <section ref={section} id="planner" className="scroll-mt-16 py-20 md:py-28">
       <div className="wrap">
         {block.label && <SectionLabel>{block.label}</SectionLabel>}
         <div className="grid items-end gap-x-16 gap-y-5 lg:grid-cols-[1.2fr_0.8fr]">

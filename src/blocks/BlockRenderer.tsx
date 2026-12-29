@@ -6,6 +6,7 @@ import CardGridBlock from './CardGridBlock';
 import CinemaBlock from './CinemaBlock';
 import CoverageBlock from './CoverageBlock';
 import FilmographyBlock from './FilmographyBlock';
+import FilmStripBlock from './FilmStripBlock';
 import FormBlock from './FormBlock';
 import FormatsBlock from './FormatsBlock';
 import GalleryBlock from './GalleryBlock';
@@ -58,6 +59,8 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
         return <TextImageBlock block={s} />;
       case 'gallery':
         return <GalleryBlock block={s} />;
+      case 'filmStrip':
+        return <FilmStripBlock block={s} />;
       case 'cinema':
         return <CinemaBlock block={s} />;
       case 'formats':

@@ -1383,6 +1383,102 @@ collections:
                     i18n: true
                     widget: string
                     maxlength: 40
+              - name: filmStrip
+                label: "Moving film (events and services)"
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 200
+                  - name: strips
+                    label: Film strips
+                    hint: "The first strip shows the events, the second the services"
+                    i18n: true
+                    widget: list
+                    min: 1
+                    max: 3
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 30
+                      - name: frames
+                        label: Pictures
+                        i18n: true
+                        widget: list
+                        min: 6
+                        max: 14
+                        fields:
+                          - name: title
+                            label: Title
+                            i18n: true
+                            widget: string
+                            maxlength: 40
+                          - name: image
+                            label: Image
+                            i18n: true
+                            widget: object
+                            fields:
+                              - name: url
+                                label: Image file
+                                widget: image
+                                i18n: duplicate
+                                hint: "Choose or upload in Cloudinary (folder nlem)"
+                              - name: alt
+                                label: Image description
+                                hint: "What the image shows, for people using screen readers (required)"
+                                widget: string
+                                i18n: true
+                                maxlength: 150
+                          - name: occasion
+                            label: Occasion it opens
+                            hint: Same words as an occasion of the event planner
+                            required: false
+                            i18n: true
+                            widget: string
+                            maxlength: 40
+                          - name: service
+                            label: Service it ticks
+                            hint: Same words as a service in the contact form
+                            required: false
+                            i18n: true
+                            widget: string
+                            maxlength: 40
+                  - name: pauseLabel
+                    label: "Stop button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: playLabel
+                    label: "Play button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: previousLabel
+                    label: "Back button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: nextLabel
+                    label: "Forward button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
               - name: filmography
                 label: Films and awards
                 widget: object
@@ -2507,6 +2603,16 @@ collections:
             i18n: true
             widget: string
             maxlength: 40
+          - name: guideLauncher
+            label: "Guide: text on the button"
+            i18n: true
+            widget: string
+            maxlength: 24
+          - name: guideOpen
+            label: "Guide: open button (screen readers)"
+            i18n: true
+            widget: string
+            maxlength: 60
           - name: statusCurrent
             label: "\"Current\" badge"
             i18n: true
@@ -2561,3 +2667,372 @@ collections:
                 i18n: true
                 widget: string
                 maxlength: 30
+      - name: guide
+        label: "Automatic guide (chat)"
+        file: src/content/assistant/{{locale}}/guide.json
+        i18n: true
+        fields:
+          - name: name
+            label: Name
+            i18n: true
+            widget: string
+            maxlength: 40
+          - name: status
+            label: Status
+            i18n: duplicate
+            widget: string
+            maxlength: 60
+          - name: closeLabel
+            label: "Close button (screen readers)"
+            i18n: true
+            widget: string
+            maxlength: 40
+          - name: restartLabel
+            label: Start again button
+            i18n: true
+            widget: string
+            maxlength: 30
+          - name: welcome
+            label: Welcome message
+            i18n: true
+            widget: string
+            maxlength: 200
+          - name: inputPlaceholder
+            label: Hint in the question box
+            i18n: true
+            widget: string
+            maxlength: 60
+          - name: sendLabel
+            label: Send button
+            i18n: true
+            widget: string
+            maxlength: 20
+          - name: thinking
+            label: Text while looking for an answer
+            i18n: true
+            widget: string
+            maxlength: 30
+          - name: related
+            label: Suggested next topics
+            hint: Topic ids
+            i18n: duplicate
+            widget: string
+            maxlength: 60
+          - name: missedLabel
+            label: "\"Not what I asked\" button"
+            i18n: true
+            widget: string
+            maxlength: 40
+          - name: leaveText
+            label: When a visitor leaves an email or number
+            i18n: true
+            widget: string
+            maxlength: 160
+          - name: foundText
+            label: When only pages match
+            i18n: true
+            widget: text
+            maxlength: 240
+          - name: notFoundText
+            label: When there is no answer
+            hint: "{email} and {phone} become the company’s own"
+            i18n: true
+            widget: text
+            maxlength: 300
+          - name: unsureText
+            label: When several answers match
+            i18n: true
+            widget: string
+            maxlength: 160
+          - name: formLabels
+            label: Buttons that open a request
+            i18n: true
+            widget: object
+            fields:
+              - name: quote
+                label: Quote
+                i18n: true
+                widget: text
+                maxlength: 50
+              - name: question
+                label: Question
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: service
+                label: Service it ticks
+                hint: Same words as a service in the contact form
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: callback
+                label: Call back
+                i18n: true
+                widget: string
+                maxlength: 50
+          - name: starters
+            label: First suggestions
+            hint: Topic ids shown when the guide opens
+            i18n: true
+            widget: list
+            min: 2
+            max: 8
+            field:
+              name: item
+              label: First suggestions
+              widget: string
+          - name: topics
+            label: "Which team should this reach? (choices)"
+            hint: "Each choice tags the email subject, e.g. [PARTNERSHIPS]. Rename, reorder or remove choices; new teams are added in src/site.config.ts"
+            i18n: true
+            widget: list
+            min: 5
+            max: 120
+            fields:
+              - name: id
+                label: Topic id
+                hint: "Lowercase, never change it"
+                i18n: duplicate
+                widget: string
+                pattern:
+                  - "^[a-z0-9-]{2,30}$"
+                  - "Use a site path like /contact or a full https:// link"
+              - name: question
+                label: Question
+                i18n: true
+                widget: string
+                maxlength: 70
+              - name: keywords
+                label: Words visitors use
+                hint: "Words and short phrases; accents and capitals do not matter"
+                i18n: true
+                widget: list
+                min: 1
+                max: 40
+                field:
+                  name: item
+                  label: Words visitors use
+                  widget: string
+                  maxlength: 40
+              - name: answer
+                label: Answer
+                hint: "Only confirmed facts. {email} and {phone} become the company’s own"
+                i18n: true
+                widget: text
+                maxlength: 600
+              - name: links
+                label: Page links
+                i18n: true
+                widget: list
+                max: 3
+                fields:
+                  - name: label
+                    label: Label
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: link
+                    label: Link
+                    hint: "A page of this site like /contact, or a full https:// address"
+                    i18n: duplicate
+                    widget: string
+                    pattern:
+                      - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                      - "Use a site path like /contact or a full https:// link"
+              - name: related
+                label: Suggested next topics
+                hint: Topic ids
+                i18n: true
+                widget: list
+                max: 4
+                field:
+                  name: item
+                  label: Suggested next topics
+                  widget: string
+              - name: opens
+                label: Request it offers
+                required: false
+                i18n: duplicate
+                widget: select
+                options:
+                  - label: Quote request
+                    value: quote
+                  - label: Question to the team
+                    value: question
+                  - label: Service not listed
+                    value: service
+                  - label: Call back
+                    value: callback
+              - name: first
+                label: Answer this one first
+                hint: When a message matches several topics
+                required: false
+                i18n: duplicate
+                widget: boolean
+                default: false
+              - name: occasion
+                label: Occasion it opens
+                hint: Same words as an occasion of the event planner
+                required: false
+                i18n: true
+                widget: string
+                maxlength: 40
+              - name: service
+                label: Service it ticks
+                hint: Same words as a service in the contact form
+                required: false
+                i18n: true
+                widget: string
+                maxlength: 40
+          - name: request
+            label: Request form inside the guide
+            i18n: true
+            widget: object
+            fields:
+              - name: quoteTitle
+                label: "Quote: title"
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: questionTitle
+                label: "Question: title"
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: serviceTitle
+                label: "New service: title"
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: callbackTitle
+                label: "Call back: title"
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: occasion
+                label: Occasion it opens
+                hint: Same words as an occasion of the event planner
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: occasionPrompt
+                label: Occasion prompt
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: other
+                label: "\"Something else\" choice"
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: date
+                label: Date
+                i18n: duplicate
+                widget: string
+                maxlength: 30
+              - name: datePlaceholder
+                label: Date example
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: place
+                label: Place label
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: placePlaceholder
+                label: Place example
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: services
+                label: Services
+                i18n: true
+                widget: string
+                maxlength: 60
+              - name: name
+                label: Name
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: email
+                label: Email
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: phone
+                label: Phone
+                i18n: true
+                widget: string
+                maxlength: 30
+              - name: optional
+                label: "\"optional\""
+                i18n: true
+                widget: string
+                maxlength: 20
+              - name: time
+                label: Best time label
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: timePlaceholder
+                label: Best time example
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: message
+                label: Message label
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: questionLabel
+                label: Question label
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: serviceLabel
+                label: New service label
+                i18n: true
+                widget: string
+                maxlength: 50
+              - name: note
+                label: Short description
+                i18n: true
+                widget: string
+                maxlength: 200
+              - name: send
+                label: Send button
+                i18n: true
+                widget: string
+                maxlength: 20
+              - name: sending
+                label: Send button while sending
+                i18n: true
+                widget: string
+                maxlength: 20
+              - name: cancel
+                label: Cancel button
+                i18n: true
+                widget: string
+                maxlength: 20
+              - name: success
+                label: After sending
+                hint: "{name} becomes the visitor’s name"
+                i18n: true
+                widget: string
+                maxlength: 200
+              - name: error
+                label: When sending fails
+                i18n: true
+                widget: string
+                maxlength: 200
+              - name: requiredText
+                label: Empty field message
+                i18n: true
+                widget: string
+                maxlength: 60
+              - name: emailText
+                label: Wrong email message
+                i18n: true
+                widget: string
+                maxlength: 60

@@ -22,6 +22,8 @@ Bebas Neue (film-title headlines), Syne (labels, card titles), DM Sans (text).
 
 ## Signature
 The **live sound wave** in the logo's gold (Waveform.tsx), and the **camera language**: studio monitor with running timecode, focus brackets that lock on what you point at, clapper-striped film cards, the before/after colour slider.
+- Clapper and film stock (Home, Services): striped arm that claps once, then two strips of film rolling from left to right. Only one place per page.
+- The guide in the corner carries the sound wave: bars in its button, the wave in its gold header.
 
 ## Rules
 - Photos carry no caption; the section or event title speaks for them.

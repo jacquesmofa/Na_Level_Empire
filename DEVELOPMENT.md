@@ -234,3 +234,14 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - New section types: `coverage` (event planner; its choices travel to /contact as `?occasion=…&need=…`), `filmography`, `gradeSlider`. `gallery` now opens a full-screen viewer.
 - Colours and shared classes: `tailwind.config.ts`, `src/index.css` (.btn-gold, .btn-line, .metal, .focus-lock, .rise). See brand-dna.md.
 - Cloudflare publishes every push to main by itself (confirmed 27 Dec).
+
+## Moving film and automatic guide (29 Dec 2026)
+
+**Moving film** (`filmStrip` section, `src/blocks/FilmStripBlock.tsx`): on Home and Services, just before the event planner. The clapper claps when it comes into view, then two strips slide from left to right: events, then services. An event picture opens the planner below with its occasion chosen (`?plan=Weddings`); a service picture opens the quote form with the service ticked (`/contact?need=…`). The names must be exactly those of the planner and the contact form (a test checks this). Visitors who prefer less motion get rows they scroll by hand.
+
+**Automatic guide** (button in the corner of every page):
+
+- Answers live in `src/content/assistant/{en,fr}/guide.json` (CMS → Site settings → Automatic guide). Only confirmed facts go there. To teach it something, add a topic or add the visitors' words to `keywords`, in both languages.
+- `src/lib/guide.ts` matches a question to a topic (accents, plurals and typing mistakes allowed), then to the text of the pages. When nothing fits it says so and offers to send the question. It is not an AI service: no cost, no outside company reads the chat, no invented answer. `scripts/guide.test.ts` holds about 110 real questions; add a line there for each question it got wrong.
+- Requests are sent with the same Web3Forms key as the contact form. Subjects: `[PRODUCTION] Quote request…`, `[GENERAL] Question…`, `[REQUEST] Service we do not list yet…`, `[CALLBACK] Please call back…`. Each email carries the questions the visitor asked in the guide.
+- The conversation stays in the visitor's browser tab (`sessionStorage`) until a request is sent.

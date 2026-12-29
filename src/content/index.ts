@@ -108,6 +108,6 @@ export function getTeam(locale: Locale): TeamMember[] {
   return inLocale(teamFiles, locale).sort(byOrder);
 }
 
-export type { CustomPage, Job, NewsItem, Page, Project, Settings, TeamMember, UiStrings, Video } from './schema';
+export type { CustomPage, Guide, Job, NewsItem, Page, Project, Settings, TeamMember, UiStrings, Video } from './schema';
 export type { Section, SectionOf, SectionType, IconName } from './schema';
 export { LOCALES, DEFAULT_LOCALE, PAGE_PATHS, type Locale, type PageId } from './constants';

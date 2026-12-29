@@ -12,6 +12,188 @@
       "text": "Many clients do not need a film studio. They need the speech to be heard, the ceremony to be recorded and the stream to stay online. We treat that work with the same care as our films."
     },
     {
+      "type": "filmStrip",
+      "label": "What We Cover",
+      "title": "Every event has its film",
+      "text": "Slide the film, stop it, or touch a picture to start planning.",
+      "strips": [
+        {
+          "name": "Events",
+          "frames": [
+            {
+              "title": "Weddings",
+              "image": {
+                "url": "/images/photos/weddings/couple.webp",
+                "alt": "Bride and groom hand in hand in the park"
+              },
+              "occasion": "Weddings"
+            },
+            {
+              "title": "Carnivals & Parades",
+              "image": {
+                "url": "/images/photos/caribana/purple-band.webp",
+                "alt": "Carnival band in purple and turquoise feathers"
+              },
+              "occasion": "Festivals & Cultural Events"
+            },
+            {
+              "title": "Conferences & Summits",
+              "image": {
+                "url": "/images/photos/tiff/stage.webp",
+                "alt": "Two women in conversation at the African Hub at TIFF"
+              },
+              "occasion": "Conferences & Summits"
+            },
+            {
+              "title": "Sports & Tournaments",
+              "image": {
+                "url": "/images/photos/african-cup/player.webp",
+                "alt": "Smiling Cameroon player before the match"
+              },
+              "occasion": "Sports & Tournaments"
+            },
+            {
+              "title": "Galas & Award Ceremonies",
+              "image": {
+                "url": "/images/photos/founder/award.webp",
+                "alt": "Award presented on stage"
+              },
+              "occasion": "Galas & Award Ceremonies"
+            },
+            {
+              "title": "Festivals & Cultural Events",
+              "image": {
+                "url": "/images/photos/caribana/troupe.webp",
+                "alt": "Carnival troupe in green and turquoise feathers"
+              },
+              "occasion": "Festivals & Cultural Events"
+            },
+            {
+              "title": "Birthdays & Anniversaries",
+              "image": {
+                "url": "/images/photos/lake/cheers.webp",
+                "alt": "Friends raising a toast on the beach"
+              },
+              "occasion": "Birthdays & Anniversaries"
+            },
+            {
+              "title": "Symposiums & Workshops",
+              "image": {
+                "url": "/images/photos/crew/workshop.webp",
+                "alt": "Workshop group with the crew"
+              },
+              "occasion": "Symposiums & Workshops"
+            },
+            {
+              "title": "Fashion & Dance Shows",
+              "image": {
+                "url": "/images/photos/cultural-fusion/dancers.webp",
+                "alt": "Dancers on stage in red light"
+              },
+              "occasion": "Festivals & Cultural Events"
+            },
+            {
+              "title": "Community Programs",
+              "image": {
+                "url": "/images/photos/african-cup/stands.webp",
+                "alt": "Full stands of supporters"
+              },
+              "occasion": "Community Programs"
+            }
+          ]
+        },
+        {
+          "name": "Services",
+          "frames": [
+            {
+              "title": "Sound & Stage Lighting",
+              "image": {
+                "url": "/images/photos/cultural-fusion/runway.webp",
+                "alt": "Lit runway between two rows of guests"
+              },
+              "service": "Sound & Stage Lighting"
+            },
+            {
+              "title": "Live Streaming",
+              "image": {
+                "url": "/images/photos/tiff/room.webp",
+                "alt": "Speakers on stage beside a screen"
+              },
+              "service": "Live Streaming"
+            },
+            {
+              "title": "Event Filming & Recording",
+              "image": {
+                "url": "/images/photos/crew/filming.webp",
+                "alt": "Na Level Empire crew filming a conference"
+              },
+              "service": "Event Filming & Recording"
+            },
+            {
+              "title": "Editing & Post-Production",
+              "image": {
+                "url": "/images/photos/crew/studio.webp",
+                "alt": "Sound studio with a large mixing console"
+              },
+              "service": "Editing & Post-Production"
+            },
+            {
+              "title": "Promotional or Training Video",
+              "image": {
+                "url": "/images/photos/crew/boat.webp",
+                "alt": "Camera operator filming from a boat"
+              },
+              "service": "Promotional or Training Video"
+            },
+            {
+              "title": "Content for YouTube and Social Media",
+              "image": {
+                "url": "/images/photos/dundas/trio.webp",
+                "alt": "Three friends downtown at dusk"
+              },
+              "service": "Content for YouTube and Social Media"
+            },
+            {
+              "title": "Documentary",
+              "image": {
+                "url": "/images/photos/crew/saxophone.webp",
+                "alt": "Musician resting by the lake"
+              },
+              "service": "Documentary"
+            },
+            {
+              "title": "Full Event Management",
+              "image": {
+                "url": "/images/photos/weddings/party.webp",
+                "alt": "Wedding party lined up in the park"
+              },
+              "service": "Full Event Management"
+            },
+            {
+              "title": "Equipment Rental",
+              "image": {
+                "url": "https://images.pexels.com/photos/306088/pexels-photo-306088.jpeg",
+                "alt": "Sound mixing desk in a studio"
+              },
+              "service": "Equipment Rental"
+            },
+            {
+              "title": "Film or TV Project",
+              "image": {
+                "url": "/images/photos/films/two-ways-still.webp",
+                "alt": "Two men arguing, scene from Two Ways"
+              },
+              "service": "Film or TV Project"
+            }
+          ]
+        }
+      ],
+      "pauseLabel": "Stop the film",
+      "playLabel": "Roll the film",
+      "previousLabel": "Previous pictures",
+      "nextLabel": "Next pictures"
+    },
+    {
       "type": "coverage",
       "label": "Event Coverage",
       "title": "What are you planning?",

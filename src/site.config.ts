@@ -58,6 +58,13 @@ export const SITE_CONFIG = {
         careers: '[CAREERS] New careers inquiry — {name}',
         general: '[GENERAL] New website inquiry — {name}',
       },
+      /** Sent from the automatic guide (the chat in the corner of every page). */
+      guide: {
+        quote: '[PRODUCTION] Quote request from the website guide — {name}',
+        question: '[GENERAL] Question the website guide passed on — {name}',
+        service: '[REQUEST] Service we do not list yet — {name}',
+        callback: '[CALLBACK] Please call back — {name}',
+      },
       application: '[CAREERS] New application — {role} — {name}',
       newsletter: '[NEWSLETTER] New subscription — {email}',
     },

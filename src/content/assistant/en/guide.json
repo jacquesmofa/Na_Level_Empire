@@ -1,0 +1,1337 @@
+{
+  "name": "Na Level Guide",
+  "status": "Automatic, day and night",
+  "closeLabel": "Close the guide",
+  "restartLabel": "Start again",
+  "welcome": "Welcome to Na Level Empire. What are you looking for?",
+  "inputPlaceholder": "Type your question",
+  "sendLabel": "Send",
+  "thinking": "Looking…",
+  "related": "You may also want",
+  "missedLabel": "Not what I asked",
+  "leaveText": "I can send this to the team for you.",
+  "foundText": "I do not have a ready answer for that, but these pages talk about it.",
+  "notFoundText": "I do not have the answer to that, and I would rather not guess. I can send your question to the team, or you can call {phone}.",
+  "unsureText": "I see more than one possible answer. Which one do you mean?",
+  "formLabels": {
+    "quote": "Ask for a quote here",
+    "question": "Send my question to the team",
+    "service": "Ask for this service",
+    "callback": "Ask for a call back"
+  },
+  "starters": [
+    "quote",
+    "services",
+    "price",
+    "films",
+    "careers",
+    "contact"
+  ],
+  "topics": [
+    {
+      "id": "services",
+      "question": "What do you do?",
+      "keywords": [
+        "services",
+        "what do you do",
+        "what do you offer",
+        "offer",
+        "help with",
+        "list",
+        "options",
+        "everything"
+      ],
+      "answer": "We film, record, light, amplify and stream events. We also edit video, create content for YouTube and social media, manage whole events, rent equipment, and make films and television.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        },
+        {
+          "label": "Content Creation",
+          "link": "/content-creation"
+        }
+      ],
+      "related": [
+        "quote",
+        "price",
+        "events"
+      ]
+    },
+    {
+      "id": "quote",
+      "question": "Get a quote",
+      "keywords": [
+        "quote",
+        "estimate",
+        "get a quote",
+        "request",
+        "hire you",
+        "book",
+        "booking",
+        "reserve",
+        "reservation",
+        "proposal"
+      ],
+      "answer": "Tell me about your project here and I will send it to the team. You receive a written quote, explained in plain language, before any work starts.",
+      "links": [
+        {
+          "label": "Full Quote Form",
+          "link": "/contact"
+        }
+      ],
+      "related": [
+        "price",
+        "process"
+      ],
+      "opens": "quote"
+    },
+    {
+      "id": "price",
+      "question": "How much does it cost?",
+      "keywords": [
+        "price",
+        "free",
+        "prices",
+        "pricing",
+        "cost",
+        "costs",
+        "how much",
+        "rate",
+        "rates",
+        "fee",
+        "budget",
+        "expensive",
+        "cheap",
+        "package",
+        "packages"
+      ],
+      "answer": "There is no fixed price list, because every event is different. Send the date, the place and what you need, and you receive a written quote. The price is explained in plain language before we start.",
+      "links": [],
+      "related": [
+        "quote",
+        "process"
+      ],
+      "opens": "quote",
+      "first": true
+    },
+    {
+      "id": "payment",
+      "question": "How do payments work?",
+      "keywords": [
+        "deposit",
+        "payment",
+        "pay",
+        "invoice",
+        "installments",
+        "credit card",
+        "refund",
+        "cancel",
+        "cancellation",
+        "contract"
+      ],
+      "answer": "Payment and cancellation terms are not published on this site. They are part of your written quote. I can pass your question to the team.",
+      "links": [],
+      "related": [
+        "price",
+        "person"
+      ],
+      "opens": "question",
+      "first": true
+    },
+    {
+      "id": "availability",
+      "question": "Are you available on my date?",
+      "keywords": [
+        "available",
+        "availability",
+        "free on",
+        "date",
+        "how early",
+        "in advance",
+        "last minute",
+        "urgent",
+        "this weekend",
+        "tomorrow",
+        "calendar"
+      ],
+      "answer": "I cannot see the crew’s calendar. Send me your date and the team will confirm it. If your event is very close, calling is the fastest way: {phone}.",
+      "links": [],
+      "related": [
+        "quote",
+        "contact"
+      ],
+      "opens": "quote",
+      "first": true
+    },
+    {
+      "id": "process",
+      "question": "How does a project work?",
+      "keywords": [
+        "process",
+        "how does it work",
+        "steps",
+        "how it works",
+        "what happens",
+        "next step",
+        "start"
+      ],
+      "answer": "Five steps: a written quote, planning, crew assignment, production with a single point of contact, then delivery and review of your files.",
+      "links": [
+        {
+          "label": "How a Project Works",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "quote",
+        "delivery"
+      ]
+    },
+    {
+      "id": "delivery",
+      "question": "When do I get my files?",
+      "keywords": [
+        "deliver",
+        "delivery",
+        "receive files",
+        "files",
+        "turnaround",
+        "how long",
+        "when will i get",
+        "footage",
+        "raw footage",
+        "download"
+      ],
+      "answer": "We edit, label and hand over finished files with names, dates and places, so you can still use them years later. The delivery date depends on the project and is agreed with you beforehand.",
+      "links": [],
+      "related": [
+        "process",
+        "editing"
+      ],
+      "opens": "question",
+      "first": true
+    },
+    {
+      "id": "events",
+      "question": "Which events do you cover?",
+      "keywords": [
+        "event",
+        "events",
+        "ceremony",
+        "ceremonies",
+        "party",
+        "celebration",
+        "occasion",
+        "cover",
+        "coverage"
+      ],
+      "answer": "Weddings, birthdays and anniversaries, conferences, workshops, galas, award ceremonies, festivals, sports and community programs. Indoors or outdoors, large or small.",
+      "links": [
+        {
+          "label": "Pick Your Occasion",
+          "link": "/?plan=1#planner"
+        },
+        {
+          "label": "Event Photos",
+          "link": "/gallery"
+        }
+      ],
+      "related": [
+        "weddings",
+        "conferences",
+        "quote"
+      ]
+    },
+    {
+      "id": "weddings",
+      "question": "Do you film weddings?",
+      "keywords": [
+        "wedding",
+        "weddings",
+        "marriage",
+        "bride",
+        "groom",
+        "engagement",
+        "nikah",
+        "traditional wedding",
+        "reception",
+        "vows"
+      ],
+      "answer": "Yes. Couples usually choose filming, editing, sound and lighting, and a live stream for family who cannot travel. You can see real weddings in the gallery.",
+      "links": [
+        {
+          "label": "Wedding Photos",
+          "link": "/gallery"
+        }
+      ],
+      "related": [
+        "quote",
+        "streaming",
+        "photos"
+      ],
+      "opens": "quote",
+      "occasion": "Weddings"
+    },
+    {
+      "id": "birthdays",
+      "question": "Do you cover birthdays?",
+      "keywords": [
+        "birthday",
+        "birthdays",
+        "anniversary",
+        "anniversaries",
+        "baby shower",
+        "graduation",
+        "sweet sixteen",
+        "quinceanera",
+        "christening",
+        "baptism",
+        "naming ceremony",
+        "family party"
+      ],
+      "answer": "Yes, birthdays, anniversaries and family celebrations. Families usually choose filming, sound and lighting, and editing. We can also run the whole event.",
+      "links": [],
+      "related": [
+        "management",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Birthdays & Anniversaries"
+    },
+    {
+      "id": "conferences",
+      "question": "Do you cover conferences?",
+      "keywords": [
+        "conference",
+        "conferences",
+        "summit",
+        "seminar",
+        "symposium",
+        "workshop",
+        "panel",
+        "meeting",
+        "webinar",
+        "corporate",
+        "corporate event",
+        "town hall",
+        "lecture"
+      ],
+      "answer": "Yes: conferences, summits, symposiums, workshops and webinars. We handle microphones, sound, stage lighting, live streaming and a recording afterward.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "streaming",
+        "sound",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Conferences & Summits"
+    },
+    {
+      "id": "galas",
+      "question": "Do you cover galas?",
+      "keywords": [
+        "gala",
+        "galas",
+        "award ceremony",
+        "awards night",
+        "fundraiser",
+        "fundraising",
+        "banquet",
+        "pageant"
+      ],
+      "answer": "Yes, galas, award ceremonies and fundraisers. Organizers usually choose sound and stage lighting, full event management, filming and live streaming.",
+      "links": [],
+      "related": [
+        "management",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Galas & Award Ceremonies"
+    },
+    {
+      "id": "festivals",
+      "question": "Do you cover festivals?",
+      "keywords": [
+        "festival",
+        "festivals",
+        "carnival",
+        "caribana",
+        "parade",
+        "concert",
+        "cultural",
+        "culture",
+        "show",
+        "fashion show",
+        "dance",
+        "live music"
+      ],
+      "answer": "Yes. Our cameras have been at the Toronto Caribbean Carnival, the African Hub at TIFF and Toronto Cultural Fusion. The albums are in the gallery.",
+      "links": [
+        {
+          "label": "Event Photos",
+          "link": "/gallery"
+        }
+      ],
+      "related": [
+        "sound",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Festivals & Cultural Events"
+    },
+    {
+      "id": "sports",
+      "question": "Do you film sports?",
+      "keywords": [
+        "sport",
+        "sports",
+        "tournament",
+        "match",
+        "game",
+        "soccer",
+        "football",
+        "basketball",
+        "league",
+        "sports team"
+      ],
+      "answer": "Yes, matches and tournaments. We covered the African Cup of Nations Canada in Brampton. Clubs usually choose filming, live streaming and short clips for social media.",
+      "links": [
+        {
+          "label": "See the Photos",
+          "link": "/gallery"
+        }
+      ],
+      "related": [
+        "streaming",
+        "content",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Sports & Tournaments"
+    },
+    {
+      "id": "community",
+      "question": "Do you work with community groups?",
+      "keywords": [
+        "community",
+        "nonprofit",
+        "non profit",
+        "charity",
+        "church",
+        "school",
+        "association",
+        "mosque",
+        "ngo",
+        "community group",
+        "clients",
+        "customers"
+      ],
+      "answer": "Yes. We work with community groups, schools, charities, families, small businesses and public agencies. Small events receive the same professional standard as large ones.",
+      "links": [
+        {
+          "label": "Social Impact",
+          "link": "/impact"
+        }
+      ],
+      "related": [
+        "partners",
+        "quote"
+      ],
+      "opens": "quote",
+      "occasion": "Community Programs"
+    },
+    {
+      "id": "sound",
+      "question": "Do you provide sound and lighting?",
+      "keywords": [
+        "sound",
+        "audio",
+        "microphone",
+        "microphones",
+        "mic",
+        "speakers",
+        "lighting",
+        "lights",
+        "stage",
+        "sound system",
+        "pa system",
+        "dj",
+        "sound engineer"
+      ],
+      "answer": "Yes. Microphones, speakers, sound mixing and stage lighting, with operators who run it for you.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "rental",
+        "streaming",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Sound & Stage Lighting"
+    },
+    {
+      "id": "streaming",
+      "question": "Do you live stream events?",
+      "keywords": [
+        "live",
+        "stream",
+        "streaming",
+        "live stream",
+        "livestream",
+        "broadcast",
+        "zoom",
+        "webcast",
+        "online event",
+        "virtual",
+        "hybrid"
+      ],
+      "answer": "Yes. We stream events and webinars for people who cannot attend, and you keep a recording afterward.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "filming",
+        "sound",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Live Streaming"
+    },
+    {
+      "id": "filming",
+      "question": "Can you film my event?",
+      "keywords": [
+        "film",
+        "filming",
+        "record",
+        "recording",
+        "video",
+        "videographer",
+        "videography",
+        "camera",
+        "cameraman",
+        "shoot",
+        "video coverage"
+      ],
+      "answer": "Yes. Event filming and audio recording, then editing and post-production. A department lead runs the shoot and is your single point of contact.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "editing",
+        "streaming",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Event Filming & Recording"
+    },
+    {
+      "id": "photos",
+      "question": "Do you take photos?",
+      "keywords": [
+        "photo",
+        "photos",
+        "photographer",
+        "photography",
+        "pictures",
+        "portrait",
+        "headshot",
+        "photo booth"
+      ],
+      "answer": "We make photos and visuals for brands, products and social media. Event photography is not listed as a separate service, so tell me what you need and the team will answer you.",
+      "links": [
+        {
+          "label": "Gallery",
+          "link": "/gallery"
+        },
+        {
+          "label": "Content Creation",
+          "link": "/content-creation"
+        }
+      ],
+      "related": [
+        "content",
+        "quote"
+      ],
+      "opens": "service"
+    },
+    {
+      "id": "editing",
+      "question": "Do you edit videos?",
+      "keywords": [
+        "edit",
+        "editing",
+        "editor",
+        "post production",
+        "postproduction",
+        "color",
+        "colour",
+        "color grading",
+        "montage",
+        "my own footage",
+        "subtitles",
+        "captions"
+      ],
+      "answer": "Yes: editing, colour, sound and post-production, with English and French subtitles if you need them. Move the slider on the home page to see a picture before and after colour.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "delivery",
+        "content",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Editing & Post-Production"
+    },
+    {
+      "id": "content",
+      "question": "Do you create content for YouTube?",
+      "keywords": [
+        "content",
+        "content creation",
+        "youtube",
+        "tiktok",
+        "instagram",
+        "reels",
+        "shorts",
+        "social media",
+        "podcast",
+        "talk show",
+        "channel",
+        "influencer",
+        "thumbnail",
+        "brand",
+        "ads",
+        "advertising"
+      ],
+      "answer": "Yes. YouTube videos, Reels, Shorts and TikTok clips, podcasts and talk shows, brand visuals, subtitles and a version for each platform.",
+      "links": [
+        {
+          "label": "Content Creation",
+          "link": "/content-creation"
+        }
+      ],
+      "related": [
+        "ai",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Content for YouTube and Social Media"
+    },
+    {
+      "id": "ai",
+      "question": "Do you use AI?",
+      "keywords": [
+        "ai",
+        "a i",
+        "artificial intelligence",
+        "ai video",
+        "generated",
+        "animation",
+        "animated",
+        "visual effects",
+        "vfx",
+        "chatgpt"
+      ],
+      "answer": "Yes, for animated scenes, visual effects and backgrounds that would cost too much to film. Every project starts with a script you approve, and you review the result before it goes online.",
+      "links": [
+        {
+          "label": "How We Use AI",
+          "link": "/content-creation"
+        }
+      ],
+      "related": [
+        "content",
+        "quote"
+      ]
+    },
+    {
+      "id": "promo",
+      "question": "Do you make promotional videos?",
+      "keywords": [
+        "promo",
+        "promotional",
+        "commercial",
+        "corporate video",
+        "training video",
+        "business video",
+        "explainer",
+        "advert",
+        "company video"
+      ],
+      "answer": "Yes: promotional, training and documentary videos for small businesses, non-profits and educators.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "content",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Promotional or Training Video"
+    },
+    {
+      "id": "management",
+      "question": "Can you run the whole event?",
+      "keywords": [
+        "manage",
+        "management",
+        "event management",
+        "plan",
+        "planner",
+        "planning",
+        "organize",
+        "organise",
+        "organizer",
+        "venue",
+        "catering",
+        "decor",
+        "decoration",
+        "vendors",
+        "coordinator",
+        "mc"
+      ],
+      "answer": "Yes. Planning, venue, budget, vendors (catering, decor, entertainment), registration, on-site logistics and a report after the event.",
+      "links": [
+        {
+          "label": "All Services",
+          "link": "/services"
+        }
+      ],
+      "related": [
+        "sound",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Full Event Management"
+    },
+    {
+      "id": "rental",
+      "question": "Can I rent equipment?",
+      "keywords": [
+        "rent",
+        "rental",
+        "rentals",
+        "hire equipment",
+        "equipment",
+        "gear",
+        "borrow",
+        "lease",
+        "camera rental"
+      ],
+      "answer": "Yes, audio, video and lighting equipment. The list of items is not online yet: tell me what you need and for which dates.",
+      "links": [],
+      "related": [
+        "sound",
+        "quote"
+      ],
+      "opens": "quote",
+      "service": "Equipment Rental"
+    },
+    {
+      "id": "filmproject",
+      "question": "Can you produce my film?",
+      "keywords": [
+        "movie",
+        "feature film",
+        "series",
+        "tv show",
+        "television",
+        "script",
+        "screenplay",
+        "producer",
+        "co production",
+        "my film",
+        "make a film",
+        "documentary",
+        "short film"
+      ],
+      "answer": "We make feature films, series and documentaries, from the script to the final cut. Our founder directed a 312-episode television drama. Tell me about your story and I will pass it on.",
+      "links": [
+        {
+          "label": "Films & Awards",
+          "link": "/work"
+        }
+      ],
+      "related": [
+        "films",
+        "founder"
+      ],
+      "opens": "quote",
+      "service": "Film or TV Project"
+    },
+    {
+      "id": "films",
+      "question": "Where can I see your films?",
+      "keywords": [
+        "films",
+        "trailer",
+        "trailers",
+        "watch",
+        "bad angel",
+        "two ways",
+        "heart beats",
+        "heart beats in exile",
+        "ride my wrongs",
+        "the decision",
+        "filmography",
+        "your movies"
+      ],
+      "answer": "The trailers of Bad Angel and Two Ways, and the teaser of Heart Beats in Exile, play on the Films & Awards page, beside the posters and the full list.",
+      "links": [
+        {
+          "label": "Watch the Trailers",
+          "link": "/work"
+        }
+      ],
+      "related": [
+        "awards",
+        "founder"
+      ]
+    },
+    {
+      "id": "awards",
+      "question": "Which awards have you won?",
+      "keywords": [
+        "award",
+        "awards",
+        "prize",
+        "won",
+        "zafaa",
+        "canal d or",
+        "recognition",
+        "best director"
+      ],
+      "answer": "Thirteen international awards, including best director at the ZAFAA Awards in London in 2018, the Red Feather Awards in 2016 and the Canal d’Or in Cameroon in 2019.",
+      "links": [
+        {
+          "label": "Films & Awards",
+          "link": "/work"
+        }
+      ],
+      "related": [
+        "films",
+        "founder"
+      ]
+    },
+    {
+      "id": "gallery",
+      "question": "Can I see your work?",
+      "keywords": [
+        "gallery",
+        "portfolio",
+        "examples",
+        "previous work",
+        "past work",
+        "samples",
+        "album",
+        "see your work"
+      ],
+      "answer": "Yes. The gallery holds real event albums: weddings, carnival, sport and film festivals. The films have their own page.",
+      "links": [
+        {
+          "label": "Gallery",
+          "link": "/gallery"
+        },
+        {
+          "label": "Films & Awards",
+          "link": "/work"
+        }
+      ],
+      "related": [
+        "events",
+        "quote"
+      ]
+    },
+    {
+      "id": "founder",
+      "question": "Who is the founder?",
+      "keywords": [
+        "founder",
+        "elvis",
+        "tanwie",
+        "ceo",
+        "director",
+        "owner",
+        "boss",
+        "who runs",
+        "dadies"
+      ],
+      "answer": "Elvis Tanwie, an award-winning director, certified project manager (PMP) and teacher. He founded Na Level Empire in Cameroon in 2011 and leads it today from Toronto.",
+      "links": [
+        {
+          "label": "His Story",
+          "link": "/founder"
+        }
+      ],
+      "related": [
+        "films",
+        "awards"
+      ]
+    },
+    {
+      "id": "about",
+      "question": "Who is Na Level Empire?",
+      "keywords": [
+        "about",
+        "company",
+        "story",
+        "history",
+        "mission",
+        "vision",
+        "values",
+        "who are you guys",
+        "na level",
+        "name mean",
+        "why should i choose you",
+        "choose you",
+        "crew",
+        "team",
+        "your people"
+      ],
+      "answer": "A Toronto film, television, audiovisual and event production company, founded in Cameroon in 2011. Every production is also a training ground, with a paid trainee on the crew.",
+      "links": [
+        {
+          "label": "Our Story",
+          "link": "/about"
+        }
+      ],
+      "related": [
+        "founder",
+        "impact"
+      ]
+    },
+    {
+      "id": "impact",
+      "question": "What is your social impact?",
+      "keywords": [
+        "impact",
+        "social impact",
+        "newcomers",
+        "youth",
+        "disability",
+        "indigenous",
+        "give back"
+      ],
+      "answer": "We bring youth and adults who face barriers to employment onto our crews, pay them fairly and teach them the trade beside working professionals.",
+      "links": [
+        {
+          "label": "Social Impact",
+          "link": "/impact"
+        }
+      ],
+      "related": [
+        "careers",
+        "partners"
+      ]
+    },
+    {
+      "id": "careers",
+      "question": "How do I join a crew?",
+      "keywords": [
+        "job",
+        "jobs",
+        "career",
+        "careers",
+        "work for you",
+        "join",
+        "hiring",
+        "apply",
+        "training",
+        "trainee",
+        "internship",
+        "intern",
+        "actor",
+        "actress",
+        "acting",
+        "casting",
+        "audition",
+        "volunteer",
+        "resume",
+        "cv",
+        "learn"
+      ],
+      "answer": "Whether you have experience or are just starting, send a few lines about yourself through the contact form and choose “Careers / Training”. Every production has at least one paid trainee with a mentor.",
+      "links": [
+        {
+          "label": "Careers & Training",
+          "link": "/careers"
+        },
+        {
+          "label": "Apply",
+          "link": "/contact?team=careers"
+        }
+      ],
+      "related": [
+        "impact"
+      ],
+      "first": true
+    },
+    {
+      "id": "partners",
+      "question": "Can we partner with you?",
+      "keywords": [
+        "partner",
+        "partnership",
+        "sponsor",
+        "sponsorship",
+        "collaborate",
+        "collaboration",
+        "investor",
+        "invest",
+        "community partner"
+      ],
+      "answer": "Yes. We work with community organizations to identify and support trainees, and we welcome film partners. Choose “Partnerships” in the contact form.",
+      "links": [
+        {
+          "label": "Partnership Form",
+          "link": "/contact?team=partnerships"
+        }
+      ],
+      "related": [
+        "impact",
+        "films"
+      ],
+      "first": true
+    },
+    {
+      "id": "location",
+      "question": "Where are you based?",
+      "keywords": [
+        "where",
+        "location",
+        "located",
+        "address",
+        "office",
+        "studio",
+        "toronto",
+        "ontario",
+        "map",
+        "visit",
+        "come see"
+      ],
+      "answer": "We are based in Toronto, Ontario. No street address is published, so please write or call before planning a visit.",
+      "links": [],
+      "related": [
+        "travel",
+        "contact"
+      ]
+    },
+    {
+      "id": "travel",
+      "question": "Do you work outside Toronto?",
+      "keywords": [
+        "travel",
+        "outside toronto",
+        "outside",
+        "other city",
+        "brampton",
+        "mississauga",
+        "ottawa",
+        "montreal",
+        "calgary",
+        "vancouver",
+        "edmonton",
+        "canada",
+        "far",
+        "province"
+      ],
+      "answer": "Yes, across Canada. In Toronto we do everything directly. Elsewhere we plan and edit from Toronto and work with local crews where we can, which keeps travel costs down.",
+      "links": [],
+      "related": [
+        "location",
+        "quote"
+      ],
+      "opens": "quote",
+      "first": true
+    },
+    {
+      "id": "contact",
+      "question": "How do I contact you?",
+      "keywords": [
+        "contact",
+        "email",
+        "e mail",
+        "phone",
+        "number",
+        "telephone",
+        "call",
+        "reach",
+        "write to you",
+        "whatsapp",
+        "get in touch"
+      ],
+      "answer": "Email: {email}\nPhone: {phone}\nYou can also write to the team right here.",
+      "links": [
+        {
+          "label": "Contact Page",
+          "link": "/contact"
+        }
+      ],
+      "related": [
+        "person",
+        "hours"
+      ],
+      "opens": "question"
+    },
+    {
+      "id": "person",
+      "question": "Ask for a call back",
+      "keywords": [
+        "human",
+        "real person",
+        "a person",
+        "talk to someone",
+        "speak to someone",
+        "speak with someone",
+        "representative",
+        "call me",
+        "call me back",
+        "callback",
+        "talk to",
+        "speak to",
+        "speak with"
+      ],
+      "answer": "Of course. Call {phone}, or leave your number and I will ask the team to call you.",
+      "links": [],
+      "related": [
+        "contact"
+      ],
+      "opens": "callback",
+      "first": true
+    },
+    {
+      "id": "hours",
+      "question": "What are your hours?",
+      "keywords": [
+        "hours",
+        "opening hours",
+        "sunday",
+        "saturday",
+        "weekends",
+        "evenings",
+        "open",
+        "closed",
+        "when are you open",
+        "business hours"
+      ],
+      "answer": "Office hours are not published. You can send a request here at any time of day, and the team receives it by email.",
+      "links": [],
+      "related": [
+        "contact",
+        "person"
+      ],
+      "opens": "question"
+    },
+    {
+      "id": "languages",
+      "question": "Do you work in French?",
+      "keywords": [
+        "language",
+        "languages",
+        "french",
+        "english",
+        "bilingual",
+        "speak french",
+        "translate",
+        "translation"
+      ],
+      "answer": "This site and this guide work in English and French, and we make subtitles in both. If you need a crew in a particular language, tell me and I will ask the team.",
+      "links": [],
+      "related": [
+        "contact"
+      ],
+      "opens": "question",
+      "first": true
+    },
+    {
+      "id": "social",
+      "question": "Where can I follow you?",
+      "keywords": [
+        "social",
+        "social accounts",
+        "your instagram",
+        "your tiktok",
+        "your facebook",
+        "facebook",
+        "linkedin",
+        "follow",
+        "follow you",
+        "your channel",
+        "subscribe",
+        "newsletter"
+      ],
+      "answer": "No social media profiles are published yet. For news, leave your email in “Stay in Touch” at the bottom of any page.",
+      "links": [],
+      "related": [
+        "films",
+        "gallery"
+      ]
+    },
+    {
+      "id": "privacy",
+      "question": "What happens to my message?",
+      "keywords": [
+        "privacy",
+        "private",
+        "data",
+        "personal information",
+        "secure",
+        "who reads",
+        "what happens to my message"
+      ],
+      "answer": "Nothing leaves this chat until you press “Send”. Your message then goes by email to the company at {email}. Please do not send card numbers or passwords.",
+      "links": [],
+      "related": [
+        "contact"
+      ],
+      "first": true
+    },
+    {
+      "id": "other",
+      "question": "Ask for something else",
+      "keywords": [
+        "something else",
+        "other service",
+        "not listed",
+        "new service",
+        "suggestion",
+        "suggest",
+        "special request",
+        "custom",
+        "drone",
+        "aerial",
+        "music video",
+        "hate",
+        "disappointed",
+        "unhappy",
+        "complaint",
+        "problem",
+        "feedback"
+      ],
+      "answer": "Tell me what you are looking for, even if it is not on the site. I will send it to the team, who decide what they can offer.",
+      "links": [],
+      "related": [
+        "services",
+        "contact"
+      ],
+      "opens": "service"
+    },
+    {
+      "id": "bot",
+      "question": "Who am I talking to?",
+      "keywords": [
+        "robot",
+        "bot",
+        "are you human",
+        "are you real",
+        "who are you",
+        "your name",
+        "are you ai",
+        "machine"
+      ],
+      "answer": "I am an automatic guide, not a person. I answer from the information on this website. When I do not know, I say so and pass your question to the team.",
+      "links": [],
+      "related": [
+        "person",
+        "services"
+      ],
+      "first": true
+    },
+    {
+      "id": "hello",
+      "question": "Hello",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "help",
+        "help me"
+      ],
+      "answer": "Hello! Tell me what you are planning, or ask me about our services, films or training.",
+      "links": [],
+      "related": [
+        "services",
+        "quote",
+        "films"
+      ]
+    },
+    {
+      "id": "thanks",
+      "question": "Thank you",
+      "keywords": [
+        "thanks",
+        "thank you",
+        "great",
+        "perfect",
+        "ok",
+        "bye",
+        "goodbye",
+        "awesome"
+      ],
+      "answer": "You are welcome. If something else comes to mind, I am here day and night.",
+      "links": [],
+      "related": [
+        "quote",
+        "contact"
+      ]
+    }
+  ],
+  "request": {
+    "quoteTitle": "Your project",
+    "questionTitle": "Your question",
+    "serviceTitle": "What you are looking for",
+    "callbackTitle": "Ask for a call back",
+    "occasion": "What are you planning?",
+    "occasionPrompt": "Choose",
+    "other": "Something else",
+    "date": "Date",
+    "datePlaceholder": "June 14, or not sure yet",
+    "place": "Place",
+    "placePlaceholder": "City or venue",
+    "services": "What you may need",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "optional": "optional",
+    "time": "Best time to call",
+    "timePlaceholder": "Weekday evenings",
+    "message": "Tell us more",
+    "questionLabel": "Question",
+    "serviceLabel": "What do you need?",
+    "note": "This goes by email to {email}, with the questions you asked in this chat.",
+    "send": "Send",
+    "sending": "Sending…",
+    "cancel": "Cancel",
+    "success": "Sent. Thank you, {name}. The team has your message and your contact details.",
+    "error": "Sorry, that did not go through. Please try again, or write to {email}.",
+    "requiredText": "Please fill in this field.",
+    "emailText": "Please check the email address."
+  }
+}

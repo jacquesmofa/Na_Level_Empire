@@ -135,6 +135,141 @@
     height: 12px;
     border-radius: 2px;
   }
+  /* Automatic guide */
+  .guide-launcher {
+    background: linear-gradient(120deg, #f0ce86, #dfa746);
+    box-shadow:
+      0 0 0 2px #fbf7ef,
+      0 10px 28px rgb(43 33 26 / 0.32);
+    transition: transform 0.25s ease;
+  }
+  .guide-launcher:hover {
+    transform: translateY(-3px);
+  }
+  .guide-launcher .label {
+    max-width: 12rem;
+    white-space: nowrap;
+    overflow: hidden;
+    transition:
+      max-width 0.35s ease,
+      opacity 0.2s ease,
+      margin 0.35s ease;
+  }
+  /* Phones: once the page is scrolled, only the picture stays, so it covers less of the page. */
+  @media (max-width: 767px) {
+    .guide-launcher.is-small {
+      padding: 0 13px;
+      gap: 0;
+    }
+    .guide-launcher.is-small .label {
+      max-width: 0;
+      opacity: 0;
+    }
+  }
+  .guide-bars rect {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .guide-launcher:hover .guide-bars rect {
+    animation: guide-bar 0.8s ease-in-out infinite alternate;
+  }
+  .guide-launcher:hover .guide-bars rect:nth-child(even) {
+    animation-delay: -0.4s;
+  }
+  .guide-panel {
+    top: var(--guide-top, 0);
+    height: var(--guide-height, 100dvh);
+    animation: guide-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @media (min-width: 768px) {
+    .guide-panel {
+      top: auto;
+      height: min(680px, calc(100dvh - 120px));
+      box-shadow:
+        0 0 0 1px rgb(43 33 26 / 0.12),
+        0 24px 70px rgb(43 33 26 / 0.34);
+    }
+  }
+  .guide-answer {
+    animation: guide-in 0.35s ease-out both;
+  }
+  .guide-bar {
+    @apply block h-4 w-[3px] rounded-full bg-gold-bronze;
+    animation: guide-bar 0.5s ease-in-out infinite alternate;
+  }
+
+  /* Film stock: dark base, square holes on both edges that travel with the pictures. */
+  .film-track {
+    @apply m-0 flex w-max list-none p-0;
+    background-color: #2b211a;
+    background-image: var(--holes), var(--holes);
+    background-repeat: repeat-x;
+    background-position:
+      0 9px,
+      0 calc(100% - 9px);
+    background-size: 34px 16px;
+    --holes: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='16'%3E%3Crect x='7' y='0' width='20' height='16' rx='4' fill='%23FBF7EF'/%3E%3C/svg%3E");
+  }
+  .film-frame {
+    @apply shrink-0;
+    /* A whole number of holes per picture, so the loop closes without a seam. */
+    width: 306px;
+    height: 262px;
+    padding: 34px 5px;
+  }
+  .film-frame.is-small {
+    width: 238px;
+    height: 218px;
+  }
+  @media (min-width: 768px) {
+    .film-frame {
+      width: 510px;
+      height: 398px;
+    }
+    .film-frame.is-small {
+      width: 340px;
+      height: 280px;
+    }
+  }
+
+  /* Clapper: the arm waits open, then claps shut and the film starts. */
+  .clapper-arm,
+  .clapper-base {
+    height: 30px;
+    background: repeating-linear-gradient(
+      115deg,
+      #e9bd68 0 41.5px,
+      #2b211a 42.5px 83.5px,
+      #e9bd68 84.5px
+    );
+  }
+  .clapper-base {
+    background: repeating-linear-gradient(
+      65deg,
+      #e9bd68 0 41.5px,
+      #2b211a 42.5px 83.5px,
+      #e9bd68 84.5px
+    );
+  }
+  .clapper-arm {
+    transform-origin: -20px 100%;
+    border-bottom: 2px solid #2b211a;
+  }
+  .clapper-arm.is-raised {
+    transform: rotate(-6deg);
+  }
+  .clapper-arm.is-clapping {
+    animation: clap 0.95s cubic-bezier(0.5, 0, 0.9, 0.4) both;
+  }
+  .clapper-shake {
+    animation: shake 0.4s 0.42s ease-out both;
+  }
+  @media (min-width: 768px) {
+    .clapper-arm,
+    .clapper-base {
+      height: 44px;
+    }
+  }
   .rec-dot {
     @apply inline-block h-2.5 w-2.5 rounded-full bg-rec;
     animation: rec 1.6s steps(2, jump-none) infinite;
@@ -155,6 +290,50 @@
   from {
     opacity: 0;
     transform: translateY(46px);
+  }
+}
+@keyframes guide-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes guide-bar {
+  from {
+    transform: scaleY(0.3);
+  }
+}
+@keyframes clap {
+  0% {
+    transform: rotate(-6deg);
+  }
+  18% {
+    transform: rotate(-7.4deg);
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  46% {
+    transform: rotate(0);
+    animation-timing-function: ease-out;
+  }
+  62% {
+    transform: rotate(-1.1deg);
+    animation-timing-function: ease-in;
+  }
+  78%,
+  100% {
+    transform: rotate(0);
+  }
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: none;
+  }
+  25% {
+    transform: translateY(5px);
+  }
+  60% {
+    transform: translateY(-2px);
   }
 }
 @keyframes sheen {

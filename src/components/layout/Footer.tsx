@@ -101,7 +101,7 @@ export default function Footer({ settings, extraLinks = [] }: { settings: SiteSe
       </div>
 
       <div className="border-t border-cream/15">
-        <div className="wrap flex flex-col justify-between gap-2 py-6 text-[0.92rem] text-cream/75 sm:flex-row">
+        <div className="wrap flex flex-col justify-between gap-2 pb-24 pt-6 text-[0.92rem] text-cream/75 sm:flex-row md:pb-6 md:pr-52">
           <p className="m-0">
             <span suppressHydrationWarning>&copy; {new Date().getFullYear()}</span> {footer.copyrightName}
             {footer.copyrightSuffix}

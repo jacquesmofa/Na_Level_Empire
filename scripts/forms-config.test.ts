@@ -18,7 +18,7 @@ test('subject lines are filled in, and empty values leave no stray dashes', () =
 });
 
 test('every subject starts with a [TAG] for inbox filters', () => {
-  const all = [...Object.values(SITE_CONFIG.forms.subjects.inquiry), SITE_CONFIG.forms.subjects.application, SITE_CONFIG.forms.subjects.newsletter];
+  const all = [...Object.values(SITE_CONFIG.forms.subjects.inquiry), ...Object.values(SITE_CONFIG.forms.subjects.guide), SITE_CONFIG.forms.subjects.application, SITE_CONFIG.forms.subjects.newsletter];
   for (const subj of all) assert.match(subj, /^\[[A-Z]+\] /);
 });
 

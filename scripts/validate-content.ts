@@ -13,7 +13,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { basename, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { z } from 'zod';
-import { BLOCK_LABELS, COLLECTIONS, CustomPageSchema, LOCALES, PAGE_IDS, PageSchema, SettingsSchema, UiStringsSchema, type SectionType } from '../src/content/schema.ts';
+import { BLOCK_LABELS, COLLECTIONS, CustomPageSchema, GuideSchema, LOCALES, PAGE_IDS, PageSchema, SettingsSchema, UiStringsSchema, type SectionType } from '../src/content/schema.ts';
 import { isSharedField } from '../src/content/sharedFields.ts';
 
 type Issue = z.core.$ZodIssue;
@@ -89,6 +89,11 @@ export function validateContent(contentDir: string): string[] {
     const uiPath = join(contentDir, 'ui', locale, 'strings.json');
     if (!existsSync(uiPath)) errors.push(`${relative(root, uiPath)}: file is missing`);
     else check(UiStringsSchema, uiPath, errors, root);
+
+    // The automatic guide
+    const guidePath = join(contentDir, 'assistant', locale, 'guide.json');
+    if (!existsSync(guidePath)) errors.push(`${relative(root, guidePath)}: file is missing`);
+    else check(GuideSchema, guidePath, errors, root);
 
     // Pages: every page must exist, and only known pages may exist
     const pageDir = join(contentDir, 'pages', locale);
