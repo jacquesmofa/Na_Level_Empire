@@ -54,4 +54,4 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 - Free stock from Pexels, approved by the owner (30 Dec 2026). Not used on any other studio site; replace with Na Level's own pictures and films as they arrive:
   - `/weddings`, scenes 4 and 5: 8063149, 15964954. "Every family has its own way": 8815291, 37008377, 33006935, 5096260, 35516036, 17607847, 34538722, 29891286 (the wedding party in the park is Na Level's own).
   - Films in `public/media/`: `reel-weddings.mp4` (clip 30580894, photos 11360201 and 13434438), `reel-live-streaming.mp4` (5028976, 2842988, 34917491), `reel-sound-and-lighting.mp4` (7087627, 39472135), `reel-event-filming.mp4` (19070096, 2317031, 12991848).
-  - Never describe stock as the company's own work. "See Real Weddings" leads to the real photos in the gallery.
+  - Page wording stays neutral about every photo: no label, no note to visitors (owner decision, 30 Dec 2026). The wedding page button now reads "See the Photos" and opens the gallery.
