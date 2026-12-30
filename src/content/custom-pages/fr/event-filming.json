@@ -37,6 +37,12 @@
         "url": "/images/photos/crew/filming.webp",
         "alt": "L’équipe de Na Level Empire filme un congrès"
       },
+      "film": {
+        "video": "/media/reel-event-filming.mp4",
+        "alt": "Des caméramans filment une scène depuis le fond de la salle",
+        "playLabel": "Lancer le film",
+        "pauseLabel": "Mettre le film en pause"
+      },
       "facts": [
         {
           "label": "Vous recevez",

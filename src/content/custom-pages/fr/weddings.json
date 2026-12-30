@@ -98,16 +98,28 @@
           }
         },
         {
-          "title": "La fête",
-          "text": "Les amis à vos côtés, puis les discours, la première danse et la musique, avec des opérateurs au son et à l’éclairage.",
+          "title": "Les discours",
+          "text": "Un ami raconte l’histoire que personne ne connaissait. Le micro est prêt, la salle écoute, et la caméra est déjà sur le visage de vos parents.",
+          "crew": [
+            "Micros et haut-parleurs",
+            "Caméras"
+          ],
+          "image": {
+            "url": "/media/photos/stock-8063149.webp",
+            "alt": "Un homme fait un discours au micro pendant une réception de mariage"
+          }
+        },
+        {
+          "title": "La piste de danse",
+          "text": "La première danse, puis tout le monde. Des opérateurs s’occupent du son et de l’éclairage, et les caméras sont au milieu de la fête.",
           "crew": [
             "Son et mixage",
             "Éclairage de scène",
             "Caméras"
           ],
           "image": {
-            "url": "/images/photos/weddings/party.webp",
-            "alt": "Le cortège aligné au parc"
+            "url": "/media/photos/stock-15964954.webp",
+            "alt": "Les mariés et leurs invités dansent la nuit sous des guirlandes lumineuses"
           }
         },
         {
@@ -121,6 +133,50 @@
             "url": "/images/photos/crew/studio.webp",
             "alt": "Studio de son avec une grande console"
           }
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "label": "Des mariages de toutes les traditions",
+      "title": "Chaque famille a sa façon de faire",
+      "text": "Une église, un jardin, une salle pleine de tambours. Dites-nous comment se déroule votre cérémonie et ce qu’il ne faut pas manquer, et nous plaçons les caméras et les micros en conséquence.",
+      "images": [
+        {
+          "url": "/media/photos/stock-8815291.webp",
+          "alt": "Une pasteure joint les mains des mariés"
+        },
+        {
+          "url": "/media/photos/stock-37008377.webp",
+          "alt": "Mariée ghanéenne souriante, parée d’or et de perles"
+        },
+        {
+          "url": "/media/photos/stock-33006935.webp",
+          "alt": "Marié sikh en turban avec sa mariée"
+        },
+        {
+          "url": "/media/photos/stock-5096260.webp",
+          "alt": "Couple en rouge sous les bras levés de leurs amis"
+        },
+        {
+          "url": "/media/photos/stock-35516036.webp",
+          "alt": "Marié en bleu et mariée en orange arrivant avec les musiciens"
+        },
+        {
+          "url": "/media/photos/stock-17607847.webp",
+          "alt": "Couple dansant en tenue traditionnelle népalaise"
+        },
+        {
+          "url": "/images/photos/weddings/party.webp",
+          "alt": "Le cortège aligné au parc"
+        },
+        {
+          "url": "/media/photos/stock-34538722.webp",
+          "alt": "Un père serre la mariée dans ses bras devant les invités"
+        },
+        {
+          "url": "/media/photos/stock-29891286.webp",
+          "alt": "Les mariés coupent leur gâteau"
         }
       ]
     },
@@ -151,6 +207,24 @@
           "text": "La salle, le budget, le traiteur, le décor et l’animation, coordonnés par notre équipe de gestion d’événements."
         }
       ]
+    },
+    {
+      "type": "cinema",
+      "label": "Pour les années qui suivent",
+      "title": "La journée passe vite. Le film reste.",
+      "text": "Un soir, dans des années, quelqu’un demandera comment était le mariage. Vous lancerez le film, et vous réentendrez les voix.",
+      "video": "/media/reel-weddings.mp4",
+      "image": {
+        "url": "/media/photos/reel-weddings.webp",
+        "alt": "Un toast, une première danse et une piste pleine dans trois mariages"
+      },
+      "loop": true,
+      "playLabel": "Lancer le film",
+      "pauseLabel": "Mettre le film en pause",
+      "button": {
+        "label": "Soumission pour un mariage",
+        "link": "/contact?service=weddings"
+      }
     },
     {
       "type": "faq",

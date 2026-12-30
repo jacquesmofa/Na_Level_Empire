@@ -37,6 +37,12 @@
         "url": "/images/photos/crew/filming.webp",
         "alt": "Na Level Empire crew filming a conference"
       },
+      "film": {
+        "video": "/media/reel-event-filming.mp4",
+        "alt": "Camera operators filming a stage from the back of the room",
+        "playLabel": "Play the film",
+        "pauseLabel": "Pause the film"
+      },
       "facts": [
         {
           "label": "You receive",

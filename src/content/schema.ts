@@ -423,6 +423,8 @@ export const CinemaBlock = block('cinema', {
   image: ImageSchema,
   loop: z.boolean(),
   playLabel: text(40),
+  /** Only for a film that plays by itself. */
+  pauseLabel: optionalText(40),
   button: ButtonSchema.optional(),
 });
 
@@ -457,6 +459,8 @@ export const ServiceHeroBlock = block('serviceHero', {
   buttons: z.array(ButtonSchema).min(1).max(2),
   image: ImageSchema,
   imageSide: z.enum(['left', 'right']).optional(),
+  /** Short silent film that fades in over the photo. */
+  film: z.strictObject({ video: z.string().regex(SITE_VIDEO, 'must be a file in public/media/, like /media/trailer.mp4'), alt: text(150), playLabel: text(40), pauseLabel: text(40) }).optional(),
   facts: z
     .array(z.strictObject({ label: text(40), text: text(120) }))
     .min(2)

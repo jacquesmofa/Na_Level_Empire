@@ -172,7 +172,8 @@
         "alt": "Gold ZAFAA trophy for best director"
       },
       "loop": true,
-      "playLabel": "Play"
+      "playLabel": "Play",
+      "pauseLabel": "Pause the film"
     },
     {
       "type": "cinema",

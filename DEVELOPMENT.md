@@ -255,3 +255,4 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 - The `service` field of a page lists it in the `serviceLinks` block, publishes the Service / BreadcrumbList / FAQPage data (`scripts/prerender.ts`) and prepares the quote form: `/contact?service=<address>` ticks `service.needs` and starts the message with `service.occasion`.
 - After adding a page: `node scripts/share-cards.mjs` (share picture), a link in the footer services, and the guide topic.
 - Rules for the words: only confirmed facts, no fixed prices, no promise of a delivery time.
+- Looping films (`src/components/ui/LoopFilm.tsx`): silent, under 2.5 MB, start only on screen, never by themselves for visitors who ask for less motion or save data, always with a stop button. No flicker: at most three light changes a second anywhere in the picture (two dance clips were refused for this).

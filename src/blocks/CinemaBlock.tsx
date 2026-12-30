@@ -1,22 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import type { SectionOf } from '@/content';
 import CmsImage from '@/components/ui/CmsImage';
 import LocalizedLink from '@/components/ui/LocalizedLink';
+import LoopFilm from '@/components/ui/LoopFilm';
 import SectionLabel from '@/components/ui/SectionLabel';
 import { sitePath } from '@/lib/image';
 
 /** A film on the big screen: trailers play when asked, short silent loops run only while they are on screen. */
 export default function CinemaBlock({ block }: { block: SectionOf<'cinema'> }) {
-  const video = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
-
-  useEffect(() => {
-    const v = video.current;
-    if (!v || !block.loop || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const io = new IntersectionObserver(([e]) => (e.isIntersecting ? void v.play().catch(() => undefined) : v.pause()), { threshold: 0.25 });
-    io.observe(v);
-    return () => io.disconnect();
-  }, [block.loop]);
 
   const words = (
     <div>
@@ -37,15 +29,12 @@ export default function CinemaBlock({ block }: { block: SectionOf<'cinema'> }) {
         <div className="grid items-center lg:grid-cols-[0.8fr_1.2fr]">
           <div className="order-2 px-6 py-14 md:px-12 lg:order-1 lg:pl-[max(3rem,calc((100vw-1360px)/2+3rem))]">{words}</div>
           <div className="relative order-1 lg:order-2">
-            <video
-              ref={video}
-              src={sitePath(block.video)}
-              poster={sitePath(block.image.url)}
-              muted
-              loop
-              playsInline
-              preload="none"
-              aria-label={block.image.alt}
+            <LoopFilm
+              video={block.video}
+              alt={block.image.alt}
+              poster={block.image.url}
+              playLabel={block.playLabel}
+              pauseLabel={block.pauseLabel ?? block.playLabel}
               className="block aspect-video w-full object-cover"
             />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#2a1c0b] via-transparent to-transparent lg:bg-gradient-to-r" />

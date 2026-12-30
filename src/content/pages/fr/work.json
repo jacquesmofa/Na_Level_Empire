@@ -172,7 +172,8 @@
         "alt": "Trophée doré ZAFAA du meilleur réalisateur"
       },
       "loop": true,
-      "playLabel": "Lire"
+      "playLabel": "Lire",
+      "pauseLabel": "Mettre le film en pause"
     },
     {
       "type": "cinema",

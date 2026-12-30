@@ -35,6 +35,12 @@
         "url": "/images/photos/cultural-fusion/runway.webp",
         "alt": "Lit runway between two rows of guests"
       },
+      "film": {
+        "video": "/media/reel-sound-and-lighting.mp4",
+        "alt": "Fingers on a mixing desk, then red and blue stage lights",
+        "playLabel": "Play the film",
+        "pauseLabel": "Pause the film"
+      },
       "facts": [
         {
           "label": "Places",

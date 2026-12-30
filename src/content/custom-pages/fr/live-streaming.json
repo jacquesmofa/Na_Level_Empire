@@ -39,6 +39,12 @@
         "url": "/media/photos/stock-39579124.webp",
         "alt": "Mélangeur vidéo et moniteurs de diffusion en direct"
       },
+      "film": {
+        "video": "/media/reel-live-streaming.mp4",
+        "alt": "Une main sur un mélangeur vidéo, une équipe de diffusion et un conférencier sur scène",
+        "playLabel": "Lancer le film",
+        "pauseLabel": "Mettre le film en pause"
+      },
       "facts": [
         {
           "label": "Après",

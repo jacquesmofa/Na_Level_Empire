@@ -98,16 +98,28 @@
           }
         },
         {
-          "title": "The party",
-          "text": "The friends who stood beside you, then the speeches, the first dance and the music, with operators at the sound and lighting desks.",
+          "title": "The speeches",
+          "text": "A friend tells the story nobody knew. The microphone is ready, the room is quiet, and the camera is already on your parents’ faces.",
+          "crew": [
+            "Microphones and speakers",
+            "Cameras"
+          ],
+          "image": {
+            "url": "/media/photos/stock-8063149.webp",
+            "alt": "Man giving a speech with a microphone at a wedding reception"
+          }
+        },
+        {
+          "title": "The dance floor",
+          "text": "The first dance, then everybody else. Operators run the sound and the lighting, and the cameras are in the middle of it.",
           "crew": [
             "Sound and mixing",
             "Stage lighting",
             "Cameras"
           ],
           "image": {
-            "url": "/images/photos/weddings/party.webp",
-            "alt": "Wedding party lined up in the park"
+            "url": "/media/photos/stock-15964954.webp",
+            "alt": "Newlyweds and guests dancing under strings of lights at night"
           }
         },
         {
@@ -121,6 +133,50 @@
             "url": "/images/photos/crew/studio.webp",
             "alt": "Sound studio with a large mixing console"
           }
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "label": "Weddings of Every Tradition",
+      "title": "Every family has its own way",
+      "text": "A church, a garden, a hall full of drums. Tell us how your ceremony goes and what must not be missed, and we plan the cameras and the microphones around it.",
+      "images": [
+        {
+          "url": "/media/photos/stock-8815291.webp",
+          "alt": "Pastor joining the hands of a bride and groom"
+        },
+        {
+          "url": "/media/photos/stock-37008377.webp",
+          "alt": "Laughing Ghanaian bride in gold jewellery and beads"
+        },
+        {
+          "url": "/media/photos/stock-33006935.webp",
+          "alt": "Sikh groom in a turban with his bride"
+        },
+        {
+          "url": "/media/photos/stock-5096260.webp",
+          "alt": "Couple in red walking under the raised arms of their friends"
+        },
+        {
+          "url": "/media/photos/stock-35516036.webp",
+          "alt": "Groom in blue and bride in orange arriving with musicians"
+        },
+        {
+          "url": "/media/photos/stock-17607847.webp",
+          "alt": "Couple in traditional Nepali dress dancing"
+        },
+        {
+          "url": "/images/photos/weddings/party.webp",
+          "alt": "Wedding party lined up in the park"
+        },
+        {
+          "url": "/media/photos/stock-34538722.webp",
+          "alt": "Father hugging the bride in front of the guests"
+        },
+        {
+          "url": "/media/photos/stock-29891286.webp",
+          "alt": "Couple cutting their wedding cake"
         }
       ]
     },
@@ -151,6 +207,24 @@
           "text": "Venue, budget, caterer, decor and entertainment, coordinated by our event management team."
         }
       ]
+    },
+    {
+      "type": "cinema",
+      "label": "For the Years After",
+      "title": "The day goes fast. The film stays.",
+      "text": "One evening, years from now, somebody will ask what the wedding was like. You will put the film on, and hear the voices again.",
+      "video": "/media/reel-weddings.mp4",
+      "image": {
+        "url": "/media/photos/reel-weddings.webp",
+        "alt": "A toast, a first dance and a full dance floor at three weddings"
+      },
+      "loop": true,
+      "playLabel": "Play the film",
+      "pauseLabel": "Pause the film",
+      "button": {
+        "label": "Get a Wedding Quote",
+        "link": "/contact?service=weddings"
+      }
     },
     {
       "type": "faq",

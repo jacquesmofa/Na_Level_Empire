@@ -52,6 +52,7 @@ const L = (label: string, hint?: string): Label => (hint ? { label, hint } : { l
 
 const LABELS: Record<string, Label> = {
   // service pages
+  film: L('Short silent film', 'Plays over the photo once the page has loaded'),
   needs: L('Services to tick in the quote form', 'Same words as the services in the contact form'),
   facts: L('Key facts'),
   scenes: L('Scenes'),

@@ -1,6 +1,7 @@
 import type { SectionOf } from '@/content';
 import CmsImage from '@/components/ui/CmsImage';
 import LocalizedLink from '@/components/ui/LocalizedLink';
+import LoopFilm from '@/components/ui/LoopFilm';
 import SectionLabel from '@/components/ui/SectionLabel';
 import Waveform from '@/components/ui/Waveform';
 
@@ -19,6 +20,7 @@ export default function ServiceHeroBlock({ block }: { block: SectionOf<'serviceH
       <div className={`service-bleed mt-8 grid items-start gap-x-14 gap-y-9 md:mt-9 ${left ? 'is-left' : ''}`}>
         <div className={`focus-lock focus-on relative overflow-hidden bg-sand ${left ? 'lg:rounded-r-[28px]' : 'lg:order-2 lg:rounded-l-[28px]'}`}>
           <CmsImage image={block.image} width={1500} height={940} sizes="(min-width: 1024px) 64vw, 100vw" priority className="aspect-[4/3] w-full object-cover md:aspect-[16/10]" />
+          {block.film && <LoopFilm {...block.film} overPhoto className="absolute inset-0 h-full w-full object-cover" />}
         </div>
         <div className={`px-6 md:px-12 lg:px-0 ${left ? 'lg:pr-12' : 'lg:order-1 lg:pl-12'}`}>
           <p className="m-0 text-[1.12rem] leading-[1.7] text-ink/80">{block.text}</p>

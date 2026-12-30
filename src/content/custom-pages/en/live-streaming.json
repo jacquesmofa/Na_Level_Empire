@@ -39,6 +39,12 @@
         "url": "/media/photos/stock-39579124.webp",
         "alt": "Live broadcast switcher and monitors"
       },
+      "film": {
+        "video": "/media/reel-live-streaming.mp4",
+        "alt": "A hand on a video switcher, a streaming crew at work and a speaker on stage",
+        "playLabel": "Play the film",
+        "pauseLabel": "Pause the film"
+      },
       "facts": [
         {
           "label": "Afterward",

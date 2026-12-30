@@ -1689,6 +1689,12 @@ collections:
                     i18n: true
                     widget: string
                     maxlength: 40
+                  - name: pauseLabel
+                    label: "Stop button (screen readers)"
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 40
                   - name: button
                     label: Button
                     required: false
@@ -1845,6 +1851,37 @@ collections:
                         value: left
                       - label: Right
                         value: right
+                  - name: film
+                    label: Short silent film
+                    hint: Plays over the photo once the page has loaded
+                    required: false
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: video
+                        label: Film file
+                        hint: "A file in public/media/, like /media/two-ways-trailer.mp4"
+                        i18n: duplicate
+                        widget: string
+                        pattern:
+                          - "^\\/media\\/[\\w-]+\\.mp4$"
+                          - "Use a site path like /contact or a full https:// link"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        i18n: true
+                        widget: string
+                        maxlength: 150
+                      - name: playLabel
+                        label: "Play button (screen readers)"
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: pauseLabel
+                        label: "Stop button (screen readers)"
+                        i18n: true
+                        widget: string
+                        maxlength: 40
                   - name: facts
                     label: Key facts
                     i18n: true
