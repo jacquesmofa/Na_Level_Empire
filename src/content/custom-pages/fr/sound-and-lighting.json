@@ -1,0 +1,186 @@
+{
+  "title": "Son et éclairage",
+  "slug": "sound-and-lighting",
+  "showInNav": false,
+  "navOrder": 3,
+  "service": {
+    "name": "Son et éclairage",
+    "summary": "Micros, haut-parleurs, mixage et éclairage de scène, avec des opérateurs.",
+    "needs": [
+      "Son et éclairage de scène"
+    ]
+  },
+  "seo": {
+    "title": "Sonorisation et éclairage d’événement à Toronto | Na Level",
+    "description": "Micros, haut-parleurs, mixage et éclairage de scène avec opérateurs pour congrès, mariages, galas et festivals à Toronto. Demandez une soumission écrite."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "eyebrow": "Pour la scène, la salle et le plein air",
+      "title": "Son et éclairage",
+      "titleAccent": "avec opérateurs",
+      "text": "Vos invités doivent entendre chaque mot et voir chaque visage, de la première rangée à la dernière. Nous apportons les micros, les haut-parleurs et les lumières, avec les personnes qui les font marcher.",
+      "buttons": [
+        {
+          "label": "Soumission son et éclairage",
+          "link": "/contact?service=sound-and-lighting"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/cultural-fusion/runway.webp",
+        "alt": "Scène éclairée entre deux rangées d’invités"
+      },
+      "facts": [
+        {
+          "label": "Lieux",
+          "text": "À l’intérieur ou en plein air, de la salle communautaire au festival"
+        },
+        {
+          "label": "Sur place",
+          "text": "Des opérateurs aux consoles pendant votre événement"
+        },
+        {
+          "label": "Prix",
+          "text": "Une soumission écrite, expliquée en langage clair avant le début du travail"
+        }
+      ]
+    },
+    {
+      "type": "lightDesk",
+      "label": "Essayez",
+      "title": "Réglez la lumière vous-même",
+      "text": "Glissez les curseurs, ou choisissez un moment. La photo vient de Toronto Cultural Fusion, que notre équipe a couvert.",
+      "image": {
+        "url": "/images/photos/cultural-fusion/panel.webp",
+        "alt": "Trois panélistes en discussion sur scène"
+      },
+      "frontLabel": "Face",
+      "washLabel": "Couleur",
+      "backLabel": "Contre-jour",
+      "soundLabel": "Son",
+      "presetsLabel": "Que se passe-t-il sur scène?",
+      "presets": [
+        {
+          "name": "Un discours",
+          "text": "Des visages bien éclairés, un fond calme, une voix bien présente.",
+          "front": 78,
+          "wash": 0,
+          "back": 12,
+          "sound": 45
+        },
+        {
+          "name": "Une remise de prix",
+          "text": "Une lumière chaude venue de l’arrière détache la personne primée du noir.",
+          "front": 52,
+          "wash": 0,
+          "back": 85,
+          "sound": 64
+        },
+        {
+          "name": "Un spectacle",
+          "text": "La couleur prend le dessus, la musique remplit la salle, les visages vont et viennent.",
+          "front": 38,
+          "wash": 78,
+          "back": 45,
+          "sound": 96
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "La personne à la console",
+      "title": "L’équipement n’écoute pas. Un opérateur, oui.",
+      "paragraphs": [
+        "Un invité parle trop bas. Un micro se met à siffler. Quarante personnes de plus entrent. Quelqu’un doit l’entendre et corriger avant que votre public s’en rende compte.",
+        "C’est pourquoi notre son et notre éclairage viennent avec des opérateurs. Si vous préférez tout faire vous-même, vous pouvez aussi louer l’équipement seul."
+      ],
+      "image": {
+        "url": "/images/photos/crew/studio.webp",
+        "alt": "Studio de son avec une grande console"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
+      "type": "detailList",
+      "label": "Ce que nous apportons",
+      "title": "Adapté à votre salle",
+      "text": "Dites-nous la taille de la salle, le nombre d’invités et ce qui se passe sur scène. Nous planifions le reste.",
+      "items": [
+        {
+          "title": "Micros",
+          "text": "Pour un conférencier, un panel, une chorale ou les questions du public."
+        },
+        {
+          "title": "Haut-parleurs",
+          "text": "Placés pour que la dernière rangée entende aussi bien que la première, sans casser les oreilles de personne."
+        },
+        {
+          "title": "Mixage",
+          "text": "Les voix, la musique et les vidéos équilibrées pendant tout l’événement."
+        },
+        {
+          "title": "Éclairage de scène",
+          "text": "Une lumière qui met les visages en valeur, soutient le spectacle et convient aux caméras."
+        },
+        {
+          "title": "Enregistrement et diffusion",
+          "text": "Le même son peut servir à un enregistrement ou à une diffusion en direct, avec la même équipe."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Avant de réserver",
+      "title": "Vos questions sur le son et l’éclairage",
+      "items": [
+        {
+          "question": "Combien coûte la sonorisation d’un événement?",
+          "answer": "Cela dépend de la salle, du nombre d’invités, de la durée et de l’équipement. Envoyez-nous ces détails et vous recevez une soumission écrite, expliquée en langage clair."
+        },
+        {
+          "question": "Un opérateur vient-il avec l’équipement?",
+          "answer": "Oui, pour notre service de son et d’éclairage. La location d’équipement sans opérateur est un service distinct."
+        },
+        {
+          "question": "Travaillez-vous en plein air?",
+          "answer": "Oui. Parlez-nous du terrain, de l’électricité disponible et de votre plan en cas de pluie, pour que nous puissions nous préparer."
+        },
+        {
+          "question": "Notre salle a déjà un système de son. Pouvez-vous l’utiliser?",
+          "answer": "Souvent, oui. Envoyez-nous le nom de la salle et ce qu’elle possède. Nous vérifions à la planification et apportons ce qui manque."
+        },
+        {
+          "question": "Pouvez-vous aussi filmer l’événement?",
+          "answer": "Oui. La captation, le montage et la diffusion en direct peuvent s’ajouter à la même soumission, avec une seule personne-ressource."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "Autres services",
+      "title": "Souvent demandés ensemble"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Où est votre scène?",
+      "text": "Dites-nous la date, la salle et le nombre d’invités. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Soumission son et éclairage",
+          "link": "/contact?service=sound-and-lighting"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

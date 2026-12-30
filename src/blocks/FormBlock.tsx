@@ -1,6 +1,6 @@
 import { useEffect, useId, useState, type FormEvent } from 'react';
 import { useLocation } from 'react-router-dom';
-import type { SectionOf, SiteSettings } from '@/content';
+import { getCustomPages, type SectionOf, type SiteSettings } from '@/content';
 import Honeypot from '@/components/ui/Honeypot';
 import LocalizedLink from '@/components/ui/LocalizedLink';
 import SectionLabel from '@/components/ui/SectionLabel';
@@ -28,11 +28,13 @@ export default function FormBlock({ block, settings }: { block: SectionOf<'form'
     const q = new URLSearchParams(search);
     const match = block.topics.find((t) => t.topic === q.get('team'));
     if (match) setTopic(match.topic);
-    const needs = q.getAll('need');
+    // The service pages link here with ?service=<their address>.
+    const from = getCustomPages(locale).find((p) => p.slug === q.get('service'))?.service;
+    const needs = from?.needs ?? q.getAll('need');
     if (needs.length) setServices(block.serviceOptions.filter((s) => needs.includes(s)));
-    const occasion = q.get('occasion')?.slice(0, 60);
+    const occasion = from ? from.occasion : q.get('occasion')?.slice(0, 60);
     if (occasion) setMessage((m) => m || `${occasion}\n\n`);
-  }, [search, block.topics, block.serviceOptions]);
+  }, [search, block.topics, block.serviceOptions, locale]);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();

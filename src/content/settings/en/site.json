@@ -87,16 +87,45 @@
     ],
     "servicesTitle": "Services",
     "services": [
-      "Sound & Stage Lighting",
-      "Live Streaming",
-      "Event Filming",
-      "Editing & Post-Production",
-      "Content Creation",
-      "Promotional & Training Videos",
-      "Documentaries",
-      "Event Management",
-      "Equipment Rental",
-      "Film & Television"
+      {
+        "label": "Weddings",
+        "link": "/weddings"
+      },
+      {
+        "label": "Sound & Stage Lighting",
+        "link": "/sound-and-lighting"
+      },
+      {
+        "label": "Live Streaming",
+        "link": "/live-streaming"
+      },
+      {
+        "label": "Event Filming",
+        "link": "/event-filming"
+      },
+      {
+        "label": "Editing & Post-Production"
+      },
+      {
+        "label": "Content Creation",
+        "link": "/content-creation"
+      },
+      {
+        "label": "Promotional & Training Videos"
+      },
+      {
+        "label": "Documentaries"
+      },
+      {
+        "label": "Event Management"
+      },
+      {
+        "label": "Equipment Rental"
+      },
+      {
+        "label": "Film & Television",
+        "link": "/work"
+      }
     ],
     "legalTitle": "Contact",
     "legal": [],

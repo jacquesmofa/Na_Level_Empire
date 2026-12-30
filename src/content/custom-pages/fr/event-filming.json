@@ -1,0 +1,247 @@
+{
+  "title": "Captation d’événements",
+  "slug": "event-filming",
+  "showInNav": false,
+  "navOrder": 4,
+  "service": {
+    "name": "Captation et montage",
+    "summary": "Galas, festivals, sports et événements communautaires, filmés et montés.",
+    "needs": [
+      "Captation et enregistrement",
+      "Montage et postproduction"
+    ]
+  },
+  "seo": {
+    "title": "Captation vidéo d’événements à Toronto | Na Level Empire",
+    "description": "Captation vidéo à Toronto pour galas, festivals, sports, congrès et événements communautaires. Enregistrement complet, moments forts et courts extraits."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "imageSide": "left",
+      "eyebrow": "Galas, festivals, sports et événements communautaires",
+      "title": "Captation vidéo",
+      "titleAccent": "et montage d’événements",
+      "text": "Un événement dure quelques heures. Son film peut servir des années. Nous captons votre événement avec une image et un son de même qualité, puis nous le montons pour les gens qui doivent le voir.",
+      "buttons": [
+        {
+          "label": "Soumission pour une captation",
+          "link": "/contact?service=event-filming"
+        },
+        {
+          "label": "Voir les photos",
+          "link": "/gallery"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/crew/filming.webp",
+        "alt": "L’équipe de Na Level Empire filme un congrès"
+      },
+      "facts": [
+        {
+          "label": "Vous recevez",
+          "text": "Des fichiers finis, avec les noms, les dates et les lieux"
+        },
+        {
+          "label": "Sous-titres",
+          "text": "En français et en anglais"
+        },
+        {
+          "label": "Où",
+          "text": "Toronto et ses environs avec notre équipe, et partout au Canada avec des équipes locales"
+        }
+      ]
+    },
+    {
+      "type": "cutRoom",
+      "label": "Essayez",
+      "title": "Une journée filmée, trois films à partager",
+      "text": "Choisissez une version et voyez quels plans y restent. Ce sont nos images du Carnaval des Caraïbes de Toronto.",
+      "clipsLabel": "Les plans de la journée",
+      "playLabel": "Lecture",
+      "pauseLabel": "Pause",
+      "clips": [
+        {
+          "url": "/images/photos/caribana/purple-band.webp",
+          "alt": "Troupe de carnaval en plumes violettes et turquoise"
+        },
+        {
+          "url": "/images/photos/caribana/truck.webp",
+          "alt": "Participante sur la roue d’un camion"
+        },
+        {
+          "url": "/images/photos/caribana/parade-route.webp",
+          "alt": "La foule le long du parcours"
+        },
+        {
+          "url": "/images/photos/caribana/float.webp",
+          "alt": "Costume géant orange et rose sur le parcours"
+        },
+        {
+          "url": "/images/photos/caribana/feathers.webp",
+          "alt": "Deux participants en plumes arc-en-ciel"
+        },
+        {
+          "url": "/images/photos/caribana/road.webp",
+          "alt": "Danseuses sur la route devant un camion rouge"
+        },
+        {
+          "url": "/images/photos/caribana/troupe.webp",
+          "alt": "Troupe de carnaval en plumes vertes et turquoise"
+        },
+        {
+          "url": "/images/photos/caribana/masqueraders.webp",
+          "alt": "Des amis en plumes vives posent sur la route"
+        },
+        {
+          "url": "/images/photos/caribana/flags.webp",
+          "alt": "Des drapeaux des Caraïbes côte à côte"
+        },
+        {
+          "url": "/images/photos/caribana/lake-sunset.webp",
+          "alt": "Toronto de l’autre côté du lac au coucher du soleil"
+        }
+      ],
+      "versions": [
+        {
+          "name": "Enregistrement complet",
+          "text": "L’événement du début à la fin, pour vos archives, vos membres et ceux qui n’ont pas pu venir.",
+          "ratio": "16:9",
+          "picks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "name": "Moments forts",
+          "text": "Les meilleurs moments en musique, pour votre site, vos commanditaires et l’invitation de l’an prochain.",
+          "ratio": "16:9",
+          "picks": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "name": "Courts extraits",
+          "text": "Un moment à la fois, à la verticale pour le téléphone, pour les réseaux sociaux pendant qu’on parle encore de votre événement.",
+          "ratio": "9:16",
+          "picks": [
+            2,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "Ce que nous filmons",
+      "title": "Chaque événement a son rythme",
+      "text": "Une finale de soccer n’attend pas la caméra, et un gala ne veut pas la voir. Nous formons l’équipe selon votre type d’événement.",
+      "items": [
+        {
+          "title": "Galas et remises de prix",
+          "text": "Les noms, les discours et la réaction de la salle, filmés avec discrétion."
+        },
+        {
+          "title": "Festivals et défilés",
+          "text": "La danse, la musique et les costumes, sur la route ou sur scène. Notre équipe a couvert le Carnaval des Caraïbes de Toronto et Toronto Cultural Fusion."
+        },
+        {
+          "title": "Sports et tournois",
+          "text": "Le match, les joueurs et les partisans. Notre équipe a couvert la Coupe d’Afrique des Nations Canada à Brampton."
+        },
+        {
+          "title": "Anniversaires",
+          "text": "Les gens que vous aimez réunis, et des voix que vous voudrez réentendre."
+        },
+        {
+          "title": "Programmes communautaires",
+          "text": "Une trace claire pour vos membres, votre conseil et les bailleurs de fonds qui l’ont rendu possible."
+        }
+      ],
+      "button": {
+        "label": "Photos d’événements",
+        "link": "/gallery"
+      }
+    },
+    {
+      "type": "textImage",
+      "label": "Le regard derrière la caméra",
+      "title": "Filmé par des gens qui font des films",
+      "paragraphs": [
+        "Notre fondateur, Elvis Tanwie, est un réalisateur primé qui compte plus de cinquante projets. Cette expérience décide où se place la caméra quand arrive votre minute la plus importante.",
+        "Chaque production compte aussi un stagiaire rémunéré, avec un mentor désigné. Votre événement aide quelqu’un à commencer sa carrière."
+      ],
+      "image": {
+        "url": "/images/photos/crew/boat.webp",
+        "alt": "Elvis Tanwie filme à bord d’un bateau"
+      },
+      "imageSide": "right",
+      "background": "light",
+      "button": {
+        "label": "Films et prix",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "faq",
+      "label": "Avant de réserver",
+      "title": "Vos questions sur la captation",
+      "items": [
+        {
+          "question": "Combien coûte la captation d’un événement?",
+          "answer": "Cela dépend des heures, de l’équipe et des films que vous voulez à la fin. Envoyez-nous la date, le lieu et vos besoins, et vous recevez une soumission écrite, expliquée en langage clair."
+        },
+        {
+          "question": "Quand recevons-nous la vidéo?",
+          "answer": "La date de livraison dépend de la durée du film et du nombre de versions. Nous la fixons avec vous avant l’événement."
+        },
+        {
+          "question": "Pouvons-nous avoir de courtes vidéos pour les réseaux sociaux?",
+          "answer": "Oui. Dites-le avant l’événement, pour que le caméraman filme aussi pour un écran vertical."
+        },
+        {
+          "question": "Pouvez-vous monter une vidéo que nous avons filmée?",
+          "answer": "Oui. Le montage et la postproduction sont aussi un service à part entière. Dites-nous combien d’images vous avez et ce que vous voulez en faire."
+        },
+        {
+          "question": "Filmez-vous à l’extérieur de Toronto?",
+          "answer": "Oui, partout au Canada, avec des équipes locales. Indiquez la ville dans votre demande."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "Autres services",
+      "title": "Souvent demandés ensemble"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Que voulez-vous que l’on retienne?",
+      "text": "Dites-nous la date, le lieu et à qui le film est destiné. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Soumission pour une captation",
+          "link": "/contact?service=event-filming"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

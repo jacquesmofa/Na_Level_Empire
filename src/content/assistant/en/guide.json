@@ -261,6 +261,10 @@
       "answer": "Yes. Couples usually choose filming, editing, sound and lighting, and a live stream for family who cannot travel. You can see real weddings in the gallery.",
       "links": [
         {
+          "label": "Weddings",
+          "link": "/weddings"
+        },
+        {
           "label": "Wedding Photos",
           "link": "/gallery"
         }
@@ -320,8 +324,8 @@
       "answer": "Yes: conferences, summits, symposiums, workshops and webinars. We handle microphones, sound, stage lighting, live streaming and a recording afterward.",
       "links": [
         {
-          "label": "All Services",
-          "link": "/services"
+          "label": "Conferences and Live Streaming",
+          "link": "/live-streaming"
         }
       ],
       "related": [
@@ -467,8 +471,8 @@
       "answer": "Yes. Microphones, speakers, sound mixing and stage lighting, with operators who run it for you.",
       "links": [
         {
-          "label": "All Services",
-          "link": "/services"
+          "label": "Sound and Lighting",
+          "link": "/sound-and-lighting"
         }
       ],
       "related": [
@@ -498,8 +502,8 @@
       "answer": "Yes. We stream events and webinars for people who cannot attend, and you keep a recording afterward.",
       "links": [
         {
-          "label": "All Services",
-          "link": "/services"
+          "label": "Live Streaming",
+          "link": "/live-streaming"
         }
       ],
       "related": [
@@ -529,8 +533,8 @@
       "answer": "Yes. Event filming and audio recording, then editing and post-production. A department lead runs the shoot and is your single point of contact.",
       "links": [
         {
-          "label": "All Services",
-          "link": "/services"
+          "label": "Event Filming",
+          "link": "/event-filming"
         }
       ],
       "related": [

@@ -5,6 +5,9 @@ import CallToActionBlock from './CallToActionBlock';
 import CardGridBlock from './CardGridBlock';
 import CinemaBlock from './CinemaBlock';
 import CoverageBlock from './CoverageBlock';
+import CutRoomBlock from './CutRoomBlock';
+import DetailListBlock from './DetailListBlock';
+import FaqBlock from './FaqBlock';
 import FilmographyBlock from './FilmographyBlock';
 import FilmStripBlock from './FilmStripBlock';
 import FormBlock from './FormBlock';
@@ -15,6 +18,7 @@ import GradeSliderBlock from './GradeSliderBlock';
 import HeroBlock from './HeroBlock';
 import JobsListBlock from './JobsListBlock';
 import LatestWorkBlock from './LatestWorkBlock';
+import LightDeskBlock from './LightDeskBlock';
 import NewsFeedBlock from './NewsFeedBlock';
 import PageHeaderBlock from './PageHeaderBlock';
 import PartnersBlock from './PartnersBlock';
@@ -22,6 +26,10 @@ import ProjectsGridBlock from './ProjectsGridBlock';
 import { ProjectsFilterBar, ProjectsFilterProvider } from './projectsFilter';
 import QuoteBlock from './QuoteBlock';
 import RichTextBlock from './RichTextBlock';
+import RunSheetBlock from './RunSheetBlock';
+import ServiceHeroBlock from './ServiceHeroBlock';
+import ServiceLinksBlock from './ServiceLinksBlock';
+import SwitcherBlock from './SwitcherBlock';
 import StatsBandBlock from './StatsBandBlock';
 import TeamGridBlock from './TeamGridBlock';
 import TextImageBlock from './TextImageBlock';
@@ -85,6 +93,22 @@ export default function BlockRenderer({ sections, settings }: { sections: Sectio
         return <VideoGridBlock block={s} videos={getVideos(locale)} />;
       case 'teamGrid':
         return <TeamGridBlock block={s} team={getTeam(locale)} />;
+      case 'serviceHero':
+        return <ServiceHeroBlock block={s} />;
+      case 'runSheet':
+        return <RunSheetBlock block={s} />;
+      case 'switcher':
+        return <SwitcherBlock block={s} />;
+      case 'lightDesk':
+        return <LightDeskBlock block={s} />;
+      case 'cutRoom':
+        return <CutRoomBlock block={s} />;
+      case 'detailList':
+        return <DetailListBlock block={s} />;
+      case 'faq':
+        return <FaqBlock block={s} />;
+      case 'serviceLinks':
+        return <ServiceLinksBlock block={s} />;
       case 'coverage':
         return <CoverageBlock block={s} />;
       case 'filmography':

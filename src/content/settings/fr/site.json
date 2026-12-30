@@ -87,16 +87,45 @@
     ],
     "servicesTitle": "Services",
     "services": [
-      "Son et éclairage de scène",
-      "Diffusion en direct",
-      "Captation d’événements",
-      "Montage et postproduction",
-      "Création de contenu",
-      "Vidéos promotionnelles et de formation",
-      "Documentaires",
-      "Gestion d’événements",
-      "Location d’équipement",
-      "Cinéma et télévision"
+      {
+        "label": "Mariages",
+        "link": "/weddings"
+      },
+      {
+        "label": "Son et éclairage de scène",
+        "link": "/sound-and-lighting"
+      },
+      {
+        "label": "Diffusion en direct",
+        "link": "/live-streaming"
+      },
+      {
+        "label": "Captation d’événements",
+        "link": "/event-filming"
+      },
+      {
+        "label": "Montage et postproduction"
+      },
+      {
+        "label": "Création de contenu",
+        "link": "/content-creation"
+      },
+      {
+        "label": "Vidéos promotionnelles et de formation"
+      },
+      {
+        "label": "Documentaires"
+      },
+      {
+        "label": "Gestion d’événements"
+      },
+      {
+        "label": "Location d’équipement"
+      },
+      {
+        "label": "Cinéma et télévision",
+        "link": "/work"
+      }
     ],
     "legalTitle": "Nous joindre",
     "legal": [],

@@ -60,7 +60,15 @@ export default function Footer({ settings, extraLinks = [] }: { settings: SiteSe
           <h3 className={title}>{footer.servicesTitle}</h3>
           <ul className="m-0 flex list-none flex-col gap-3 p-0 text-cream/80">
             {footer.services.map((s) => (
-              <li key={s}>{s}</li>
+              <li key={s.label}>
+                {s.link ? (
+                  <LocalizedLink to={s.link} className={LINK}>
+                    {s.label}
+                  </LocalizedLink>
+                ) : (
+                  s.label
+                )}
+              </li>
             ))}
           </ul>
         </div>

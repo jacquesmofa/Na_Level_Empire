@@ -6,7 +6,7 @@
  * Run after changing a page title:  node scripts/share-cards.mjs
  * Needs Chrome and playwright-core (CHROME=/path/to/chrome, PLAYWRIGHT=/path/to/playwright-core/index.mjs).
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
@@ -55,8 +55,10 @@ let n = 0;
 for (const lang of ['en', 'fr']) {
   mkdirSync(resolve(root, `public/social/${lang}`), { recursive: true });
   const tagline = lang === 'en' ? 'Film, audiovisual and events, Toronto' : 'Cinéma, audiovisuel et événements, Toronto';
-  for (const id of PAGES) {
-    const p = read(`src/content/pages/${lang}/${id}.json`);
+  // The fixed pages, then the service pages (src/content/custom-pages).
+  const extra = readdirSync(resolve(root, `src/content/custom-pages/${lang}`)).map((f) => f.replace('.json', ''));
+  for (const id of [...PAGES, ...extra]) {
+    const p = read(extra.includes(id) ? `src/content/custom-pages/${lang}/${id}.json` : `src/content/pages/${lang}/${id}.json`);
     const first = p.sections[0];
     let kicker, title;
     if (first.type === 'hero') {
@@ -78,7 +80,7 @@ for (const lang of ['en', 'fr']) {
       let s = 128;
       while (h.scrollHeight > 215 && s > 60) h.style.fontSize = `${(s -= 4)}px`;
     });
-    writeFileSync(resolve(root, `public/social/${lang}/${SLUG[id]}.jpg`), await page.screenshot({ type: 'jpeg', quality: 86 }));
+    writeFileSync(resolve(root, `public/social/${lang}/${(SLUG[id] ?? id)}.jpg`), await page.screenshot({ type: 'jpeg', quality: 86 }));
     n++;
   }
 }

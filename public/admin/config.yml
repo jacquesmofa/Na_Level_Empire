@@ -1775,6 +1775,554 @@ collections:
                         i18n: true
                         widget: text
                         maxlength: 160
+              - name: serviceHero
+                label: Service page header
+                widget: object
+                fields:
+                  - name: eyebrow
+                    label: Small gold label
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 30
+                  - name: titleAccent
+                    label: "Gold word(s) after the title"
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: text
+                    label: Text
+                    i18n: true
+                    widget: text
+                    maxlength: 320
+                  - name: buttons
+                    label: Buttons
+                    i18n: true
+                    widget: list
+                    min: 1
+                    max: 2
+                    fields:
+                      - name: label
+                        label: Label
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: link
+                        label: Link
+                        hint: "A page of this site like /contact, or a full https:// address"
+                        i18n: duplicate
+                        widget: string
+                        pattern:
+                          - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                          - "Use a site path like /contact or a full https:// link"
+                  - name: image
+                    label: Image
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: imageSide
+                    label: Image side
+                    required: false
+                    i18n: duplicate
+                    widget: select
+                    options:
+                      - label: Left
+                        value: left
+                      - label: Right
+                        value: right
+                  - name: facts
+                    label: Key facts
+                    i18n: true
+                    widget: list
+                    min: 2
+                    max: 4
+                    fields:
+                      - name: label
+                        label: Label
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 120
+              - name: runSheet
+                label: Day told scene by scene
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: sceneLabel
+                    label: Word on the slate
+                    hint: e.g. Scene
+                    i18n: true
+                    widget: string
+                    maxlength: 20
+                  - name: crewLabel
+                    label: Label above the crew list
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: scenes
+                    label: Scenes
+                    i18n: true
+                    widget: list
+                    min: 3
+                    max: 6
+                    fields:
+                      - name: title
+                        label: Title
+                        i18n: true
+                        widget: string
+                        maxlength: 50
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 320
+                      - name: crew
+                        label: What the crew brings
+                        i18n: true
+                        widget: list
+                        min: 1
+                        max: 4
+                        field:
+                          name: item
+                          label: What the crew brings
+                          widget: string
+                          maxlength: 50
+                      - name: image
+                        label: Image
+                        i18n: true
+                        widget: object
+                        fields:
+                          - name: url
+                            label: Image file
+                            widget: image
+                            i18n: duplicate
+                            hint: "Choose or upload in Cloudinary (folder nlem)"
+                          - name: alt
+                            label: Image description
+                            hint: "What the image shows, for people using screen readers (required)"
+                            widget: string
+                            i18n: true
+                            maxlength: 150
+              - name: switcher
+                label: "Camera switcher (live)"
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: onAirLabel
+                    label: "\"On air\" label"
+                    i18n: true
+                    widget: string
+                    maxlength: 20
+                  - name: camerasLabel
+                    label: Label above the cameras
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: autoLabel
+                    label: Automatic button
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: stopLabel
+                    label: Stop button
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: cameras
+                    label: Cameras
+                    i18n: true
+                    widget: list
+                    min: 3
+                    max: 4
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 30
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 140
+                      - name: image
+                        label: Image
+                        i18n: true
+                        widget: object
+                        fields:
+                          - name: url
+                            label: Image file
+                            widget: image
+                            i18n: duplicate
+                            hint: "Choose or upload in Cloudinary (folder nlem)"
+                          - name: alt
+                            label: Image description
+                            hint: "What the image shows, for people using screen readers (required)"
+                            widget: string
+                            i18n: true
+                            maxlength: 150
+              - name: lightDesk
+                label: Light and sound desk
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: image
+                    label: Image
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: frontLabel
+                    label: "First fader (front light)"
+                    i18n: true
+                    widget: string
+                    maxlength: 24
+                  - name: washLabel
+                    label: "Second fader (colour)"
+                    i18n: true
+                    widget: string
+                    maxlength: 24
+                  - name: backLabel
+                    label: "Third fader (back light)"
+                    i18n: true
+                    widget: string
+                    maxlength: 24
+                  - name: soundLabel
+                    label: "Fourth fader (sound)"
+                    i18n: true
+                    widget: string
+                    maxlength: 24
+                  - name: presetsLabel
+                    label: Label above the ready-made settings
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: presets
+                    label: Ready-made settings
+                    i18n: true
+                    widget: list
+                    min: 2
+                    max: 4
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 30
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 200
+                      - name: front
+                        label: "Front light (0 to 100)"
+                        i18n: duplicate
+                        widget: number
+                        value_type: int
+                        min: 0
+                        max: 100
+                      - name: wash
+                        label: "Colour (0 to 100)"
+                        i18n: duplicate
+                        widget: number
+                        value_type: int
+                        min: 0
+                        max: 100
+                      - name: back
+                        label: "Back light (0 to 100)"
+                        i18n: duplicate
+                        widget: number
+                        value_type: int
+                        min: 0
+                        max: 100
+                      - name: sound
+                        label: "Sound (0 to 100)"
+                        i18n: duplicate
+                        widget: number
+                        value_type: int
+                        min: 0
+                        max: 100
+              - name: cutRoom
+                label: Edit table
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
+                  - name: clipsLabel
+                    label: Label above the shots
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: playLabel
+                    label: "Play button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 30
+                  - name: pauseLabel
+                    label: "Stop button (screen readers)"
+                    i18n: true
+                    widget: string
+                    maxlength: 30
+                  - name: clips
+                    label: "Shots, in the order of the day"
+                    i18n: true
+                    widget: list
+                    min: 6
+                    max: 12
+                    fields:
+                      - name: url
+                        label: Image file
+                        widget: image
+                        i18n: duplicate
+                        hint: "Choose or upload in Cloudinary (folder nlem)"
+                      - name: alt
+                        label: Image description
+                        hint: "What the image shows, for people using screen readers (required)"
+                        widget: string
+                        i18n: true
+                        maxlength: 150
+                  - name: versions
+                    label: Finished films
+                    i18n: true
+                    widget: list
+                    min: 2
+                    max: 4
+                    fields:
+                      - name: name
+                        label: Name
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 220
+                      - name: ratio
+                        label: Shape
+                        i18n: duplicate
+                        widget: select
+                        options:
+                          - label: "16:9"
+                            value: "16:9"
+                          - label: "9:16"
+                            value: "9:16"
+                      - name: picks
+                        label: Shots kept
+                        hint: "Numbers of the shots, starting at 1"
+                        i18n: true
+                        widget: list
+                        min: 2
+                        max: 12
+                        field:
+                          name: item
+                          label: Shots kept
+                          widget: string
+              - name: detailList
+                label: List of details
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 400
+                  - name: items
+                    label: Tiles
+                    hint: "Exactly 3: the first is the large tile"
+                    i18n: true
+                    widget: list
+                    min: 3
+                    max: 8
+                    fields:
+                      - name: title
+                        label: Title
+                        i18n: true
+                        widget: string
+                        maxlength: 60
+                      - name: text
+                        label: Text
+                        i18n: true
+                        widget: text
+                        maxlength: 300
+                  - name: button
+                    label: Button
+                    required: false
+                    i18n: true
+                    widget: object
+                    fields:
+                      - name: label
+                        label: Label
+                        i18n: true
+                        widget: string
+                        maxlength: 40
+                      - name: link
+                        label: Link
+                        hint: "A page of this site like /contact, or a full https:// address"
+                        i18n: duplicate
+                        widget: string
+                        pattern:
+                          - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                          - "Use a site path like /contact or a full https:// link"
+              - name: faq
+                label: Questions and answers
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: items
+                    label: Tiles
+                    hint: "Exactly 3: the first is the large tile"
+                    i18n: true
+                    widget: list
+                    min: 3
+                    max: 10
+                    fields:
+                      - name: question
+                        label: Question
+                        i18n: true
+                        widget: string
+                        maxlength: 120
+                      - name: answer
+                        label: Answer
+                        hint: "Only confirmed facts. {email} and {phone} become the company’s own"
+                        i18n: true
+                        widget: text
+                        maxlength: 500
+              - name: serviceLinks
+                label: Links to the service pages
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    required: false
+                    i18n: true
+                    widget: string
+                    maxlength: 60
+                  - name: title
+                    label: Title
+                    i18n: true
+                    widget: string
+                    maxlength: 80
+                  - name: text
+                    label: Text
+                    required: false
+                    i18n: true
+                    widget: text
+                    maxlength: 300
       - name: projects
         label: Services
         file: src/content/pages/{{locale}}/projects.json
@@ -1866,6 +2414,43 @@ collections:
         value_type: int
         min: 0
         max: 999
+      - name: service
+        label: Service it ticks
+        hint: Same words as a service in the contact form
+        required: false
+        i18n: true
+        widget: object
+        fields:
+          - name: name
+            label: Name
+            i18n: true
+            widget: string
+            maxlength: 60
+          - name: summary
+            label: Short description
+            hint: Shown under the name in the services list
+            i18n: true
+            widget: text
+            maxlength: 200
+          - name: needs
+            label: Services to tick in the quote form
+            hint: Same words as the services in the contact form
+            i18n: true
+            widget: list
+            min: 1
+            max: 9
+            field:
+              name: item
+              label: Services to tick in the quote form
+              widget: string
+              maxlength: 40
+          - name: occasion
+            label: Occasion it opens
+            hint: Same words as an occasion of the event planner
+            required: false
+            i18n: true
+            widget: string
+            maxlength: 40
       - name: seo
         label: Search and sharing
         hint: How this page appears in Google and when shared
@@ -2463,11 +3048,21 @@ collections:
                 i18n: true
                 widget: list
                 max: 12
-                field:
-                  name: item
-                  label: Services list
-                  widget: string
-                  maxlength: 40
+                fields:
+                  - name: label
+                    label: Label
+                    i18n: true
+                    widget: string
+                    maxlength: 40
+                  - name: link
+                    label: Link
+                    hint: "A page of this site like /contact, or a full https:// address"
+                    required: false
+                    i18n: duplicate
+                    widget: string
+                    pattern:
+                      - "^(\\/[^\\s]*|https?:\\/\\/[^\\s]+|mailto:[^\\s]+|tel:[^\\s]+|#)$"
+                      - "Use a site path like /contact or a full https:// link"
               - name: legalTitle
                 label: Legal column title
                 i18n: true

@@ -1,0 +1,247 @@
+{
+  "title": "Event Filming",
+  "slug": "event-filming",
+  "showInNav": false,
+  "navOrder": 4,
+  "service": {
+    "name": "Event Filming & Editing",
+    "summary": "Galas, festivals, sports and community events, filmed and edited.",
+    "needs": [
+      "Event Filming & Recording",
+      "Editing & Post-Production"
+    ]
+  },
+  "seo": {
+    "title": "Event Videography & Editing in Toronto | Na Level Empire",
+    "description": "Event videographers in Toronto for galas, festivals, sports, conferences and community events. Full recording, highlights and short clips for social media."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "imageSide": "left",
+      "eyebrow": "Galas, festivals, sports and community events",
+      "title": "Event filming",
+      "titleAccent": "and editing",
+      "text": "An event lasts a few hours. Its film can work for years. We record your event with pictures and sound of the same quality, then edit it for the people who need to see it.",
+      "buttons": [
+        {
+          "label": "Get a Filming Quote",
+          "link": "/contact?service=event-filming"
+        },
+        {
+          "label": "See the Photos",
+          "link": "/gallery"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/crew/filming.webp",
+        "alt": "Na Level Empire crew filming a conference"
+      },
+      "facts": [
+        {
+          "label": "You receive",
+          "text": "Finished files labelled with names, dates and places"
+        },
+        {
+          "label": "Subtitles",
+          "text": "In English and French"
+        },
+        {
+          "label": "Where",
+          "text": "Toronto and the area with our own crew, and across Canada with local crews"
+        }
+      ]
+    },
+    {
+      "type": "cutRoom",
+      "label": "Try It",
+      "title": "One day filmed, three films to share",
+      "text": "Choose a version and see which shots stay in it. These are our pictures of the Toronto Caribbean Carnival.",
+      "clipsLabel": "The shots of the day",
+      "playLabel": "Play",
+      "pauseLabel": "Pause",
+      "clips": [
+        {
+          "url": "/images/photos/caribana/purple-band.webp",
+          "alt": "Carnival band in purple and turquoise feathers"
+        },
+        {
+          "url": "/images/photos/caribana/truck.webp",
+          "alt": "Masquerader on the wheel of a truck"
+        },
+        {
+          "url": "/images/photos/caribana/parade-route.webp",
+          "alt": "Crowd along the parade route"
+        },
+        {
+          "url": "/images/photos/caribana/float.webp",
+          "alt": "Giant orange and pink carnival costume on the parade route"
+        },
+        {
+          "url": "/images/photos/caribana/feathers.webp",
+          "alt": "Two masqueraders in rainbow feathers"
+        },
+        {
+          "url": "/images/photos/caribana/road.webp",
+          "alt": "Dancers on the road in front of a red truck"
+        },
+        {
+          "url": "/images/photos/caribana/troupe.webp",
+          "alt": "Carnival troupe in green and turquoise feathers"
+        },
+        {
+          "url": "/images/photos/caribana/masqueraders.webp",
+          "alt": "Friends in bright feathers posing on the road"
+        },
+        {
+          "url": "/images/photos/caribana/flags.webp",
+          "alt": "Caribbean flags hung side by side"
+        },
+        {
+          "url": "/images/photos/caribana/lake-sunset.webp",
+          "alt": "Toronto skyline across the lake at sunset"
+        }
+      ],
+      "versions": [
+        {
+          "name": "Full recording",
+          "text": "The event from start to finish, for your archives, your members and people who could not come.",
+          "ratio": "16:9",
+          "picks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "name": "Highlights",
+          "text": "The best moments with music, for your website, your sponsors and next year’s invitation.",
+          "ratio": "16:9",
+          "picks": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "name": "Short clips",
+          "text": "One moment at a time, upright for a phone, for social media while people still talk about your event.",
+          "ratio": "9:16",
+          "picks": [
+            2,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "What We Film",
+      "title": "Every event moves differently",
+      "text": "A soccer final does not wait for the camera, and a gala does not want to see it. We plan the crew for your kind of event.",
+      "items": [
+        {
+          "title": "Galas and award ceremonies",
+          "text": "The names, the speeches and the reaction in the room, filmed discreetly."
+        },
+        {
+          "title": "Festivals and parades",
+          "text": "Dance, music and costumes, from the road or from the stage. Our crew has covered the Toronto Caribbean Carnival and Toronto Cultural Fusion."
+        },
+        {
+          "title": "Sports and tournaments",
+          "text": "The match, the players and the supporters. Our crew has covered the African Cup of Nations Canada in Brampton."
+        },
+        {
+          "title": "Birthdays and anniversaries",
+          "text": "The people you love in one place, and voices you will want to hear again."
+        },
+        {
+          "title": "Community programs",
+          "text": "A clear record for your members, your board and the funders who made it possible."
+        }
+      ],
+      "button": {
+        "label": "Event Photos",
+        "link": "/gallery"
+      }
+    },
+    {
+      "type": "textImage",
+      "label": "The Eye Behind the Camera",
+      "title": "Filmed by people who make films",
+      "paragraphs": [
+        "Our founder, Elvis Tanwie, is an award-winning director with more than fifty projects behind him. That experience decides where the camera stands when your most important minute arrives.",
+        "Every production also has a paid trainee with a named mentor. Your event helps someone begin a career."
+      ],
+      "image": {
+        "url": "/images/photos/crew/boat.webp",
+        "alt": "Elvis Tanwie filming from a boat"
+      },
+      "imageSide": "right",
+      "background": "light",
+      "button": {
+        "label": "Films and Awards",
+        "link": "/work"
+      }
+    },
+    {
+      "type": "faq",
+      "label": "Before You Book",
+      "title": "Questions about filming an event",
+      "items": [
+        {
+          "question": "How much does it cost to film an event?",
+          "answer": "It depends on the hours, the crew and the films you want at the end. Send us the date, the place and what you need, and you receive a written quote, explained in plain language."
+        },
+        {
+          "question": "When do we receive the video?",
+          "answer": "The delivery date depends on the length of the film and the number of versions. We agree on it with you before the event."
+        },
+        {
+          "question": "Can we get short videos for social media?",
+          "answer": "Yes. Say so before the event, so that the camera operator also films for an upright screen."
+        },
+        {
+          "question": "Can you edit a video that we filmed ourselves?",
+          "answer": "Yes. Editing and post-production is also a service of its own. Tell us how much footage you have and what you want to do with it."
+        },
+        {
+          "question": "Do you film outside Toronto?",
+          "answer": "Yes, across Canada, with local crews. Write the city in your request."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "More Services",
+      "title": "Often booked together"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "What do you want people to remember?",
+      "text": "Tell us the date, the place and who the film is for. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Filming Quote",
+          "link": "/contact?service=event-filming"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

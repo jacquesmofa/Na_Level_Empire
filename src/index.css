@@ -270,6 +270,116 @@
       height: 44px;
     }
   }
+  /* Service pages. The photo of the header runs off one edge of the screen. */
+  @media (min-width: 1024px) {
+    .service-bleed {
+      grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr);
+      margin-left: max(0px, calc((100vw - 1360px) / 2));
+    }
+    .service-bleed.is-left {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr);
+      margin-left: 0;
+      margin-right: max(0px, calc((100vw - 1360px) / 2));
+    }
+    .service-links.is-three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  /* Light and sound desk */
+  .light-stage {
+    transition: filter 0.6s ease;
+  }
+  .light-wash {
+    background:
+      radial-gradient(70% 90% at 0% 10%, #d21f8f, transparent 75%),
+      radial-gradient(70% 90% at 100% 10%, #2456e6, transparent 75%),
+      radial-gradient(80% 70% at 50% 110%, #e2571c, transparent 80%);
+    mix-blend-mode: screen;
+    transition: opacity 0.6s ease;
+  }
+  .light-back {
+    background:
+      radial-gradient(
+        22% 105% at 24% -8%,
+        rgba(255, 238, 204, 0.95),
+        transparent 72%
+      ),
+      radial-gradient(
+        16% 80% at 50% -10%,
+        rgba(255, 238, 204, 0.7),
+        transparent 72%
+      ),
+      radial-gradient(
+        22% 105% at 77% -8%,
+        rgba(255, 238, 204, 0.95),
+        transparent 72%
+      );
+    mix-blend-mode: screen;
+    transition: opacity 0.6s ease;
+  }
+  .fader {
+    writing-mode: vertical-lr;
+    direction: rtl;
+    appearance: none;
+    width: 44px;
+    height: clamp(190px, 24vw, 290px);
+    margin: 0;
+    cursor: ns-resize;
+    touch-action: none;
+    background: linear-gradient(#1a130e 0 0) center / 6px 100% no-repeat;
+  }
+  .fader::-webkit-slider-runnable-track {
+    background: none;
+  }
+  .fader::-webkit-slider-thumb {
+    appearance: none;
+    width: 44px;
+    height: 26px;
+    border-radius: 6px;
+    border: 0;
+    background:
+      linear-gradient(#2b211a 0 0) center / 100% 3px no-repeat,
+      linear-gradient(#f0ce86, #dfa746);
+    box-shadow: 0 6px 14px rgb(0 0 0 / 0.45);
+  }
+  .fader::-moz-range-track {
+    background: none;
+  }
+  .fader::-moz-range-thumb {
+    width: 44px;
+    height: 26px;
+    border-radius: 6px;
+    border: 0;
+    background:
+      linear-gradient(#2b211a 0 0) center / 100% 3px no-repeat,
+      linear-gradient(#f0ce86, #dfa746);
+  }
+  /* Edit table: the picture takes the shape of the chosen film. */
+  .cut-frame {
+    height: 100%;
+    aspect-ratio: 16 / 9;
+    max-width: 100%;
+    transition: aspect-ratio 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .cut-frame[data-upright="true"] {
+    aspect-ratio: 9 / 16;
+  }
+  /* Questions */
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-mark {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    background:
+      linear-gradient(#80551c 0 0) center / 100% 2.5px no-repeat,
+      linear-gradient(#80551c 0 0) center / 2.5px 100% no-repeat;
+    transition: transform 0.3s ease;
+  }
+  .faq[open] .faq-mark {
+    transform: rotate(45deg);
+  }
   .rec-dot {
     @apply inline-block h-2.5 w-2.5 rounded-full bg-rec;
     animation: rec 1.6s steps(2, jump-none) infinite;

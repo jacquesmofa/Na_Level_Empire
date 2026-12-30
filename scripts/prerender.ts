@@ -90,6 +90,49 @@ export function headTags(
   return lines.map((l) => `    ${l}`).join('\n');
 }
 
+type ServicePage = {
+  title: string;
+  seo: { description: string };
+  service: { name: string };
+  sections: { type: string; items?: { question?: string; answer?: string }[] }[];
+};
+/** What a service page tells search engines: the service, where it is offered, its place in the site, its questions. */
+export function serviceJsonLd(
+  page: ServicePage,
+  o: { site: string; path: string; locale: string; siteName: string; phone: string; email: string; servicesPath: string; servicesTitle: string; image?: string },
+): object {
+  const url = o.site + o.path;
+  const faq = page.sections.find((s) => s.type === 'faq')?.items ?? [];
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${url}#service`,
+        name: page.service.name,
+        description: page.seo.description,
+        url,
+        ...(o.image ? { image: o.image } : {}),
+        provider: { '@type': 'Organization', name: o.siteName, url: `${o.site}/`, telephone: o.phone.replace(/[^\d+]/g, ''), email: o.email },
+        areaServed: [
+          { '@type': 'City', name: 'Toronto' },
+          { '@type': 'Country', name: 'Canada' },
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: o.servicesTitle, item: o.site + o.servicesPath },
+          { '@type': 'ListItem', position: 2, name: page.title, item: url },
+        ],
+      },
+      ...(faq.length
+        ? [{ '@type': 'FAQPage', inLanguage: o.locale, mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }]
+        : []),
+    ],
+  };
+}
+
 export function sitemap(site: string, pages: PageEntry[]): string {
   const url = (p: string) => site + (p === '/' ? '/' : p);
   const body = pages
@@ -176,7 +219,11 @@ async function main() {
         title: page.seo.title,
         description: page.seo.description,
         // Branded share picture (scripts/share-cards.mjs) for the fixed pages; editor pages use their first photo.
-        image: id.startsWith('custom:') ? firstImage(page.sections) : `${site}/social/${locale}/${id === 'projects' ? 'services' : id}.jpg`,
+        image: page.slug
+          ? existsSync(resolve(dist, `social/${locale}/${page.slug}.jpg`))
+            ? `${site}/social/${locale}/${page.slug}.jpg`
+            : firstImage(page.sections)
+          : `${site}/social/${locale}/${id === 'projects' ? 'services' : id}.jpg`,
         isHome: id === 'home',
         alternates: {
           en: localizePath(path, 'en'),
@@ -212,7 +259,9 @@ async function main() {
               },
               ...(sameAs.length ? { sameAs } : {}),
             }
-          : undefined;
+          : page.service
+            ? serviceJsonLd(page, { site, path: localized, locale, siteName: settings.siteName, phone: settings.contact.phone, email: settings.contact.email, servicesPath: localizePath('/services', locale), servicesTitle: getSettings(locale).footer.servicesTitle, image: entry.image })
+            : undefined;
       write(
         localized,
         doc(

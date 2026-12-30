@@ -447,6 +447,118 @@ export const GradeSliderBlock = block('gradeSlider', {
   gradedLabel: text(30),
 });
 
+// --- Service pages (/weddings, /live-streaming, …): each has its own working centrepiece ---
+
+export const ServiceHeroBlock = block('serviceHero', {
+  eyebrow: text(60),
+  title: text(30),
+  titleAccent: text(40),
+  text: text(320),
+  buttons: z.array(ButtonSchema).min(1).max(2),
+  image: ImageSchema,
+  imageSide: z.enum(['left', 'right']).optional(),
+  facts: z
+    .array(z.strictObject({ label: text(40), text: text(120) }))
+    .min(2)
+    .max(4),
+});
+
+/** A day told scene by scene, on a film slate. */
+export const RunSheetBlock = block('runSheet', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  sceneLabel: text(20),
+  crewLabel: text(40),
+  scenes: z
+    .array(z.strictObject({ title: text(50), text: text(320), crew: z.array(text(50)).min(1).max(4), image: ImageSchema }))
+    .min(3)
+    .max(6),
+});
+
+/** A small control desk: the visitor cuts between cameras. */
+export const SwitcherBlock = block('switcher', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  onAirLabel: text(20),
+  camerasLabel: text(60),
+  autoLabel: text(40),
+  stopLabel: text(40),
+  cameras: z
+    .array(z.strictObject({ name: text(30), text: text(140), image: ImageSchema }))
+    .min(3)
+    .max(4),
+});
+
+const level = z.number().int().min(0).max(100);
+/** A lighting and sound desk with real faders over a dark stage. */
+export const LightDeskBlock = block('lightDesk', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  image: ImageSchema,
+  frontLabel: text(24),
+  washLabel: text(24),
+  backLabel: text(24),
+  soundLabel: text(24),
+  presetsLabel: text(40),
+  presets: z
+    .array(z.strictObject({ name: text(30), text: text(200), front: level, wash: level, back: level, sound: level }))
+    .min(2)
+    .max(4),
+});
+
+/** An edit table: one set of shots, several finished films. */
+export const CutRoomBlock = block('cutRoom', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+  clipsLabel: text(60),
+  playLabel: text(30),
+  pauseLabel: text(30),
+  clips: z.array(ImageSchema).min(6).max(12),
+  versions: z
+    .array(
+      z.strictObject({
+        name: text(40),
+        text: text(220),
+        ratio: z.enum(['16:9', '9:16']),
+        /** Which shots are kept: 1 is the first one. */
+        picks: z.array(z.number().int().min(1).max(12)).min(2).max(12),
+      }),
+    )
+    .min(2)
+    .max(4),
+});
+
+export const DetailListBlock = block('detailList', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(400),
+  items: z
+    .array(z.strictObject({ title: text(60), text: text(300) }))
+    .min(3)
+    .max(8),
+  button: ButtonSchema.optional(),
+});
+
+export const FaqBlock = block('faq', {
+  label: optionalText(60),
+  title: text(80),
+  items: z
+    .array(z.strictObject({ question: text(120), answer: text(500) }))
+    .min(3)
+    .max(10),
+});
+
+/** Links to every service page (the page it sits on is left out). Pictures and texts come from those pages. */
+export const ServiceLinksBlock = block('serviceLinks', {
+  label: optionalText(60),
+  title: text(80),
+  text: optionalText(300),
+});
+
 export const SectionBlock = z.discriminatedUnion('type', [
   HeroBlock,
   PageHeaderBlock,
@@ -472,6 +584,14 @@ export const SectionBlock = z.discriminatedUnion('type', [
   GradeSliderBlock,
   CinemaBlock,
   FormatsBlock,
+  ServiceHeroBlock,
+  RunSheetBlock,
+  SwitcherBlock,
+  LightDeskBlock,
+  CutRoomBlock,
+  DetailListBlock,
+  FaqBlock,
+  ServiceLinksBlock,
 ]);
 export type Section = z.infer<typeof SectionBlock>;
 export type SectionType = Section['type'];
@@ -514,6 +634,16 @@ export const CustomPageSchema = z.strictObject({
     .refine((v) => !RESERVED_SLUGS.includes(v), 'this address is already used by the site'),
   showInNav: z.boolean(),
   navOrder: z.number().int().min(0).max(999).optional(),
+  /** Fill in for a service page: it is then linked from the services list and prepares the quote form (/contact?service=<slug>). */
+  service: z
+    .strictObject({
+      name: text(60),
+      summary: text(200),
+      /** Same words as in the contact form. */
+      needs: z.array(text(40)).min(1).max(9),
+      occasion: optionalText(40),
+    })
+    .optional(),
   seo: SeoSchema,
   sections: z.array(SectionBlock).min(1, 'a page needs at least one section'),
 });
@@ -549,7 +679,7 @@ export const SettingsSchema = z.strictObject({
     pagesTitle: text(30),
     links: z.array(ButtonSchema).max(12),
     servicesTitle: text(30),
-    services: z.array(text(40)).max(12),
+    services: z.array(z.strictObject({ label: text(40), link: LinkSchema.optional() })).max(12),
     legalTitle: text(30),
     legal: z.array(z.strictObject({ label: text(40), link: LinkSchema.optional() })).max(8),
     copyrightName: text(60),
@@ -807,4 +937,12 @@ export const BLOCK_LABELS: Record<SectionType, string> = {
   cinema: 'Film (own player)',
   formats: 'One shoot, every screen',
   gradeSlider: 'Before / after colour slider',
+  serviceHero: 'Service page header',
+  runSheet: 'Day told scene by scene',
+  switcher: 'Camera switcher (live)',
+  lightDesk: 'Light and sound desk',
+  cutRoom: 'Edit table',
+  detailList: 'List of details',
+  faq: 'Questions and answers',
+  serviceLinks: 'Links to the service pages',
 };

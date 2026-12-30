@@ -194,6 +194,12 @@
       "nextLabel": "Next pictures"
     },
     {
+      "type": "serviceLinks",
+      "label": "Look Closer",
+      "title": "Four services, explained",
+      "text": "Open a page and try it: change cameras, move the lights, cut a film."
+    },
+    {
       "type": "coverage",
       "label": "Event Coverage",
       "title": "What are you planning?",
@@ -320,7 +326,7 @@
             "url": "/images/photos/cultural-fusion/talk.webp",
             "alt": "Panelist making the others laugh"
           },
-          "link": "/contact"
+          "link": "/sound-and-lighting"
         },
         {
           "icon": "play",
@@ -330,7 +336,7 @@
             "url": "/media/photos/stock-39579124.webp",
             "alt": "Live broadcast switcher and monitors"
           },
-          "link": "/contact"
+          "link": "/live-streaming"
         },
         {
           "icon": "camera",
@@ -340,7 +346,7 @@
             "url": "/images/photos/crew/filming.webp",
             "alt": "Na Level Empire crew filming a conference"
           },
-          "link": "/contact"
+          "link": "/event-filming"
         },
         {
           "icon": "play",

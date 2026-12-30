@@ -1,0 +1,185 @@
+{
+  "title": "Congrès et diffusion en direct",
+  "slug": "live-streaming",
+  "showInNav": false,
+  "navOrder": 2,
+  "service": {
+    "name": "Congrès et diffusion en direct",
+    "summary": "Vos conférenciers entendus dans la salle, suivis en ligne et disponibles après.",
+    "needs": [
+      "Diffusion en direct",
+      "Son et éclairage de scène",
+      "Captation et enregistrement"
+    ],
+    "occasion": "Congrès et sommets"
+  },
+  "seo": {
+    "title": "Diffusion en direct de congrès à Toronto | Na Level Empire",
+    "description": "Webdiffusion, son et captation pour congrès, sommets, ateliers et webinaires à Toronto et partout au Canada, avec l’enregistrement après l’événement."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "imageSide": "left",
+      "eyebrow": "Congrès, sommets, ateliers et webinaires",
+      "title": "Diffusion en direct",
+      "titleAccent": "pour congrès et événements",
+      "text": "La salle est pleine, et la moitié de votre public est ailleurs. Nous nous occupons des micros, des caméras et de la diffusion, pour que tous entendent et voient le même événement.",
+      "buttons": [
+        {
+          "label": "Soumission pour une diffusion",
+          "link": "/contact?service=live-streaming"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ],
+      "image": {
+        "url": "/media/photos/stock-39579124.webp",
+        "alt": "Mélangeur vidéo et moniteurs de diffusion en direct"
+      },
+      "facts": [
+        {
+          "label": "Après",
+          "text": "Un enregistrement à publier, à partager ou à garder dans vos archives"
+        },
+        {
+          "label": "Langues",
+          "text": "Sous-titres en français et en anglais"
+        },
+        {
+          "label": "Où",
+          "text": "Toronto et ses environs avec notre équipe, et partout au Canada avec des équipes locales"
+        }
+      ]
+    },
+    {
+      "type": "switcher",
+      "label": "Essayez",
+      "title": "Prenez la place du réalisateur",
+      "text": "Appuyez sur une caméra et l’image change, comme pour les gens qui regardent en ligne. Ces images viennent de l’African Hub du TIFF, que notre équipe a couvert.",
+      "onAirLabel": "En ondes",
+      "camerasLabel": "Choisissez la caméra",
+      "autoLabel": "Laisser le réalisateur choisir",
+      "stopLabel": "Reprendre les commandes",
+      "cameras": [
+        {
+          "name": "La scène",
+          "text": "Assez près pour voir un sourire. C’est l’image qui retient les gens en ligne.",
+          "image": {
+            "url": "/images/photos/tiff/stage.webp",
+            "alt": "Deux femmes en discussion à l’African Hub du TIFF"
+          }
+        },
+        {
+          "name": "La salle",
+          "text": "Les conférenciers, l’écran et le lieu, dans une seule image.",
+          "image": {
+            "url": "/images/photos/tiff/room.webp",
+            "alt": "Intervenants sur scène près d’un écran"
+          }
+        },
+        {
+          "name": "Le public",
+          "text": "Les questions, les rires, les applaudissements. À la maison, on a l’impression d’y être.",
+          "image": {
+            "url": "/images/photos/tiff/audience.webp",
+            "alt": "Salle comble à l’African Hub du TIFF"
+          }
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "Un événement, trois publics",
+      "title": "Dans la salle, en ligne et le mois prochain",
+      "text": "Dites-nous qui vous voulez joindre. Le nombre de caméras et la taille de l’équipe en découlent, et les deux sont écrits dans votre soumission.",
+      "items": [
+        {
+          "title": "Les gens dans la salle",
+          "text": "Des micros pour les conférenciers et les questions, des haut-parleurs pour toute la salle et un éclairage de scène, avec des opérateurs."
+        },
+        {
+          "title": "Les gens en ligne",
+          "text": "Une diffusion en direct pour le grand public, ou pour vos membres et invités. Un webinaire sans public dans la salle est aussi possible."
+        },
+        {
+          "title": "Ceux qui l’ont manqué",
+          "text": "L’enregistrement complet, et des séances montées ou de courts extraits si vous voulez les publier un à un."
+        },
+        {
+          "title": "Votre organisation",
+          "text": "Des fichiers identifiés avec les noms, les dates et les lieux, prêts pour un rapport, un bailleur de fonds ou des archives."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "Le son d’abord",
+      "title": "On pardonne une image. On ne pardonne pas un mauvais son.",
+      "paragraphs": [
+        "Un spectateur part quand la voix est faible ou que la salle résonne. Le son de votre diffusion est donc mixé par un opérateur, qui écoute pendant tout l’événement.",
+        "Une bonne diffusion demande aussi une bonne connexion. Parlez-nous d’Internet dans votre salle, et nous planifions en conséquence."
+      ],
+      "image": {
+        "url": "/media/photos/stock-306088.webp",
+        "alt": "Console de mixage en studio"
+      },
+      "imageSide": "left",
+      "background": "light",
+      "button": {
+        "label": "Son et éclairage",
+        "link": "/sound-and-lighting"
+      }
+    },
+    {
+      "type": "faq",
+      "label": "Avant de réserver",
+      "title": "Les questions des organisateurs",
+      "items": [
+        {
+          "question": "Combien coûte la diffusion en direct d’un congrès?",
+          "answer": "Cela dépend de la durée, du nombre de salles et de caméras, et du son déjà en place. Envoyez-nous ces détails et vous recevez une soumission écrite, expliquée en langage clair."
+        },
+        {
+          "question": "Recevons-nous un enregistrement?",
+          "answer": "Oui. L’événement est enregistré pendant la diffusion. Nous pouvons aussi en faire des séances séparées ou de courts extraits."
+        },
+        {
+          "question": "Pouvez-vous aussi fournir le son de la salle?",
+          "answer": "Oui. Les micros, les haut-parleurs, le mixage et l’éclairage de scène peuvent accompagner la diffusion, avec la même équipe et la même personne-ressource."
+        },
+        {
+          "question": "Pouvez-vous ajouter des sous-titres en français et en anglais?",
+          "answer": "Oui, sur les vidéos montées. Indiquez-le dans votre demande pour que ce soit compris dans la soumission."
+        },
+        {
+          "question": "À qui parlons-nous le jour même?",
+          "answer": "À une seule personne. Le responsable de l’équipe dirige la production et reste votre personne-ressource, de la planification à la livraison."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "Autres services",
+      "title": "Souvent demandés ensemble"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Qui doit voir votre événement?",
+      "text": "Dites-nous la date, la salle et le nombre de personnes à joindre. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Soumission pour une diffusion",
+          "link": "/contact?service=live-streaming"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

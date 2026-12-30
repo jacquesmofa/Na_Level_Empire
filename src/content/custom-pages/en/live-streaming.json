@@ -1,0 +1,185 @@
+{
+  "title": "Conferences & Live Streaming",
+  "slug": "live-streaming",
+  "showInNav": false,
+  "navOrder": 2,
+  "service": {
+    "name": "Conferences & Live Streaming",
+    "summary": "Your speakers heard in the room, watched online, and available afterward.",
+    "needs": [
+      "Live Streaming",
+      "Sound & Stage Lighting",
+      "Event Filming & Recording"
+    ],
+    "occasion": "Conferences & Summits"
+  },
+  "seo": {
+    "title": "Conference Live Streaming in Toronto | Na Level Empire",
+    "description": "Live streaming, webcasting, sound and filming for conferences, summits, workshops and webinars in Toronto and across Canada. Recording included afterward."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "imageSide": "left",
+      "eyebrow": "Conferences, summits, workshops and webinars",
+      "title": "Live streaming",
+      "titleAccent": "for conferences and events",
+      "text": "The room is full, and half of your public is somewhere else. We take care of the microphones, the cameras and the stream, so both hear and see the same event.",
+      "buttons": [
+        {
+          "label": "Get a Streaming Quote",
+          "link": "/contact?service=live-streaming"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ],
+      "image": {
+        "url": "/media/photos/stock-39579124.webp",
+        "alt": "Live broadcast switcher and monitors"
+      },
+      "facts": [
+        {
+          "label": "Afterward",
+          "text": "A recording you can publish, share or keep in your archives"
+        },
+        {
+          "label": "Languages",
+          "text": "Subtitles in English and French"
+        },
+        {
+          "label": "Where",
+          "text": "Toronto and the area with our own crew, and across Canada with local crews"
+        }
+      ]
+    },
+    {
+      "type": "switcher",
+      "label": "Try It",
+      "title": "Take the director’s chair",
+      "text": "Press a camera and the picture changes, as it does for people watching online. These pictures come from the African Hub at TIFF, which our crew covered.",
+      "onAirLabel": "On air",
+      "camerasLabel": "Choose the camera",
+      "autoLabel": "Let the director cut",
+      "stopLabel": "Take back control",
+      "cameras": [
+        {
+          "name": "The stage",
+          "text": "Close enough to see a smile. This is the picture people online stay for.",
+          "image": {
+            "url": "/images/photos/tiff/stage.webp",
+            "alt": "Two women in conversation at the African Hub at TIFF"
+          }
+        },
+        {
+          "name": "The room",
+          "text": "The speakers, the screen and the place, all in one picture.",
+          "image": {
+            "url": "/images/photos/tiff/room.webp",
+            "alt": "Speakers on stage beside a screen"
+          }
+        },
+        {
+          "name": "The audience",
+          "text": "Questions, laughter, applause. The people at home feel that they are there.",
+          "image": {
+            "url": "/images/photos/tiff/audience.webp",
+            "alt": "Full room at the African Hub at TIFF"
+          }
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "One Event, Three Audiences",
+      "title": "In the room, online, and next month",
+      "text": "Tell us who has to be reached. The number of cameras and the size of the crew follow from that, and both are written in your quote.",
+      "items": [
+        {
+          "title": "People in the room",
+          "text": "Microphones for speakers and questions, speakers for the whole room, and stage lighting, with operators."
+        },
+        {
+          "title": "People online",
+          "text": "A live stream for the public, or for your members and guests. Webinars without an audience in the room are possible too."
+        },
+        {
+          "title": "People who missed it",
+          "text": "The full recording, and edited sessions or short clips if you want to publish them one by one."
+        },
+        {
+          "title": "Your organization",
+          "text": "Files labelled with the names, dates and places, ready for a report, a funder or an archive."
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "Sound Comes First",
+      "title": "People forgive a picture. They do not forgive bad sound.",
+      "paragraphs": [
+        "A viewer leaves when the voice is weak or the room echoes. So the sound for your stream is mixed by an operator, who listens during the whole event.",
+        "A good stream also needs a good connection. Tell us about the internet at your venue, and we plan around it."
+      ],
+      "image": {
+        "url": "/media/photos/stock-306088.webp",
+        "alt": "Sound mixing desk in a studio"
+      },
+      "imageSide": "left",
+      "background": "light",
+      "button": {
+        "label": "Sound and Lighting",
+        "link": "/sound-and-lighting"
+      }
+    },
+    {
+      "type": "faq",
+      "label": "Before You Book",
+      "title": "Questions organizers ask",
+      "items": [
+        {
+          "question": "How much does it cost to live stream a conference?",
+          "answer": "It depends on the length, the number of rooms and cameras, and the sound your venue already has. Send us those details and you receive a written quote, explained in plain language."
+        },
+        {
+          "question": "Do we receive a recording?",
+          "answer": "Yes. The event is recorded while it is streamed. We can also edit it into separate sessions or short clips."
+        },
+        {
+          "question": "Can you provide the sound for the room too?",
+          "answer": "Yes. Microphones, speakers, mixing and stage lighting can come with the stream, with the same crew and the same contact person."
+        },
+        {
+          "question": "Can you add subtitles in French and English?",
+          "answer": "Yes, on the edited videos. Mention it in your request so it is part of the quote."
+        },
+        {
+          "question": "Who do we speak to on the day?",
+          "answer": "One person. The lead of the crew runs the production and is your single point of contact from planning to delivery."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "More Services",
+      "title": "Often booked together"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Who needs to see your event?",
+      "text": "Tell us the date, the venue and the number of people you hope to reach. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Streaming Quote",
+          "link": "/contact?service=live-streaming"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

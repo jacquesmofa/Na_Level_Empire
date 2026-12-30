@@ -248,3 +248,10 @@ Vercel environment variables (Production + Preview); nothing secret is committed
 
 ## Google Search Console (29 Dec 2026)
 - `public/googlecb556f8ffeaf5349.html` proves to Google that Jacques owns nalevelempire.ca. Never remove it, nor its line in `public/_redirects`.
+
+## Service pages (30 Dec 2026)
+- `/weddings`, `/live-streaming`, `/sound-and-lighting`, `/event-filming`, each also under `/fr/`. Content: `src/content/custom-pages/{en,fr}/<address>.json`.
+- Each page has one working centrepiece that no other page uses: `runSheet` (the day scene by scene), `switcher` (cut between cameras), `lightDesk` (light and sound faders), `cutRoom` (one shoot, several films). A new service page needs a new idea, not a copy of one of these.
+- The `service` field of a page lists it in the `serviceLinks` block, publishes the Service / BreadcrumbList / FAQPage data (`scripts/prerender.ts`) and prepares the quote form: `/contact?service=<address>` ticks `service.needs` and starts the message with `service.occasion`.
+- After adding a page: `node scripts/share-cards.mjs` (share picture), a link in the footer services, and the guide topic.
+- Rules for the words: only confirmed facts, no fixed prices, no promise of a delivery time.

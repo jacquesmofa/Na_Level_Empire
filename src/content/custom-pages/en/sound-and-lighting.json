@@ -1,0 +1,186 @@
+{
+  "title": "Sound & Lighting",
+  "slug": "sound-and-lighting",
+  "showInNav": false,
+  "navOrder": 3,
+  "service": {
+    "name": "Sound & Lighting",
+    "summary": "Microphones, speakers, mixing and stage lighting, with people to run them.",
+    "needs": [
+      "Sound & Stage Lighting"
+    ]
+  },
+  "seo": {
+    "title": "Event Sound & Stage Lighting in Toronto | Na Level Empire",
+    "description": "Microphones, speakers, sound mixing and stage lighting with operators for conferences, weddings, galas and festivals in Toronto. Ask for a written quote."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "eyebrow": "For stages, halls and outdoor events",
+      "title": "Sound and lighting",
+      "titleAccent": "with operators",
+      "text": "Your guests should hear every word and see every face, from the first row to the last. We bring the microphones, the speakers and the lights, and the people who run them.",
+      "buttons": [
+        {
+          "label": "Get a Sound & Light Quote",
+          "link": "/contact?service=sound-and-lighting"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/cultural-fusion/runway.webp",
+        "alt": "Lit runway between two rows of guests"
+      },
+      "facts": [
+        {
+          "label": "Places",
+          "text": "Indoors or outdoors, from a community hall to a festival"
+        },
+        {
+          "label": "On site",
+          "text": "Operators at the desks during your event"
+        },
+        {
+          "label": "Price",
+          "text": "A written quote, explained in plain language before any work starts"
+        }
+      ]
+    },
+    {
+      "type": "lightDesk",
+      "label": "Try It",
+      "title": "Move the light yourself",
+      "text": "Slide the faders, or pick a moment. The photo comes from Toronto Cultural Fusion, which our crew covered.",
+      "image": {
+        "url": "/images/photos/cultural-fusion/panel.webp",
+        "alt": "Three panelists talking on stage"
+      },
+      "frontLabel": "Front light",
+      "washLabel": "Colour",
+      "backLabel": "Back light",
+      "soundLabel": "Sound",
+      "presetsLabel": "What is happening on stage?",
+      "presets": [
+        {
+          "name": "A speech",
+          "text": "Faces clearly lit, a calm background, one voice well in front.",
+          "front": 78,
+          "wash": 0,
+          "back": 12,
+          "sound": 45
+        },
+        {
+          "name": "An award",
+          "text": "Warm light from behind makes the winner stand out from the dark.",
+          "front": 52,
+          "wash": 0,
+          "back": 85,
+          "sound": 64
+        },
+        {
+          "name": "A show",
+          "text": "Colour takes over, the music fills the room, the faces come and go.",
+          "front": 38,
+          "wash": 78,
+          "back": 45,
+          "sound": 96
+        }
+      ]
+    },
+    {
+      "type": "textImage",
+      "label": "The Person Behind the Desk",
+      "title": "Equipment does not listen. An operator does.",
+      "paragraphs": [
+        "A guest speaks too softly. A microphone starts to whistle. Forty more people walk in. Somebody has to hear it and correct it before your public notices.",
+        "That is why our sound and lighting come with operators. If you prefer to run everything yourself, you can also rent the equipment alone."
+      ],
+      "image": {
+        "url": "/images/photos/crew/studio.webp",
+        "alt": "Sound studio with a large mixing console"
+      },
+      "imageSide": "right",
+      "background": "light"
+    },
+    {
+      "type": "detailList",
+      "label": "What We Bring",
+      "title": "Built around your room",
+      "text": "Tell us the size of the room, the number of guests and what happens on stage. We plan the rest.",
+      "items": [
+        {
+          "title": "Microphones",
+          "text": "For a speaker, a panel, a choir or questions from the floor."
+        },
+        {
+          "title": "Speakers",
+          "text": "Placed so the last row hears as well as the first, without hurting the first."
+        },
+        {
+          "title": "Sound mixing",
+          "text": "Voices, music and video playback balanced during the whole event."
+        },
+        {
+          "title": "Stage lighting",
+          "text": "Light that flatters the faces, supports the show and works for the cameras."
+        },
+        {
+          "title": "Recording and streaming",
+          "text": "The same sound can feed a recording or a live stream, with the same crew."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Before You Book",
+      "title": "Questions about sound and light",
+      "items": [
+        {
+          "question": "How much does it cost to rent sound for an event?",
+          "answer": "It depends on the room, the number of guests, the length of the event and the equipment. Send us those details and you receive a written quote, explained in plain language."
+        },
+        {
+          "question": "Does an operator come with the equipment?",
+          "answer": "Yes, for our sound and lighting service. Equipment rental without an operator is a separate service."
+        },
+        {
+          "question": "Do you work outdoors?",
+          "answer": "Yes. Tell us about the site, the power available and your plan in case of rain, so we can prepare."
+        },
+        {
+          "question": "Our venue already has a sound system. Can you use it?",
+          "answer": "Often, yes. Send us the name of the venue and what it has. We check it during planning and bring what is missing."
+        },
+        {
+          "question": "Can you also film the event?",
+          "answer": "Yes. Filming, editing and live streaming can be added to the same quote, with one contact person."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "More Services",
+      "title": "Often booked together"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Where is your stage?",
+      "text": "Tell us the date, the room and the number of guests. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Sound & Light Quote",
+          "link": "/contact?service=sound-and-lighting"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

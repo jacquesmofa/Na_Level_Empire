@@ -194,6 +194,12 @@
       "nextLabel": "Images suivantes"
     },
     {
+      "type": "serviceLinks",
+      "label": "De plus près",
+      "title": "Quatre services expliqués",
+      "text": "Ouvrez une page et essayez : changez de caméra, réglez la lumière, montez un film."
+    },
+    {
       "type": "coverage",
       "label": "Couverture d’événements",
       "title": "Que préparez-vous?",
@@ -320,7 +326,7 @@
             "url": "/images/photos/cultural-fusion/talk.webp",
             "alt": "Un panéliste fait rire les autres"
           },
-          "link": "/contact"
+          "link": "/sound-and-lighting"
         },
         {
           "icon": "play",
@@ -330,7 +336,7 @@
             "url": "/media/photos/stock-39579124.webp",
             "alt": "Mélangeur vidéo et écrans de diffusion en direct"
           },
-          "link": "/contact"
+          "link": "/live-streaming"
         },
         {
           "icon": "camera",
@@ -340,7 +346,7 @@
             "url": "/images/photos/crew/filming.webp",
             "alt": "L’équipe Na Level Empire filme une conférence"
           },
-          "link": "/contact"
+          "link": "/event-filming"
         },
         {
           "icon": "play",

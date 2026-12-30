@@ -1,0 +1,204 @@
+{
+  "title": "Weddings",
+  "slug": "weddings",
+  "showInNav": false,
+  "navOrder": 1,
+  "service": {
+    "name": "Weddings",
+    "summary": "The film, the sound and a live stream for family who cannot travel.",
+    "needs": [
+      "Event Filming & Recording",
+      "Editing & Post-Production",
+      "Sound & Stage Lighting",
+      "Live Streaming"
+    ],
+    "occasion": "Weddings"
+  },
+  "seo": {
+    "title": "Wedding Videography & Live Streaming Toronto | Na Level Empire",
+    "description": "Wedding films, sound, lighting and live streaming in Toronto and across Canada. Traditional, religious or civil ceremonies. Ask for a written quote."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "eyebrow": "Weddings in Toronto and across Canada",
+      "title": "Wedding films",
+      "titleAccent": "and live streams",
+      "text": "One crew looks after the film, the sound and the stream. Every guest hears the vows, the family far away sees them live, and you keep a film of the whole day.",
+      "buttons": [
+        {
+          "label": "Get a Wedding Quote",
+          "link": "/contact?service=weddings"
+        },
+        {
+          "label": "See Real Weddings",
+          "link": "/gallery"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/weddings/couple.webp",
+        "alt": "Bride and groom hand in hand in the park"
+      },
+      "facts": [
+        {
+          "label": "Ceremonies",
+          "text": "Traditional, religious or civil, in one place or several"
+        },
+        {
+          "label": "Where",
+          "text": "Toronto and the area with our own crew, and across Canada with local crews"
+        },
+        {
+          "label": "Price",
+          "text": "A written quote, explained in plain language before any work starts"
+        }
+      ]
+    },
+    {
+      "type": "runSheet",
+      "label": "Your Day, Scene by Scene",
+      "title": "A wedding has no second take",
+      "text": "We plan the day with you beforehand, so the crew is in the right place before each moment happens.",
+      "sceneLabel": "Scene",
+      "crewLabel": "What the crew can bring",
+      "scenes": [
+        {
+          "title": "Before the ceremony",
+          "text": "The suits, the last phone calls, the laughs that hide the nerves. We film people while nobody is posing yet.",
+          "crew": [
+            "Cameras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/groom.webp",
+            "alt": "Groom in a black tuxedo with his groomsmen in white"
+          }
+        },
+        {
+          "title": "The ceremony",
+          "text": "Microphones carry the vows and the readings to the last row, into the film and into the live stream. Everyone hears the same words.",
+          "crew": [
+            "Cameras",
+            "Microphones and speakers",
+            "Live stream"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/ceremony.webp",
+            "alt": "Couple in traditional dress seated with their witnesses"
+          }
+        },
+        {
+          "title": "The two families",
+          "text": "Grandparents, cousins, children in their best clothes. Give us the names, and we use them to label your files, so your grandchildren will know who is who.",
+          "crew": [
+            "Cameras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/family.webp",
+            "alt": "Couple in traditional dress with the whole wedding party"
+          }
+        },
+        {
+          "title": "The party",
+          "text": "The friends who stood beside you, then the speeches, the first dance and the music, with operators at the sound and lighting desks.",
+          "crew": [
+            "Sound and mixing",
+            "Stage lighting",
+            "Cameras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/party.webp",
+            "alt": "Wedding party lined up in the park"
+          }
+        },
+        {
+          "title": "The film",
+          "text": "We edit the pictures, clean the sound and match the colours. You receive finished files labelled with names, dates and places.",
+          "crew": [
+            "Editing and colour",
+            "Subtitles in English or French"
+          ],
+          "image": {
+            "url": "/images/photos/crew/studio.webp",
+            "alt": "Sound studio with a large mixing console"
+          }
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "What You Can Choose",
+      "title": "Take one service, or all of them",
+      "text": "Many couples start with the film and add the rest later. Your quote lists each part separately, so you can see what you are paying for.",
+      "items": [
+        {
+          "title": "Wedding film",
+          "text": "The day filmed and edited: the ceremony, the families, the speeches and the dancing."
+        },
+        {
+          "title": "Live stream",
+          "text": "Family in another city or another country watches the ceremony as it happens, and you keep the recording."
+        },
+        {
+          "title": "Sound",
+          "text": "Microphones for the vows and speeches, speakers for the room, and a person who watches the levels."
+        },
+        {
+          "title": "Lighting",
+          "text": "Light for the head table, the stage and the dance floor, run by an operator."
+        },
+        {
+          "title": "Planning the whole wedding",
+          "text": "Venue, budget, caterer, decor and entertainment, coordinated by our event management team."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Before You Book",
+      "title": "Questions couples ask",
+      "items": [
+        {
+          "question": "How much does a wedding film cost?",
+          "answer": "It depends on the hours, the number of places, the crew and the services you choose, so we do not publish a fixed price. Send us the date, the place and what you need, and you receive a written quote explained in plain language."
+        },
+        {
+          "question": "Can our family abroad watch the wedding live?",
+          "answer": "Yes. We stream the ceremony online while it happens, and you receive the recording afterward for those who were asleep in another time zone."
+        },
+        {
+          "question": "Do you film traditional weddings?",
+          "answer": "Yes. We film traditional, religious and civil ceremonies. Tell us how yours is run, and who the important people are, when we plan the day."
+        },
+        {
+          "question": "Our wedding is outside Toronto. Can you come?",
+          "answer": "Yes. We work across Canada with local crews. Write the city and the venue in your request so the quote includes everything."
+        },
+        {
+          "question": "When should we contact you?",
+          "answer": "As soon as you have a date and a place, even if the details are not settled. If your wedding is very close, call us: it is the fastest way to know if we are free."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "More Services",
+      "title": "Your event may need more"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Tell us the date and the place",
+      "text": "The form opens with your wedding filled in. You receive a written quote, explained in plain language.",
+      "buttons": [
+        {
+          "label": "Get a Wedding Quote",
+          "link": "/contact?service=weddings"
+        },
+        {
+          "label": "Call +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

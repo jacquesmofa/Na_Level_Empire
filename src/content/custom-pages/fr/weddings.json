@@ -1,0 +1,204 @@
+{
+  "title": "Mariages",
+  "slug": "weddings",
+  "showInNav": false,
+  "navOrder": 1,
+  "service": {
+    "name": "Mariages",
+    "summary": "Le film, le son et une diffusion en direct pour la famille qui ne peut pas venir.",
+    "needs": [
+      "Captation et enregistrement",
+      "Montage et postproduction",
+      "Son et éclairage de scène",
+      "Diffusion en direct"
+    ],
+    "occasion": "Mariages"
+  },
+  "seo": {
+    "title": "Vidéaste de mariage et diffusion en direct, Toronto | Na Level",
+    "description": "Film de mariage, son, éclairage et diffusion en direct à Toronto et partout au Canada. Cérémonie traditionnelle, religieuse ou civile. Soumission écrite."
+  },
+  "sections": [
+    {
+      "type": "serviceHero",
+      "eyebrow": "Mariages à Toronto et partout au Canada",
+      "title": "Films de mariage",
+      "titleAccent": "et diffusion en direct",
+      "text": "Une seule équipe s’occupe du film, du son et de la diffusion. Tous les invités entendent les vœux, la famille au loin les voit en direct, et vous gardez un film de toute la journée.",
+      "buttons": [
+        {
+          "label": "Soumission pour un mariage",
+          "link": "/contact?service=weddings"
+        },
+        {
+          "label": "Voir de vrais mariages",
+          "link": "/gallery"
+        }
+      ],
+      "image": {
+        "url": "/images/photos/weddings/couple.webp",
+        "alt": "Les mariés main dans la main au parc"
+      },
+      "facts": [
+        {
+          "label": "Cérémonies",
+          "text": "Traditionnelle, religieuse ou civile, dans un lieu ou plusieurs"
+        },
+        {
+          "label": "Où",
+          "text": "Toronto et ses environs avec notre équipe, et partout au Canada avec des équipes locales"
+        },
+        {
+          "label": "Prix",
+          "text": "Une soumission écrite, expliquée en langage clair avant le début du travail"
+        }
+      ]
+    },
+    {
+      "type": "runSheet",
+      "label": "Votre journée, scène par scène",
+      "title": "Un mariage ne se rejoue pas",
+      "text": "Nous préparons la journée avec vous, pour que l’équipe soit au bon endroit avant chaque moment.",
+      "sceneLabel": "Scène",
+      "crewLabel": "Ce que l’équipe peut apporter",
+      "scenes": [
+        {
+          "title": "Avant la cérémonie",
+          "text": "Les costumes, les derniers appels, les rires qui cachent le trac. Nous filmons avant que tout le monde prenne la pose.",
+          "crew": [
+            "Caméras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/groom.webp",
+            "alt": "Le marié en smoking noir avec ses garçons d’honneur en blanc"
+          }
+        },
+        {
+          "title": "La cérémonie",
+          "text": "Les micros portent les vœux et les lectures jusqu’à la dernière rangée, dans le film et dans la diffusion en direct. Tout le monde entend les mêmes mots.",
+          "crew": [
+            "Caméras",
+            "Micros et haut-parleurs",
+            "Diffusion en direct"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/ceremony.webp",
+            "alt": "Couple en tenue traditionnelle, assis avec ses témoins"
+          }
+        },
+        {
+          "title": "Les deux familles",
+          "text": "Les grands-parents, les cousins, les enfants sur leur trente et un. Donnez-nous les noms : nous les écrivons sur vos fichiers, et vos petits-enfants sauront qui est qui.",
+          "crew": [
+            "Caméras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/family.webp",
+            "alt": "Le couple en tenue traditionnelle avec tout le cortège"
+          }
+        },
+        {
+          "title": "La fête",
+          "text": "Les amis à vos côtés, puis les discours, la première danse et la musique, avec des opérateurs au son et à l’éclairage.",
+          "crew": [
+            "Son et mixage",
+            "Éclairage de scène",
+            "Caméras"
+          ],
+          "image": {
+            "url": "/images/photos/weddings/party.webp",
+            "alt": "Le cortège aligné au parc"
+          }
+        },
+        {
+          "title": "Le film",
+          "text": "Nous montons les images, nettoyons le son et accordons les couleurs. Vous recevez des fichiers finis, avec les noms, les dates et les lieux.",
+          "crew": [
+            "Montage et couleur",
+            "Sous-titres en français ou en anglais"
+          ],
+          "image": {
+            "url": "/images/photos/crew/studio.webp",
+            "alt": "Studio de son avec une grande console"
+          }
+        }
+      ]
+    },
+    {
+      "type": "detailList",
+      "label": "Ce que vous pouvez choisir",
+      "title": "Un seul service, ou tous à la fois",
+      "text": "Vous pouvez commencer par le film et ajouter le reste ensuite. Votre soumission présente chaque partie séparément, pour que vous sachiez ce que vous payez.",
+      "items": [
+        {
+          "title": "Film de mariage",
+          "text": "La journée filmée et montée : la cérémonie, les familles, les discours et la danse."
+        },
+        {
+          "title": "Diffusion en direct",
+          "text": "La famille dans une autre ville ou un autre pays suit la cérémonie en direct, et vous gardez l’enregistrement."
+        },
+        {
+          "title": "Son",
+          "text": "Des micros pour les vœux et les discours, des haut-parleurs pour la salle, et une personne qui surveille les niveaux."
+        },
+        {
+          "title": "Éclairage",
+          "text": "La lumière pour la table d’honneur, la scène et la piste de danse, avec un opérateur."
+        },
+        {
+          "title": "Organisation complète",
+          "text": "La salle, le budget, le traiteur, le décor et l’animation, coordonnés par notre équipe de gestion d’événements."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Avant de réserver",
+      "title": "Les questions des couples",
+      "items": [
+        {
+          "question": "Combien coûte un film de mariage?",
+          "answer": "Cela dépend des heures, du nombre de lieux, de l’équipe et des services choisis. Nous n’affichons donc pas de prix fixe. Envoyez-nous la date, le lieu et vos besoins, et vous recevez une soumission écrite, expliquée en langage clair."
+        },
+        {
+          "question": "Notre famille à l’étranger peut-elle suivre le mariage en direct?",
+          "answer": "Oui. Nous diffusons la cérémonie en ligne pendant qu’elle a lieu, et vous recevez ensuite l’enregistrement pour ceux qui dormaient dans un autre fuseau horaire."
+        },
+        {
+          "question": "Filmez-vous les mariages traditionnels?",
+          "answer": "Oui. Nous filmons les cérémonies traditionnelles, religieuses et civiles. Au moment de la planification, dites-nous comment la vôtre se déroule et qui sont les personnes importantes."
+        },
+        {
+          "question": "Notre mariage est à l’extérieur de Toronto. Pouvez-vous venir?",
+          "answer": "Oui. Nous travaillons partout au Canada avec des équipes locales. Indiquez la ville et la salle dans votre demande, pour que la soumission comprenne tout."
+        },
+        {
+          "question": "Quand faut-il vous contacter?",
+          "answer": "Dès que vous avez une date et un lieu, même si les détails ne sont pas réglés. Si votre mariage est très proche, appelez-nous : c’est le plus rapide pour savoir si nous sommes libres."
+        }
+      ]
+    },
+    {
+      "type": "serviceLinks",
+      "label": "Autres services",
+      "title": "Votre événement demande plus?"
+    },
+    {
+      "type": "callToAction",
+      "style": "gold",
+      "title": "Dites-nous la date et le lieu",
+      "text": "Le formulaire s’ouvre avec votre mariage déjà inscrit. Vous recevez une soumission écrite, expliquée en langage clair.",
+      "buttons": [
+        {
+          "label": "Soumission pour un mariage",
+          "link": "/contact?service=weddings"
+        },
+        {
+          "label": "Appeler au +1 (437) 551-3155",
+          "link": "tel:+14375513155"
+        }
+      ]
+    }
+  ]
+}

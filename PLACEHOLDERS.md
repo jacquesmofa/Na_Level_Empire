@@ -48,3 +48,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | French text is a careful translation of the overview, not reviewed by a fluent speaker | every `.../fr/...` file | Review by a francophone |
 | Company name "Na Level Empire Media" (short: Na Level Empire), as in the CEO profile of 27 Dec 2026. The older overview wrote "Na level Empire" | settings → siteName, logo alt | Done; confirm if in doubt |
 | Founding: "founded in Cameroon in 2011, based in Toronto today" (CEO profile). The overview said "in Toronto, established in 2011" | Home, About, Founder | Confirm |
+
+## Service pages (30 Dec 2026)
+- ❓ Elvis to read the four pages once (Weddings, Conferences and Live Streaming, Sound and Lighting, Event Filming). They use only confirmed services, but he should confirm: outdoor sound, using a venue's own sound system, webinars without an audience, editing footage filmed by the client.
+- ❓ A photo of the Na Level streaming desk would replace the stock photo at the top of the streaming page. More wedding photos (ceremony, first dance, speeches) and real wedding or event videos would make these pages much stronger.

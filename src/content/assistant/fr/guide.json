@@ -255,6 +255,10 @@
       "answer": "Oui. Les couples choisissent souvent la captation, le montage, le son et l’éclairage, et la diffusion en direct pour la famille qui ne peut pas voyager. La galerie montre de vrais mariages.",
       "links": [
         {
+          "label": "Mariages",
+          "link": "/weddings"
+        },
+        {
           "label": "Photos de mariages",
           "link": "/gallery"
         }
@@ -308,8 +312,8 @@
       "answer": "Oui : congrès, sommets, colloques, ateliers et webinaires. Nous nous occupons des micros, du son, de l’éclairage, de la diffusion en direct et de l’enregistrement.",
       "links": [
         {
-          "label": "Tous les services",
-          "link": "/services"
+          "label": "Congrès et diffusion en direct",
+          "link": "/live-streaming"
         }
       ],
       "related": [
@@ -451,8 +455,8 @@
       "answer": "Oui. Micros, haut-parleurs, mixage et éclairage de scène, avec des techniciens qui s’en occupent pour vous.",
       "links": [
         {
-          "label": "Tous les services",
-          "link": "/services"
+          "label": "Son et éclairage",
+          "link": "/sound-and-lighting"
         }
       ],
       "related": [
@@ -481,8 +485,8 @@
       "answer": "Oui. Nous diffusons les événements et les webinaires pour les personnes qui ne peuvent pas y assister, et vous gardez l’enregistrement.",
       "links": [
         {
-          "label": "Tous les services",
-          "link": "/services"
+          "label": "Diffusion en direct",
+          "link": "/live-streaming"
         }
       ],
       "related": [
@@ -510,8 +514,8 @@
       "answer": "Oui. Captation et enregistrement audio, puis montage et postproduction. Un responsable dirige le tournage et reste votre seule personne-ressource.",
       "links": [
         {
-          "label": "Tous les services",
-          "link": "/services"
+          "label": "Captation d’événements",
+          "link": "/event-filming"
         }
       ],
       "related": [

@@ -51,6 +51,32 @@ type Label = { label: string; hint?: string };
 const L = (label: string, hint?: string): Label => (hint ? { label, hint } : { label });
 
 const LABELS: Record<string, Label> = {
+  // service pages
+  needs: L('Services to tick in the quote form', 'Same words as the services in the contact form'),
+  facts: L('Key facts'),
+  scenes: L('Scenes'),
+  sceneLabel: L('Word on the slate', 'e.g. Scene'),
+  crewLabel: L('Label above the crew list'),
+  crew: L('What the crew brings'),
+  cameras: L('Cameras'),
+  onAirLabel: L('"On air" label'),
+  camerasLabel: L('Label above the cameras'),
+  autoLabel: L('Automatic button'),
+  stopLabel: L('Stop button'),
+  frontLabel: L('First fader (front light)'),
+  washLabel: L('Second fader (colour)'),
+  backLabel: L('Third fader (back light)'),
+  soundLabel: L('Fourth fader (sound)'),
+  presetsLabel: L('Label above the ready-made settings'),
+  presets: L('Ready-made settings'),
+  front: L('Front light (0 to 100)'),
+  wash: L('Colour (0 to 100)'),
+  back: L('Back light (0 to 100)'),
+  sound: L('Sound (0 to 100)'),
+  clipsLabel: L('Label above the shots'),
+  clips: L('Shots, in the order of the day'),
+  versions: L('Finished films'),
+  picks: L('Shots kept', 'Numbers of the shots, starting at 1'),
   // shared
   title: L('Title'),
   label: L('Label'),
@@ -304,6 +330,8 @@ const LABELS: Record<string, Label> = {
 
 /** Same field name, different meaning by parent: "parent.field". */
 const CONTEXT_LABELS: Record<string, Label> = {
+  'custom-pages.service': L('Service page', 'Fill in to list this page with the services and to prepare the quote form'),
+  'service.summary': L('Short description', 'Shown under the name in the services list'),
   'contact.email': L('Email address'),
   'fields.email': L('Email label'),
   'fields.services': L('Services label'),

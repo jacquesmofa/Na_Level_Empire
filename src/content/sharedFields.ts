@@ -48,6 +48,11 @@ export const SHARED_KEYS = new Set([
   'ratio',
   'watermark',
   'initials',
+  'front',
+  'wash',
+  'back',
+  'sound',
+  'picks',
 ]);
 
 /**
