@@ -29,3 +29,6 @@ The **live sound wave** in the logo's gold (Waveform.tsx), and the **camera lang
 - Photos carry no caption; the section or event title speaks for them.
 - One dark band per page at most (films), plus the footer.
 - In the menu: crest + name (the full logo's lettering is too fine at that size); full logo in the footer.
+
+## People in photos (owner, 30 Dec 2026)
+- Stock photos and films show people of all backgrounds, not only Black people: Toronto and an international public. The company's own photos always come first.

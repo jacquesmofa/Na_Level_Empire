@@ -51,4 +51,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 
 ## Service pages (30 Dec 2026)
 - ❓ Elvis to read the four pages once (Weddings, Conferences and Live Streaming, Sound and Lighting, Event Filming). They use only confirmed services, but he should confirm: outdoor sound, using a venue's own sound system, webinars without an audience, editing footage filmed by the client.
-- ❓ A photo of the Na Level streaming desk would replace the stock photo at the top of the streaming page. More wedding photos (ceremony, first dance, speeches) and real wedding or event videos would make these pages much stronger.
+- Free stock approved by the owner (30 Dec 2026) for wedding photos and event films; chosen on Pexels, not used on any other studio site, files still to be brought into `public/media/`:
+  - Wedding photos: 8063149 (speech), 15964954 (dance at night), 8815291 (vows), 33006935 (Sikh), 5096260 (Vietnamese), 35516036 (African arrival), 17607847 (Nepali), 34538722 (father's dance), 29891286 (cake), 11360201 (first dance), 13434438 (party), 37008377 (Ghanaian bride).
+  - Films, one short silent reel per page. Streaming: 5028976, 2842988, 34917491. Sound and light: 7087627, 39472135. Event filming: 19070096, 2317031, 12991848. Weddings: 20155165, 30580894, 19366395.
+  - Never describe stock as the company's own work: "See Real Weddings" keeps leading to the real photos in the gallery.
