@@ -28,7 +28,7 @@ async function one({ url, out, kind }) {
     if (kind === 'video') {
       const t = 'tmp-' + out.replace(/\W/g, '') + '.bin';
       writeFileSync(t, buf);
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', t, '-vf', "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))',scale=trunc(iw/2)*2:trunc(ih/2)*2", '-c:v', 'libx264', '-crf', '27', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', file]);
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', t, '-vf', "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))',scale=trunc(iw/2)*2:trunc(ih/2)*2", '-c:v', 'libx264', '-t', '14', '-crf', '19', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', file]);
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '2', '-i', file, '-frames:v', '1', '-q:v', '3', file.replace(/\.mp4$/, '.jpg')]);
       rmSync(t);
       report[out] = { ok: true, from: buf.length, bytes: statSync(file).size };
