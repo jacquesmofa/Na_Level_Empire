@@ -244,6 +244,8 @@ async function main() {
               founder: {
                 '@type': 'Person',
                 name: 'Elvis Tanwie',
+                url: site + localizePath('/founder', locale),
+                image: `${site}/images/photos/founder/ceo.webp`,
                 jobTitle: locale === 'fr' ? 'Fondateur et président-directeur général' : 'Founder and Chief Executive Officer',
               },
               areaServed: [

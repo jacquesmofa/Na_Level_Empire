@@ -36,6 +36,7 @@ function toRows(ratios: number[]): number[][] {
 export default function GalleryBlock({ block }: { block: SectionOf<'gallery'> }) {
   const [open, setOpen] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
+  const touch = useRef<{ x: number; y: number } | null>(null);
   const n = block.images.length;
 
   useEffect(() => {
@@ -103,20 +104,33 @@ export default function GalleryBlock({ block }: { block: SectionOf<'gallery'> })
           if (e.key === 'ArrowRight') go(1);
           if (e.key === 'ArrowLeft') go(-1);
         }}
+        // A finger moved left or right changes the photo. Two fingers still zoom.
+        onTouchStart={(e) => {
+          touch.current = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+        }}
+        onTouchEnd={(e) => {
+          const from = touch.current;
+          touch.current = null;
+          if (!from) return;
+          const dx = e.changedTouches[0].clientX - from.x;
+          const dy = e.changedTouches[0].clientY - from.y;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) go(dx < 0 ? 1 : -1);
+        }}
         aria-label={block.title ?? block.label}
-        className="m-auto max-h-none max-w-none bg-transparent p-0 text-cream backdrop:bg-ink/90"
+        className="m-0 h-dvh max-h-none w-screen max-w-none touch-pinch-zoom bg-transparent p-0 text-cream backdrop:bg-ink/90"
       >
         {open !== null && (
-          <>
+          // The viewer fills the screen, so a swipe can start anywhere. Clicking beside the photo closes it.
+          <div onClick={(e) => e.target === e.currentTarget && setOpen(null)} className="flex h-full w-full flex-col items-center justify-center px-4">
             <CmsImage
               image={block.images[open]}
               width={Math.round(1200 * ratioOf(block.images[open].url))}
               height={1200}
               sizes="92vw"
               priority
-              className="max-h-[82vh] w-auto max-w-[92vw] rounded-lg object-contain"
+              className="h-auto max-h-[80dvh] w-auto max-w-[92vw] rounded-lg object-contain"
             />
-            <div className="mt-4 flex items-center justify-center gap-6">
+            <div className="mt-4 flex w-full max-w-[32rem] shrink-0 items-center justify-between gap-4">
               <button type="button" onClick={() => go(-1)} aria-label="←" className="btn-cream !px-5 !py-3">
                 ←
               </button>
@@ -128,7 +142,7 @@ export default function GalleryBlock({ block }: { block: SectionOf<'gallery'> })
                 →
               </button>
             </div>
-          </>
+          </div>
         )}
       </dialog>
     </section>

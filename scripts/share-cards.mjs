@@ -18,6 +18,8 @@ const PAGES = ['home', 'projects', 'content', 'work', 'gallery', 'impact', 'care
 const SLUG = { home: 'home', projects: 'services', content: 'content', work: 'work', gallery: 'gallery', impact: 'impact', careers: 'careers', about: 'about', founder: 'founder', contact: 'contact' };
 const crest = `data:image/webp;base64,${readFileSync(resolve(root, 'public/images/brand/nle-crest.webp')).toString('base64')}`;
 const mark = `<img src="${crest}" alt="">`;
+// The founder's own page shows his portrait on its share picture.
+const portrait = `data:image/webp;base64,${readFileSync(resolve(root, 'public/images/photos/founder/ceo.webp')).toString('base64')}`;
 const css = `
 @font-face { font-family: B; src: url(${font('bebas-neue', 'bebas-neue-latin-400-normal.woff2')}); }
 @font-face { font-family: S; font-weight: 600; src: url(${font('syne', 'syne-latin-600-normal.woff2')}); }
@@ -38,6 +40,8 @@ h1 { margin-top: 12px; font-family: B; font-weight: 400; font-size: 128px; line-
 h1 em { font-style: normal; background: linear-gradient(100deg,#8a5a28,#c8922a 45%,#dca544 60%,#8a5a28); -webkit-background-clip: text; color: transparent; }
 .wave { position: absolute; left: 0; right: 0; bottom: 96px; height: 70px; display: flex; align-items: center; justify-content: space-between; opacity: .55; }
 .wave i { width: 4px; background: #C8922A; }
+.portrait { position: absolute; right: 80px; top: 66px; width: 308px; height: 385px; object-fit: cover; border-radius: 16px; }
+.with-portrait h1 { max-width: 700px; }
 .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 24px; }
 .foot b { font-family: S; font-weight: 700; }
 `;
@@ -68,7 +72,7 @@ for (const lang of ['en', 'fr']) {
       kicker = first.eyebrow;
       title = `${esc(first.title)} <em>${esc(first.titleAccent || '')}</em>`;
     }
-    const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>${css}</style></head><body><div class="frame"></div>
+    const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>${css}</style></head><body${id === 'founder' ? ' class="with-portrait"' : ''}><div class="frame"></div>${id === 'founder' ? `<img class="portrait" src="${portrait}" alt="">` : ''}
       <div class="brand">${mark}<div class="name">NA LEVEL<small>EMPIRE</small></div></div>
       <p class="kicker">${esc(kicker)}</p><h1>${title}</h1>
       <div class="wave">${Array.from({ length: 150 }, (_, i) => `<i style="height:${Math.round(6 + 64 * Math.abs(Math.sin(i * 0.19) * Math.sin(i * 0.83 + 1)))}px"></i>`).join('')}</div>

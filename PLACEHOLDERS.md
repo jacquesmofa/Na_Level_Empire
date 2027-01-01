@@ -61,4 +61,4 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 - Studies: master’s level in film (31 Dec 2026). ❓ School, and whether the degree is finished; then the page can name it.
 - The other nine awards will be listed later, mostly from Cameroon (31 Dec 2026). Four verifiable ones are shown. Label changed from "International awards" to "Awards, at home and abroad", because some are Cameroonian.
 - ❓ List of the "more than 16 international networks" that showed Bad Angel, and of the 50+ projects, to keep on file.
-- ❓ A newer portrait of Elvis is coming; the current one stays until then.
+- Portrait in a suit received 31 Dec 2026 (`founder/ceo.webp`); the earlier photo is now in the gallery on his page.
