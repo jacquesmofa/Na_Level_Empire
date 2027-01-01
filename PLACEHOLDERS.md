@@ -47,7 +47,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | --- | --- | --- |
 | French text is a careful translation of the overview, not reviewed by a fluent speaker | every `.../fr/...` file | Review by a francophone |
 | Company name "Na Level Empire Media" (short: Na Level Empire), as in the CEO profile of 27 Dec 2026. The older overview wrote "Na level Empire" | settings → siteName, logo alt | Done; confirm if in doubt |
-| Founding year and place: HIDDEN since 31 Dec 2026. First profile: "Cameroon, 2011". Second profile: "Toronto, 2003". | nowhere | Elvis: the date on the company’s registration papers |
+| Founding year and place: Toronto, 2023 (confirmed by Jacques, 31 Dec 2026). Earlier notes said Cameroon 2011 and Toronto 2003. | Home guide, About, Founder, Google data | Done |
 
 ## Service pages (30 Dec 2026)
 - ❓ Elvis to read the four pages once (Weddings, Conferences and Live Streaming, Sound and Lighting, Event Filming). They use only confirmed services, but he should confirm: outdoor sound, using a venue's own sound system, webinars without an audience, editing footage filmed by the client.
@@ -57,7 +57,8 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
   - Page wording stays neutral about every photo: no label, no note to visitors (owner decision, 30 Dec 2026). The wedding page button now reads "See the Photos" and opens the gallery.
 
 ## Founder profile, second document (31 Dec 2026)
-- ❓ PMP: his certificate number, or a check on PMI’s public registry. The document also speaks of a "professional certification in project planning and management in audiovisual production", which is not the PMP.
-- ❓ Studies: master’s, diploma or Bachelor of Creative Arts (Yorkville University)? Hidden until he says what is finished and in which year.
-- ❓ List of the 13 awards (name, year, place): four are shown. Label changed from "International awards" to "Awards, at home and abroad", because some are Cameroonian.
+- PMP: he has a certificate number (confirmed 31 Dec 2026). Keep it on file, never on the site.
+- Studies: master’s level in film (31 Dec 2026). ❓ School, and whether the degree is finished; then the page can name it.
+- The other nine awards will be listed later, mostly from Cameroon (31 Dec 2026). Four verifiable ones are shown. Label changed from "International awards" to "Awards, at home and abroad", because some are Cameroonian.
 - ❓ List of the "more than 16 international networks" that showed Bad Angel, and of the 50+ projects, to keep on file.
+- ❓ A newer portrait of Elvis is coming; the current one stays until then.

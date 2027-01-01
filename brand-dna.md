@@ -3,7 +3,7 @@
 **Design "Golden Hour", 27 Dec 2026** (replaces the dark prototype; Jacques asked for lighter colours and a stronger audiovisual feel).
 
 ## Who they are
-Toronto film, television, audiovisual and event production company, led by director Elvis Tanwie. Visitors must: ask for a quote, see the films, join a crew.
+Toronto film, television, audiovisual and event production company, founded in Toronto in 2023 by director Elvis Tanwie. Visitors must: ask for a quote, see the films, join a crew.
 **Are:** cinematic, warm, precise. **Are not:** corporate grey, nightclub black.
 
 ## Colours (from the logo's own metal)
