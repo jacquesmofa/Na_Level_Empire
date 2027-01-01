@@ -37,7 +37,7 @@
         },
         {
           "value": "13",
-          "label": "International awards",
+          "label": "Awards, at home and abroad",
           "kind": "result"
         },
         {
@@ -519,7 +519,7 @@
           "title": "Bad Angel",
           "genre": "TV drama, 312 episodes",
           "role": "Directed by Elvis Tanwie",
-          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network.",
+          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network, and on more than 16 international networks.",
           "image": {
             "url": "/images/photos/films/bad-angel.webp",
             "alt": "Cast of the television drama Bad Angel"
@@ -556,7 +556,7 @@
       "type": "cinema",
       "label": "Trailer",
       "title": "Bad Angel",
-      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network. Produced by Godwin Nganah.",
+      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network, and on more than 16 international networks. Produced by Godwin Nganah.",
       "video": "/media/bad-angel-trailer.mp4",
       "image": {
         "url": "/images/photos/films/bad-angel-still.webp",
@@ -593,10 +593,10 @@
     {
       "type": "textImage",
       "label": "Meet the Founder",
-      "title": "They called me “Script Boy”",
+      "title": "Award-winning director, certified project manager",
       "paragraphs": [
-        "“On my first film sets, I was the one who watched every detail, kept every scene consistent and made sure the story held together from one shot to the next. Two decades later, I am still holding stories together.”",
-        "Elvis Tanwie is an award-winning director, a certified project manager (PMP) and a teacher. He founded Na Level Empire in Cameroon in 2011 and leads it today from Toronto."
+        "Elvis Tanwie is the founder and CEO of Na Level Empire Media. He has more than fifty film and media projects behind him, including Bad Angel, a 312-episode drama broadcast on national television.",
+        "He was named best director at the ZAFAA Awards in London. He brings a director’s eye and a project manager’s discipline to every film and every event."
       ],
       "image": {
         "url": "/images/photos/founder/portrait.webp",
@@ -605,7 +605,7 @@
       "imageSide": "left",
       "background": "light",
       "button": {
-        "label": "Read His Story",
+        "label": "Read His Profile",
         "link": "/founder"
       }
     },

@@ -240,7 +240,6 @@ async function main() {
               logo,
               email: settings.contact.email,
               telephone: settings.contact.phone.replace(/[^\d+]/g, ''),
-              foundingDate: '2011',
               founder: {
                 '@type': 'Person',
                 name: 'Elvis Tanwie',

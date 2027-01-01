@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "About Us | Na Level Empire Media",
-    "description": "Na Level Empire Media is a Toronto film, television, audiovisual and event production company founded in 2011 by award-winning director Elvis Tanwie."
+    "description": "Na Level Empire Media is a Toronto film, television, audiovisual and event production company led by award-winning director Elvis Tanwie."
   },
   "sections": [
     {
@@ -13,7 +13,7 @@
     {
       "type": "quote",
       "paragraphs": [
-        "Na Level Empire Media is a Toronto-based film, television, audiovisual and event production company. It was founded in Cameroon in 2011. We make films and television, and we provide what people and organizations need every day: clear sound, good light, a reliable recording, a live stream that works, and a well-run event.",
+        "Na Level Empire Media is a Toronto-based film, television, audiovisual and event production company. We make films and television, and we provide what people and organizations need every day: clear sound, good light, a reliable recording, a live stream that works, and a well-run event.",
         "Every production is also a training ground. We bring youth and adults who face barriers to employment onto our crews, pay them fairly, and teach them the trade beside working professionals."
       ],
       "quote": "“To give every community in Toronto and across Canada access to professional sound, picture and live production, and to train a new storyteller on every job we do.”",
@@ -36,7 +36,7 @@
         },
         {
           "value": "13",
-          "label": "International awards",
+          "label": "Awards, at home and abroad",
           "kind": "result"
         },
         {
@@ -50,10 +50,10 @@
     {
       "type": "textImage",
       "label": "Meet the Founder",
-      "title": "They called me “Script Boy”",
+      "title": "Award-winning director, certified project manager",
       "paragraphs": [
-        "“On my first film sets, I was the one who watched every detail, kept every scene consistent and made sure the story held together from one shot to the next. Two decades later, I am still holding stories together.”",
-        "Elvis Tanwie is an award-winning director, a certified project manager (PMP) and a teacher. He founded Na Level Empire in Cameroon in 2011 and leads it today from Toronto."
+        "Elvis Tanwie is the founder and CEO of Na Level Empire Media. He has more than fifty film and media projects behind him, including Bad Angel, a 312-episode drama broadcast on national television.",
+        "He was named best director at the ZAFAA Awards in London. He brings a director’s eye and a project manager’s discipline to every film and every event."
       ],
       "image": {
         "url": "/images/photos/founder/portrait.webp",
@@ -62,7 +62,7 @@
       "imageSide": "left",
       "background": "light",
       "button": {
-        "label": "Read His Story",
+        "label": "Read His Profile",
         "link": "/founder"
       }
     },

@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Elvis Tanwie, fondateur | Na Level Empire",
-    "description": "De « Script Boy » à réalisateur primé : l’histoire d’Elvis Tanwie, fondateur et PDG de Na Level Empire Media à Toronto."
+    "description": "Elvis Tanwie, réalisateur primé de cinéma et de télévision, producteur et gestionnaire de projet certifié, dirige Na Level Empire Media à Toronto."
   },
   "sections": [
     {
@@ -9,7 +9,7 @@
       "eyebrow": "Fondateur et président-directeur général",
       "title": "ELVIS",
       "titleAccent": "TANWIE",
-      "text": "Réalisateur primé, gestionnaire de projet certifié et enseignant."
+      "text": "Réalisateur de cinéma et de télévision. Producteur. Gestionnaire de projet certifié."
     },
     {
       "type": "statsBand",
@@ -28,7 +28,7 @@
         },
         {
           "value": "13",
-          "label": "Prix internationaux",
+          "label": "Prix, au pays et à l’étranger",
           "kind": "result"
         },
         {
@@ -40,39 +40,99 @@
       ]
     },
     {
-      "type": "richText",
-      "label": "Dans ses mots",
-      "width": "narrow",
+      "type": "textImage",
+      "label": "Profil",
+      "title": "Vingt ans de cinéma, de télévision et d’événements",
       "paragraphs": [
-        "Sur mes premiers plateaux, on m’appelait « Script Boy ». C’est moi qui surveillais chaque détail, qui gardais chaque scène cohérente et qui veillais à ce que l’histoire se tienne d’un plan à l’autre.",
-        "Vingt ans plus tard, je fais toujours tenir des histoires, maintenant à la tête de ma propre entreprise."
-      ]
+        "Elvis Tanwie est un réalisateur primé de cinéma et de télévision, un producteur et un gestionnaire de projet certifié (PMP). Il est le fondateur et PDG de Na Level Empire Media, une maison de production de films, de télévision, d’audiovisuel et d’événements établie à Toronto.",
+        "Son parcours compte plus de cinquante projets de film et de médias et une série télévisée de 312 épisodes. Il a été nommé meilleur réalisateur aux ZAFAA Awards de Londres et meilleur réalisateur de film camerounais aux Red Feather Awards."
+      ],
+      "image": {
+        "url": "/images/photos/founder/portrait.webp",
+        "alt": "Portrait d’Elvis Tanwie"
+      },
+      "imageSide": "left",
+      "background": "light"
     },
     {
       "type": "textImage",
-      "title": "Vingt ans derrière la caméra",
+      "title": "Réalisateur et producteur",
       "paragraphs": [
-        "Mes racines sont à Nkwen, dans les Grassfields du Nord-Ouest du Cameroun. Je suis entré dans le cinéma comme assistant de production, puis je suis devenu scripte, et j’ai reçu un prix ACE pour ce travail en 2008. En chemin, je me suis formé à la scénarisation, à la direction photo, à l’éclairage, au son et à la conception visuelle, en apprenant le plateau un service à la fois.",
-        "Ces bases m’ont mené au fauteuil de réalisateur. Pendant cinq ans, j’ai réalisé Bad Angel, une série de 312 épisodes diffusée à la CRTV, la télévision nationale du Cameroun. Il fallait porter une même histoire, sur des centaines d’épisodes, sans perdre ni le public ni l’équipe."
+        "Il a réalisé Bad Angel, une série de 312 épisodes tournée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun, ainsi que sur plus de 16 réseaux internationaux.",
+        "Il a écrit, réalisé et produit le long métrage Ride My Wrongs en 2010. Parmi ses autres films : The Decision, Chasing Tails, Night in the Grass Field et Two Ways.",
+        "Il a appris le métier un département à la fois : scripte, scénario, image, lumière, son et conception visuelle. Il connaît le travail de chaque personne qu’il dirige."
       ],
       "image": {
         "url": "/images/photos/crew/set.webp",
         "alt": "Elvis Tanwie sur un plateau avec un acteur"
       },
       "imageSide": "right",
-      "background": "dark",
+      "background": "light",
       "button": {
         "label": "Films et prix",
         "link": "/work"
       }
     },
     {
+      "type": "filmography",
+      "title": "Prix et distinctions",
+      "works": [],
+      "awards": [
+        {
+          "year": "2008",
+          "title": "Prix ACE",
+          "text": "Pour son travail de scripte, en début de carrière."
+        },
+        {
+          "year": "2016",
+          "title": "Red Feather Awards",
+          "text": "Meilleur réalisateur camerounais."
+        },
+        {
+          "year": "2018",
+          "title": "ZAFAA Awards, Londres",
+          "text": "Meilleur réalisateur."
+        },
+        {
+          "year": "2019",
+          "title": "Canal d’Or, Cameroun",
+          "text": "Distinctions pour la série Bad Angel."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "style": "services",
+      "label": "Ce qu’il apporte à un projet",
+      "cards": [
+        {
+          "icon": "film",
+          "title": "Réalisation",
+          "text": "Longs métrages, séries télévisées et documentaires, du scénario au montage final."
+        },
+        {
+          "icon": "chart",
+          "title": "Gestion de projet",
+          "text": "Planification, budget, calendrier et risques, selon les normes de la certification Project Management Professional (PMP)."
+        },
+        {
+          "icon": "live",
+          "title": "Événements en direct",
+          "text": "Remises de prix, concours et spectacles, du premier plan à la dernière soirée."
+        },
+        {
+          "icon": "team",
+          "title": "Formation",
+          "text": "Cinéma, arts visuels et technologies de la communication, avec plus de 160 cinéastes accompagnés."
+        }
+      ]
+    },
+    {
       "type": "textImage",
-      "title": "De réalisateur à fondateur",
+      "title": "De la scène à l’écran",
       "paragraphs": [
-        "J’ai fondé Na Level Empire au Cameroun en 2011, pendant que je terminais un diplôme avancé en planification et gestion de projet. J’apprenais à mener des projets tout en bâtissant une entreprise pour les mener.",
-        "En plus de la réalisation, j’avais géré des remises de prix et des événements en direct, et j’ai ensuite dirigé le concours Miss West Africa Cameroon en 2012. J’ai aussi organisé des ateliers de cinéma pour des artistes de la relève.",
-        "Quand vous nous confiez un film, un projet de télévision ou un événement, vous travaillez avec quelqu’un qui a exercé les métiers qu’il supervise aujourd’hui."
+        "En plus de ses films, Elvis Tanwie a géré des remises de prix et des événements en direct, et il a dirigé le concours Miss West Africa Cameroon en 2012. Il a aussi organisé des ateliers de cinéma pour des artistes de la relève.",
+        "Le client qui lui confie un film, un projet de télévision ou un événement travaille avec quelqu’un qui a exercé les métiers qu’il supervise aujourd’hui."
       ],
       "image": {
         "url": "/images/photos/founder/award.webp",
@@ -80,15 +140,6 @@
       },
       "imageSide": "left",
       "background": "light"
-    },
-    {
-      "type": "richText",
-      "label": "Apprendre encore, et enseigner",
-      "width": "narrow",
-      "paragraphs": [
-        "Je détiens la certification Project Management Professional (PMP), qui apporte à chaque production des normes reconnues de planification, de budget et de gestion des risques.",
-        "Je termine aussi un baccalauréat en arts créatifs à l’Université Yorkville, et à la Town Centre Private School j’enseigne le cinéma, les arts visuels et les technologies de la communication en 12e année. La classe me garde proche de la prochaine génération de conteurs."
-      ]
     },
     {
       "type": "gallery",
@@ -132,8 +183,9 @@
     {
       "type": "quote",
       "paragraphs": [
-        "Je suis immigrant, moi aussi. Quand on quitte son pays, on emporte ses vêtements et ses diplômes. Personne ne vous dit quoi faire de tout ce qui n’entre pas dans une valise : votre langue maternelle, la concession de votre père, les gens qui connaissaient votre nom avant que vous ayez à l’épeler.",
-        "Beaucoup d’entre nous portent cela en silence. Nous travaillons, nous sourions, nous sommes reconnaissants, et c’est vrai. Mais la gratitude et le deuil peuvent vivre dans une même poitrine."
+        "Ses nouveaux projets restent proches des gens et des lieux réels.",
+        "Le documentaire Between the Mortar and the Camera s’intéresse à l’Achu, un plat traditionnel des Grassfields du Cameroun, et aux femmes qui en transmettent le savoir d’une génération à l’autre.",
+        "Le long métrage Heart Beats in Exile, dont l’histoire se passe à Toronto, est en développement."
       ],
       "quote": "« Le métier d’un réalisateur, la rigueur d’un gestionnaire de projet et la patience d’un enseignant. »",
       "source": "Elvis Tanwie"

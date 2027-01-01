@@ -28,7 +28,7 @@
         },
         {
           "value": "13",
-          "label": "Prix internationaux",
+          "label": "Prix, au pays et à l’étranger",
           "kind": "result"
         },
         {
@@ -43,7 +43,7 @@
       "type": "cinema",
       "label": "Bande-annonce",
       "title": "Bad Angel",
-      "text": "La série de 312 épisodes réalisée par Elvis Tanwie pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun. Produite par Godwin Nganah.",
+      "text": "La série de 312 épisodes réalisée par Elvis Tanwie pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun, et sur plus de 16 réseaux internationaux. Produite par Godwin Nganah.",
       "video": "/media/bad-angel-trailer.mp4",
       "image": {
         "url": "/images/photos/films/bad-angel-still.webp",
@@ -100,7 +100,7 @@
           "title": "Bad Angel",
           "genre": "Série télé, 312 épisodes",
           "role": "Réalisation : Elvis Tanwie",
-          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun.",
+          "note": "Réalisée pendant cinq ans et diffusée à la CRTV, la télévision nationale du Cameroun, et sur plus de 16 réseaux internationaux.",
           "image": {
             "url": "/images/photos/films/bad-angel.webp",
             "alt": "Les acteurs de la série Bad Angel"
@@ -165,7 +165,7 @@
       "type": "cinema",
       "label": "ZAFAA Awards, Londres, 2018",
       "title": "Meilleur réalisateur",
-      "text": "L’un des 13 prix internationaux derrière ce nom.",
+      "text": "L’un des 13 prix reçus au pays et à l’étranger.",
       "video": "/media/zafaa-trophy.mp4",
       "image": {
         "url": "/images/photos/films/zafaa.webp",
@@ -203,7 +203,7 @@
       "imageSide": "right",
       "background": "light",
       "button": {
-        "label": "Participer à un film",
+        "label": "Nous parler de ce film",
         "link": "/contact?team=partnerships"
       }
     },

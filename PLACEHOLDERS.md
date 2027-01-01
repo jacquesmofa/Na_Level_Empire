@@ -47,7 +47,7 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
 | --- | --- | --- |
 | French text is a careful translation of the overview, not reviewed by a fluent speaker | every `.../fr/...` file | Review by a francophone |
 | Company name "Na Level Empire Media" (short: Na Level Empire), as in the CEO profile of 27 Dec 2026. The older overview wrote "Na level Empire" | settings → siteName, logo alt | Done; confirm if in doubt |
-| Founding: "founded in Cameroon in 2011, based in Toronto today" (CEO profile). The overview said "in Toronto, established in 2011" | Home, About, Founder | Confirm |
+| Founding year and place: HIDDEN since 31 Dec 2026. First profile: "Cameroon, 2011". Second profile: "Toronto, 2003". | nowhere | Elvis: the date on the company’s registration papers |
 
 ## Service pages (30 Dec 2026)
 - ❓ Elvis to read the four pages once (Weddings, Conferences and Live Streaming, Sound and Lighting, Event Filming). They use only confirmed services, but he should confirm: outdoor sound, using a venue's own sound system, webinars without an audience, editing footage filmed by the client.
@@ -55,3 +55,9 @@ from visitors (not shown as fake) and listed here. Last reviewed: 26 Dec 2026.
   - `/weddings`, scenes 4 and 5: 8063149, 15964954. "Every family has its own way": 8815291, 37008377, 33006935, 5096260, 35516036, 17607847, 34538722, 29891286 (the wedding party in the park is Na Level's own).
   - Films in `public/media/`: `reel-weddings.mp4` (clip 30580894, photos 11360201 and 13434438), `reel-live-streaming.mp4` (5028976, 2842988, 34917491), `reel-sound-and-lighting.mp4` (7087627, 39472135), `reel-event-filming.mp4` (19070096, 2317031, 12991848).
   - Page wording stays neutral about every photo: no label, no note to visitors (owner decision, 30 Dec 2026). The wedding page button now reads "See the Photos" and opens the gallery.
+
+## Founder profile, second document (31 Dec 2026)
+- ❓ PMP: his certificate number, or a check on PMI’s public registry. The document also speaks of a "professional certification in project planning and management in audiovisual production", which is not the PMP.
+- ❓ Studies: master’s, diploma or Bachelor of Creative Arts (Yorkville University)? Hidden until he says what is finished and in which year.
+- ❓ List of the 13 awards (name, year, place): four are shown. Label changed from "International awards" to "Awards, at home and abroad", because some are Cameroonian.
+- ❓ List of the "more than 16 international networks" that showed Bad Angel, and of the 50+ projects, to keep on file.

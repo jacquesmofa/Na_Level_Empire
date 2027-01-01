@@ -28,7 +28,7 @@
         },
         {
           "value": "13",
-          "label": "International awards",
+          "label": "Awards, at home and abroad",
           "kind": "result"
         },
         {
@@ -43,7 +43,7 @@
       "type": "cinema",
       "label": "Trailer",
       "title": "Bad Angel",
-      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network. Produced by Godwin Nganah.",
+      "text": "The 312-episode drama directed by Elvis Tanwie over five years and broadcast on CRTV, Cameroon’s national television network, and on more than 16 international networks. Produced by Godwin Nganah.",
       "video": "/media/bad-angel-trailer.mp4",
       "image": {
         "url": "/images/photos/films/bad-angel-still.webp",
@@ -100,7 +100,7 @@
           "title": "Bad Angel",
           "genre": "TV drama, 312 episodes",
           "role": "Directed by Elvis Tanwie",
-          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network.",
+          "note": "Directed over five years and broadcast on CRTV, Cameroon’s national television network, and on more than 16 international networks.",
           "image": {
             "url": "/images/photos/films/bad-angel.webp",
             "alt": "Cast of the television drama Bad Angel"
@@ -165,7 +165,7 @@
       "type": "cinema",
       "label": "ZAFAA Awards, London, 2018",
       "title": "Best director",
-      "text": "One of the 13 international awards behind the name.",
+      "text": "One of 13 awards, at home and abroad.",
       "video": "/media/zafaa-trophy.mp4",
       "image": {
         "url": "/images/photos/films/zafaa.webp",
@@ -203,7 +203,7 @@
       "imageSide": "right",
       "background": "light",
       "button": {
-        "label": "Partner on a Film",
+        "label": "Talk to Us About This Film",
         "link": "/contact?team=partnerships"
       }
     },

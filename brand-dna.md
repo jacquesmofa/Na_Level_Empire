@@ -3,7 +3,7 @@
 **Design "Golden Hour", 27 Dec 2026** (replaces the dark prototype; Jacques asked for lighter colours and a stronger audiovisual feel).
 
 ## Who they are
-Toronto film, television, audiovisual and event production company, founded in Cameroon in 2011 by director Elvis Tanwie. Visitors must: ask for a quote, see the films, join a crew.
+Toronto film, television, audiovisual and event production company, led by director Elvis Tanwie. Visitors must: ask for a quote, see the films, join a crew.
 **Are:** cinematic, warm, precise. **Are not:** corporate grey, nightclub black.
 
 ## Colours (from the logo's own metal)
@@ -24,6 +24,10 @@ Bebas Neue (film-title headlines), Syne (labels, card titles), DM Sans (text).
 The **live sound wave** in the logo's gold (Waveform.tsx), and the **camera language**: studio monitor with running timecode, focus brackets that lock on what you point at, clapper-striped film cards, the before/after colour slider.
 - Clapper and film stock (Home, Services): striped arm that claps once, then two strips of film rolling from left to right. Only one place per page.
 - The guide in the corner carries the sound wave: bars in its button, the wave in its gold header.
+
+## Founder profile (31 Dec 2026)
+- Third person, results first: record, awards, what he brings to a client. Never: nicknames, hardship, studies in progress, his school employer, anything that sounds like asking for money.
+- His personal words about immigration belong to the film Heart Beats in Exile (/work), as the director’s statement.
 
 ## Rules
 - Photos carry no caption; the section or event title speaks for them.
